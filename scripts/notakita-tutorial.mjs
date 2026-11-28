@@ -5,6 +5,7 @@ import { join } from 'node:path';
 const source = new URL('./notakita-tutorial.txt', import.meta.url);
 const walkthroughSource = new URL('./notakita-tutorial-walkthroughs.json', import.meta.url);
 const tutorial = '/tutorial/';
+const starterComparisonPath = '/tutorial/paket-pembayaran/pilih-paket/';
 const starterPurchasePath = '/tutorial/paket-pembayaran/perpanjang-starter/';
 const starterSandboxPath = '/tutorial/paket-pembayaran/uji-pembelian-starter/';
 const support = 'https://wa.me/6285179936532?text=Halo%20Carera%20Tech%2C%20saya%20ingin%20bertanya%20tentang%20NotaKita.';
@@ -224,9 +225,19 @@ function renderWalkthrough(article, guide, { portal, sandbox = false }) {
     : sandbox
       ? '<p class="tutorial-start">Portal Sandbox belum tersedia.</p>'
       : '<p class="tutorial-start">Portal Pemilik tersedia saat layanan pembayaran dibuka.</p>';
+  const starterPrices = !sandbox && [starterComparisonPath, starterPurchasePath].includes(article.path)
+    ? `<section class="tutorial-group" aria-labelledby="harga-starter">
+        <h2 id="harga-starter">Harga promo Starter per cabang</h2>
+        <ul>
+          <li>30 hari · Harga normal <s>Rp50.000</s> · <strong>Rp39.000</strong></li>
+          <li>365 hari · Harga normal <s>Rp500.000</s> · <strong>Rp390.000</strong></li>
+        </ul>
+      </section>`
+    : '';
   return `<article class="tutorial-walkthrough">
     <h1>${escape(article.title)}</h1>
     <p class="tutorial-lead">${format(article.summary)}</p>
+    ${starterPrices}
     ${portalAction}
     ${Object.entries(devices).map(([key, label]) => `<div class="tutorial-device-panel" data-device="${key}">
       <h2 class="tutorial-device-heading">Langkah di ${label}</h2>
@@ -289,6 +300,7 @@ function renderArticleRelated(article) {
     expiry: [['/panduan/#masa-aktif', 'Lihat panduan saat masa aktif berakhir']],
     help: [[support, 'Hubungi bantuan lewat WhatsApp']],
     contact: [
+      ['/tutorial/pengaturan-bantuan/laporkan-masalah/', 'Kirim laporan masalah dari aplikasi'],
       ['/#bantuan', 'Baca pertanyaan umum NotaKita'],
       [support, 'Chat WhatsApp'],
       ['mailto:nandocarera1221@gmail.com', 'Email bantuan'],
