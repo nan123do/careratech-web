@@ -132,6 +132,27 @@
 .tutorial-figure { margin: 1.5rem 0; }
 .tutorial-figure img { display: block; max-width: 100%; max-height: 38rem; width: auto; height: auto; border: 1px solid var(--line); border-radius: .6rem; }
 .tutorial-figure figcaption { margin-block-start: .45rem; font-size: .9rem; }
+.tutorial-marked-shot { position: relative; display: inline-block; max-width: 100%; vertical-align: top; }
+.tutorial-shot-mark {
+  position: absolute;
+  border: 2px solid #e52323;
+  border-radius: .25rem;
+  box-shadow: 0 0 0 1px #fff9;
+  pointer-events: none;
+}
+.tutorial-shot-dialog {
+  max-width: calc(100vw - 1.5rem);
+  max-height: calc(100dvh - 1.5rem);
+  padding: .75rem;
+  overflow: auto;
+  color: var(--text);
+  background: var(--canvas);
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+}
+.tutorial-shot-dialog::backdrop { background: #000b; }
+.tutorial-shot-dialog img { display: block; max-width: 100%; height: auto; border-radius: .4rem; }
+.tutorial-shot-dialog button { display: block; margin: 0 0 .75rem auto; min-height: 44px; }
 
 .tutorial-result {
   margin-block: 1.45rem;

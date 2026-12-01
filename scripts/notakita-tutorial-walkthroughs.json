@@ -559,7 +559,18 @@
         "image": "tambah-jasa-tablet-hasil",
         "alt": "Jasa Servis Mesin Kopi tampil dengan harga Rp75.000 di tabel tablet"
       }
-    }
+    },
+    "endLinks": [
+      {
+        "path": "/tutorial/barang-stok/impor-barang/",
+        "label": "Cara mengisi Excel untuk Jasa, Menu, dan Bahan",
+        "step": "excel-jenis-item"
+      },
+      {
+        "path": "/tutorial/barang-stok/ekspor-barang/",
+        "label": "Cara ekspor data item ke Excel"
+      }
+    ]
   },
   "/tutorial/barang-stok/impor-barang/": {
     "start": {
@@ -605,7 +616,7 @@
       },
       {
         "title": "Buka template yang diunduh",
-        "text": "Lihat nama template pada **Lokasi File Terakhir**. Di Android, buka folder **Downloads/NOTAKITA**, lalu buka file template di aplikasi spreadsheet. Buka sheet **Petunjuk** pada file contoh untuk melihat cara pengisiannya. Untuk data usahamu, isi template yang baru diunduh dari NotaKita.",
+        "text": "Lihat nama template pada **Lokasi File Terakhir**. Di Android, buka **Downloads/NOTAKITA**, lalu buka file di Excel atau aplikasi spreadsheet. Gunakan template baru untuk data usahamu. File contoh di bawah memperlihatkan cara mengisi lima sheet bawaan.",
         "hp": {
           "image": "impor-barang-ponsel-file-template",
           "alt": "Lokasi template Excel yang diunduh di bagian Lokasi File Terakhir pada ponsel"
@@ -614,23 +625,39 @@
           "image": "impor-barang-tablet-file-template",
           "alt": "Lokasi template Excel yang diunduh di bagian Lokasi File Terakhir pada tablet"
         },
-        "workbook": "contoh-impor-barang-notakita.xlsx",
-        "optional": {
-          "title": "Lihat sheet Petunjuk di file contoh",
-          "text": "Sheet **Petunjuk** berisi urutan pengisian. Ketuk gambar tabel untuk membaca dalam ukuran penuh.",
-          "hp": {
-            "image": "impor-excel-petunjuk",
-            "alt": "Sheet Petunjuk berisi delapan langkah mengisi workbook contoh"
-          },
-          "tablet": {
-            "image": "impor-excel-petunjuk",
-            "alt": "Sheet Petunjuk berisi delapan langkah mengisi workbook contoh"
-          }
+        "workbook": "contoh-impor-barang-notakita.xlsx"
+      },
+      {
+        "title": "Pertahankan format template",
+        "text": "Pertahankan nama dan urutan sheet serta judul dan urutan kolom di baris 1. Mulai isi di baris 2 pada sheet data. Biarkan sheet **Petunjuk** seperti saat diunduh. Jika menyalin dari file lain, gunakan **Tempel nilai saja** ke kolom yang sesuai. Simpan sebagai **.xlsx** dan isi sel dengan nilai biasa, tanpa rumus. Pertahankan kode, barcode, dan tanggal kedaluwarsa sebagai teks agar Excel tidak mengubah isinya.",
+        "hp": {
+          "image": "impor-excel-petunjuk",
+          "alt": "Sheet Petunjuk berisi cara mengisi workbook barang",
+          "marks": [
+            [
+              29,
+              86,
+              69,
+              12
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "impor-excel-petunjuk",
+          "alt": "Sheet Petunjuk berisi cara mengisi workbook barang",
+          "marks": [
+            [
+              29,
+              86,
+              69,
+              12
+            ]
+          ]
         }
       },
       {
         "title": "Isi nama barang di sheet Item",
-        "text": "Isi satu baris per barang. Beri setiap barang **kunci_item** yang unik, misalnya **teh-lemon**. Isi **jenis_item** dengan **Barang**, lalu isi nama dan kategori. Untuk barang baru, **kode_item** boleh dikosongkan agar NotaKita membuat kode otomatis.",
+        "text": "Isi satu baris per barang. Beri setiap barang **kunci_item** yang unik, misalnya **teh-lemon**. Isi **jenis_item** dengan **Barang**, lalu isi nama dan kategori. Untuk barang baru, **kode_item** boleh dikosongkan agar NotaKita membuat kode otomatis. Untuk memperbarui barang lama, mulai dari file ekspor dan pertahankan **kode_item** barang tersebut. Gunakan **kunci_item** yang sama di seluruh sheet yang merujuk ke barang itu.",
         "hp": {
           "image": "impor-excel-item",
           "alt": "Sheet Item berisi tiga varian teh dan kunci yang berbeda untuk setiap barang"
@@ -643,7 +670,7 @@
       },
       {
         "title": "Atur satuan dasar, satuan utama, dan Multi Harga",
-        "text": "Masih di sheet **Item**, isi **PCS** pada **kode_satuan_dasar** dan **kode_satuan_utama**. **PCS** menjadi acuan stok dan satuan awal saat transaksi. Isi **multi_harga_aktif** dengan **Ya** untuk Teh Lemon. Pada contoh ini, isi **kelola_stok** dan **aktif** dengan **Ya**, serta **bahan_baku** dengan **Tidak**.",
+        "text": "Masih di sheet **Item**, isi **PCS** pada **kode_satuan_dasar** dan **kode_satuan_utama**. **PCS** menjadi acuan stok dan satuan awal saat transaksi. Isi **multi_harga_aktif** dengan **Ya** untuk Teh Lemon. Pada contoh ini, isi **kelola_stok** dan **aktif** dengan **Ya**, serta **bahan_baku** dengan **Tidak**. Isi **langkah_jumlah** dengan **1** untuk item yang dijual satuan utuh atau **0.5** bila boleh dijual per setengah satuan. Jika diisi, tanggal kedaluwarsa menggunakan format **YYYY-MM-DD**, misalnya **2027-01-31**.",
         "hp": {
           "image": "impor-excel-dasar",
           "alt": "Kolom satuan dasar, satuan utama, langkah jumlah, dan pengaturan Multi Harga pada sheet Item"
@@ -651,11 +678,21 @@
         "tablet": {
           "image": "impor-excel-dasar",
           "alt": "Kolom satuan dasar, satuan utama, langkah jumlah, dan pengaturan Multi Harga pada sheet Item"
+        },
+        "optional": {
+          "title": "Isi stok awal, HPP, dan stok minimum",
+          "text": "Isi **stok_awal** dan **hpp_awal** hanya untuk Barang atau Bahan baru yang mengelola stok. Tulis HPP dalam rupiah bulat, misalnya **2500**. Untuk barang yang sudah ada, kosongkan kedua kolom. **stok_saat_export** dan **hpp_referensi** adalah informasi pada hasil ekspor. Gunakan **Perubahan stok** untuk mencatat penyesuaian barang yang sudah ada.",
+          "links": [
+            {
+              "path": "/tutorial/barang-stok/ubah-stok/",
+              "label": "Cara mencatat perubahan stok"
+            }
+          ]
         }
       },
       {
         "title": "Isi satuan dan harga biasa di sheet Satuan Item",
-        "text": "Buat satu baris per satuan. Ulangi **kunci_item** yang sama untuk PCS dan DUS milik Teh Lemon. Masukkan pembilang dan penyebut **1** dan **1** untuk PCS, lalu **12** dan **1** untuk DUS. Isi **harga_jual_default** dengan angka **10000** per PCS dan **108000** per DUS. Isi **aktif** dengan **Ya**.",
+        "text": "Buat satu baris per satuan. Ulangi **kunci_item** yang sama untuk PCS dan DUS milik Teh Lemon. Masukkan pembilang dan penyebut **1** dan **1** untuk PCS, lalu **12** dan **1** untuk DUS. Isi **harga_jual_default** dengan angka **10000** per PCS dan **108000** per DUS. Isi **aktif** dengan **Ya**. Isi barcode sebagai teks bila ada. Jangan gunakan barcode yang sama untuk dua satuan atau barang berbeda.",
         "hp": {
           "image": "impor-excel-satuan",
           "alt": "Sheet Satuan Item memperlihatkan baris PCS dan DUS, konversi 1 per 1 dan 12 per 1, serta harga biasa"
@@ -674,7 +711,7 @@
       },
       {
         "title": "Isi harga berdasarkan jumlah di sheet Harga Kuantitas",
-        "text": "Pakai **teh-lemon** dan **DUS**. Isi rentang **1–2** dengan harga **108000** dan **prioritas 0**. Tambahkan rentang **3** ke atas dengan harga **102000** dan **prioritas 1**. Kosongkan **jumlah_maksimum** pada rentang terakhir. Isi **aktif** dengan **Ya** di kedua baris.",
+        "text": "Pakai **teh-lemon** dan **DUS**. Isi rentang **1–2** dengan harga **108000** dan **prioritas 0**. Tambahkan rentang **3** ke atas dengan harga **102000** dan **prioritas 1**. Kosongkan **jumlah_maksimum** pada rentang terakhir. Isi **aktif** dengan **Ya** di kedua baris. Untuk satu satuan, tulis rentang secara berurutan tanpa tumpang tindih.",
         "hp": {
           "image": "impor-excel-kuantitas",
           "alt": "Sheet Harga Kuantitas berisi dua rentang harga untuk DUS Teh Lemon"
@@ -705,8 +742,84 @@
         "id": "excel-pelanggan"
       },
       {
+        "title": "Jika mengisi Jasa, Menu, atau Bahan",
+        "text": "Pakai template yang sama. Pada **jenis_item**, pilih **Jasa** untuk Cuci Sepatu dan **Menu** untuk Es Teh Lemon. Isi **kelola_stok** dan **bahan_baku** dengan **Tidak** untuk keduanya. Biarkan kolom stok, HPP, dan kedaluwarsa kosong. Untuk Sirup Lemon sebagai Bahan, isi **jenis_item** dengan **Barang**, **bahan_baku** dengan **Ya**, dan **kelola_stok** dengan **Ya** jika stoknya ingin dipantau.",
+        "hp": {
+          "image": "impor-excel-jenis-item",
+          "alt": "Sheet Item memperlihatkan perbedaan jenis Jasa, Menu, dan Bahan",
+          "marks": [
+            [
+              17.3,
+              36.9,
+              12.5,
+              61.7
+            ],
+            [
+              87.3,
+              36.9,
+              12.5,
+              61.7
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "impor-excel-jenis-item",
+          "alt": "Sheet Item memperlihatkan perbedaan jenis Jasa, Menu, dan Bahan",
+          "marks": [
+            [
+              17.3,
+              36.9,
+              12.5,
+              61.7
+            ],
+            [
+              87.3,
+              36.9,
+              12.5,
+              61.7
+            ]
+          ]
+        },
+        "id": "excel-jenis-item",
+        "workbook": "contoh-impor-jasa-menu-bahan-notakita.xlsx",
+        "optional": {
+          "title": "Lihat satuan dan harga untuk Jasa, Menu, dan Bahan",
+          "text": "Di **Satuan Item**, ulangi masing-masing **kunci_item**, gunakan faktor **1** dan **1** untuk satuan dasar, lalu isi **harga_jual_default**. Contoh Cuci Sepatu memakai **PCS** dan **25000**, Es Teh Lemon **PCS** dan **12000**, serta Sirup Lemon **BTL** dan **0**. Untuk Menu, atur resep di aplikasi setelah data menu dan bahan tampil.",
+          "hp": {
+            "image": "impor-excel-satuan-jenis-item",
+            "alt": "Sheet Satuan Item berisi satuan dasar dan harga contoh untuk Jasa, Menu, dan Bahan",
+            "marks": [
+              [
+                69.1,
+                36.9,
+                16.6,
+                61.7
+              ]
+            ]
+          },
+          "tablet": {
+            "image": "impor-excel-satuan-jenis-item",
+            "alt": "Sheet Satuan Item berisi satuan dasar dan harga contoh untuk Jasa, Menu, dan Bahan",
+            "marks": [
+              [
+                69.1,
+                36.9,
+                16.6,
+                61.7
+              ]
+            ]
+          },
+          "links": [
+            {
+              "path": "/tutorial/mode-kafe/susun-resep/",
+              "label": "Cara menyusun resep setelah impor"
+            }
+          ]
+        }
+      },
+      {
         "title": "Simpan dan pilih file yang sudah diisi",
-        "text": "Pertahankan nama sheet dan kolom. Simpan sebagai **.xlsx**. Kembali ke NotaKita, ketuk **Pilih File Import**, lalu pilih file tersebut. NotaKita memeriksa dan memproses file secara otomatis.",
+        "text": "Simpan perubahan sebagai **.xlsx**. Di NotaKita, buka lagi menu impor, ketuk **Pilih File Import**, lalu pilih file yang baru disimpan. NotaKita memeriksa format sebelum mengimpor. Jika file ditolak, buka log **Progress Import** dan ikuti keterangan sheet, baris, atau kolom yang disebutkan. Perbaiki file, lalu ketuk **Pilih File Lagi**.",
         "hp": {
           "image": "impor-barang-ponsel-pilih",
           "alt": "Tombol Pilih File Import ditandai kotak merah pada ponsel"
@@ -718,7 +831,7 @@
       },
       {
         "title": "Periksa ringkasan impor",
-        "text": "Tunggu sampai **Import selesai.** Periksa jumlah pada **Tambah**, **Ubah**, **Dilewati**, dan **Gagal**. Jika ada yang gagal, ketuk **Gagal** untuk melihat rinciannya sebelum memperbaiki file.",
+        "text": "Tunggu **Progress Import** mencapai **100%**. Pada contoh muncul **Import selesai.**, **Tambah** 3 dan **Gagal** 0. Periksa **Tambah**, **Ubah**, **Dilewati**, dan **Gagal**. Ketuk **Gagal** jika angkanya lebih dari 0. Jika muncul **Import tersimpan di perangkat.**, hasil sudah bisa diperiksa di perangkat ini sambil menunggu sinkronisasi. Untuk contoh Jasa, Menu, dan Bahan, cari item di direktori masing-masing.",
         "hp": {
           "image": "impor-barang-ponsel-selesai",
           "alt": "Progress Import menampilkan Import selesai dan ringkasan tiga barang baru pada ponsel"
@@ -770,7 +883,7 @@
     "steps": [
       {
         "title": "Tentukan barang yang ingin diekspor",
-        "text": "Untuk mengekspor sebagian barang, cari nama atau pilih filter lebih dulu. Contoh ini mengetik **Teh Lemon** di kolom pencarian. Jika ingin semua barang, langsung lanjut ke langkah berikutnya.",
+        "text": "Untuk mengekspor sebagian barang, cari nama atau pilih filter lebih dulu. Contoh ini mengetik **Teh Lemon**. Untuk mengekspor Jasa, Menu, atau Bahan, mulai dari direktori **Data Jasa**, **Data Menu**, atau **Data Bahan**.",
         "hp": {
           "image": "ekspor-barang-ponsel-filter",
           "alt": "Kolom pencarian berisi kata Teh Lemon dan menampilkan barang yang cocok pada ponsel"
@@ -806,7 +919,7 @@
       },
       {
         "title": "Pilih cakupan ekspor",
-        "text": "Di bagian **Export Data Barang**, pilih ① **Export Sesuai Filter Aktif** untuk hasil yang sedang ditampilkan. Untuk mengekspor semua barang dari direktori ini, pilih ② **Export Semua Data**.",
+        "text": "Di bagian **Export Data Barang**, pilih ① **Export Sesuai Filter Aktif** untuk hasil pencarian dan filter. Pilih ② **Export Semua Data** untuk seluruh data dari direktori yang sedang dibuka. Menu dan Bahan tersedia saat Mode Kafe aktif.",
         "hp": {
           "image": "ekspor-barang-ponsel-pilih",
           "alt": "Penanda 1 menunjukkan Export Sesuai Filter Aktif dan penanda 2 menunjukkan Export Semua Data pada ponsel"
@@ -815,18 +928,48 @@
           "image": "ekspor-barang-tablet-pilih",
           "alt": "Penanda 1 menunjukkan Export Sesuai Filter Aktif dan penanda 2 menunjukkan Export Semua Data pada tablet"
         }
+      },
+      {
+        "title": "Temukan file yang berhasil dibuat",
+        "text": "Periksa nama file pada **Lokasi File Terakhir**. Di Android, buka **Downloads/NOTAKITA** dan cari nama file **.xlsx** yang sama. Jika lembar berbagi muncul, pilih tujuan untuk mengirim salinan.",
+        "hp": {
+          "image": "ekspor-barang-ponsel-hasil",
+          "alt": "Lokasi file Excel hasil ekspor ditandai pada ponsel"
+        },
+        "tablet": {
+          "image": "ekspor-barang-tablet-hasil",
+          "alt": "Lokasi file Excel hasil ekspor ditandai pada tablet"
+        }
+      },
+      {
+        "title": "Buka Excel dan cocokkan isi file",
+        "text": "Buka sheet **Item**. Karena contoh memakai filter **Teh Lemon**, file memuat baris **Teh Lemon 250 ml**. Untuk memeriksa satuan, harga biasa, atau barcode, lanjutkan ke sheet **Satuan Item**. Harga khusus ada di sheet **Harga Kuantitas** dan **Harga Pelanggan**. Jika file akan diimpor kembali, gunakan salinannya agar hasil ekspor asli tetap bisa diperiksa.",
+        "hp": {
+          "image": "barang-ekspor-excel",
+          "alt": "Contoh hasil ekspor Excel berisi Teh Lemon 250 ml di sheet Item",
+          "marks": [
+            [
+              6,
+              64.7,
+              42,
+              32.8
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "barang-ekspor-excel",
+          "alt": "Contoh hasil ekspor Excel berisi Teh Lemon 250 ml di sheet Item",
+          "marks": [
+            [
+              6,
+              64.7,
+              42,
+              32.8
+            ]
+          ]
+        }
       }
     ],
-    "receipt": {
-      "hp": {
-        "image": "ekspor-barang-ponsel-hasil",
-        "alt": "Lokasi file Excel hasil ekspor ditandai pada ponsel"
-      },
-      "tablet": {
-        "image": "ekspor-barang-tablet-hasil",
-        "alt": "Lokasi file Excel hasil ekspor ditandai pada tablet"
-      }
-    },
     "endLinks": [
       {
         "path": "/tutorial/barang-stok/impor-barang/",
@@ -1099,6 +1242,10 @@
       {
         "path": "/tutorial/penjualan/bagikan-nota-penjualan/",
         "label": "Cara membagikan nota"
+      },
+      {
+        "path": "/tutorial/barang-stok/transaksi-multi-satuan/",
+        "label": "Contoh beli per DUS dan jual per PCS sampai cek stok"
       }
     ],
     "searchTerms": [
@@ -2312,6 +2459,10 @@
         "path": "/tutorial/barang-stok/impor-barang/",
         "label": "Isi beberapa satuan lewat Excel",
         "step": "excel-satuan"
+      },
+      {
+        "path": "/tutorial/barang-stok/transaksi-multi-satuan/",
+        "label": "Contoh beli per DUS dan jual per PCS sampai cek stok"
       }
     ],
     "searchTerms": [
@@ -3308,7 +3459,7 @@
       },
       {
         "title": "Buka file template",
-        "text": "Lihat **Lokasi File Terakhir**. Pada Android, buka **Downloads/NOTAKITA**, lalu buka template di aplikasi spreadsheet. File contoh memperlihatkan cara pengisiannya. Untuk data usahamu, gunakan template yang baru diunduh.",
+        "text": "Lihat nama file pada **Lokasi File Terakhir**. Di Android, buka **Downloads/NOTAKITA**, lalu buka template di Excel atau aplikasi spreadsheet. Pakai template yang baru diunduh untuk data usaha dan gunakan file contoh untuk melihat cara mengisi.",
         "hp": {
           "image": "kontak-ponsel-impor-lokasi",
           "alt": "Nama file template pada Lokasi File Terakhir di ponsel"
@@ -3317,23 +3468,39 @@
           "image": "kontak-tablet-impor-lokasi",
           "alt": "Nama file template pada Lokasi File Terakhir di tablet"
         },
-        "workbook": "contoh-impor-kontak-notakita.xlsx",
-        "optional": {
-          "title": "Lihat sheet Petunjuk",
-          "text": "Ketuk gambar untuk membaca urutan pengisian dalam ukuran penuh.",
-          "hp": {
-            "image": "kontak-excel-petunjuk",
-            "alt": "Petunjuk pengisian workbook contoh"
-          },
-          "tablet": {
-            "image": "kontak-excel-petunjuk",
-            "alt": "Petunjuk pengisian workbook contoh"
-          }
+        "workbook": "contoh-impor-kontak-notakita.xlsx"
+      },
+      {
+        "title": "Pertahankan format template kontak",
+        "text": "Pertahankan nama dan urutan sheet serta judul dan urutan kolom di baris 1. Mulai isi di baris 2 pada sheet data. Biarkan sheet **Petunjuk** seperti saat diunduh. Jika menyalin dari file lain, gunakan **Tempel nilai saja** ke kolom yang sesuai. Simpan sebagai **.xlsx** dan isi sel dengan nilai biasa, tanpa rumus. Format kolom **telepon** dan **kode** sebagai teks agar angka nol di depan tetap tersimpan.",
+        "hp": {
+          "image": "kontak-excel-petunjuk",
+          "alt": "Sheet Petunjuk berisi aturan mengisi template kontak",
+          "marks": [
+            [
+              30,
+              4,
+              68,
+              15
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "kontak-excel-petunjuk",
+          "alt": "Sheet Petunjuk berisi aturan mengisi template kontak",
+          "marks": [
+            [
+              30,
+              4,
+              68,
+              15
+            ]
+          ]
         }
       },
       {
         "title": "Isi nama dan informasi kontak",
-        "text": "Buka sheet **Party**. Isi satu kontak per baris. Untuk kontak baru, kosongkan **id_party**, **revisi**, dan **kode**. Isi **nama**. Simpan **telepon** sebagai teks agar nol di depan tetap ada.",
+        "text": "Buka sheet **Party**. Isi satu kontak per baris. Untuk kontak baru, kosongkan **id_party**, **revisi**, dan **kode**. Isi **nama**. Simpan **telepon** sebagai teks agar nol di depan tetap ada. Isi email, alamat, dan catatan sesuai kebutuhan.",
         "hp": {
           "image": "kontak-excel-identitas",
           "alt": "Lima kontak pada sheet Party dengan nama, telepon, dan email"
@@ -3344,7 +3511,7 @@
         },
         "optional": {
           "title": "Perbarui kontak yang sudah ada",
-          "text": "Gunakan **id_party** dan **revisi** dari hasil ekspor. Jika ID kosong, NotaKita mencocokkan **kode** dengan kontak yang ada. Kolom opsional yang kosong mempertahankan nilai lama.",
+          "text": "Gunakan **id_party** dan **revisi** dari hasil ekspor. Jika ID kosong, NotaKita mencocokkan **kode** dengan kontak yang ada. Kolom opsional yang kosong mempertahankan nilai lama. Biarkan data bawaan, diarsipkan, dan digabung sebagai referensi. Gunakan salinan hasil ekspor dan sertakan hanya baris yang ingin diperbarui.",
           "links": [
             {
               "path": "/tutorial/pelanggan-supplier/ekspor-kontak/",
@@ -3355,7 +3522,7 @@
       },
       {
         "title": "Isi peran, jenis pelanggan, dan status",
-        "text": "Gunakan **pelanggan**, **supplier**, atau **pelanggan_supplier** pada kolom **peran**. Isi **status** dengan **aktif** atau **nonaktif**. Jika diperlukan, isi kode dan nama jenis pelanggan untuk peran pelanggan. Contoh memakai **GROSIR** dan **Grosir**.",
+        "text": "Gunakan **pelanggan**, **supplier**, atau **pelanggan_supplier** pada kolom **peran**. Isi **status** dengan **aktif** atau **nonaktif**. Jika diperlukan, isi kode dan nama jenis pelanggan untuk peran pelanggan. Contoh memakai **GROSIR** dan **Grosir**. Cocokkan kode dan nama jenis pelanggan dengan yang dipakai di NotaKita. Biarkan kolom jenis pelanggan kosong untuk kontak yang hanya berperan sebagai supplier.",
         "hp": {
           "image": "kontak-excel-peran",
           "alt": "Tiga pilihan peran dan status aktif pada lima kontak contoh"
@@ -3367,7 +3534,7 @@
       },
       {
         "title": "Simpan dan pilih file",
-        "text": "Pertahankan nama sheet dan kolom. Simpan sebagai **.xlsx**. Kembali ke NotaKita, ketuk **Pilih File Import**, lalu pilih file yang sudah diisi. NotaKita memeriksa dan memproses file setelah dipilih.",
+        "text": "Simpan sebagai **.xlsx**, buka **Impor & Ekspor**, lalu ketuk **Pilih File Import** dan pilih file yang baru disimpan. Jika format ditolak, ikuti keterangan di **Progress Import**, perbaiki baris yang disebutkan, dan pilih file lagi.",
         "hp": {
           "image": "kontak-ponsel-impor-pilih",
           "alt": "Tombol Pilih File Import di ponsel"
@@ -3376,18 +3543,20 @@
           "image": "kontak-tablet-impor-pilih",
           "alt": "Tombol Pilih File Import di tablet"
         }
+      },
+      {
+        "title": "Pastikan kontak berhasil diimpor",
+        "text": "Tunggu sampai **Progress Import** mencapai **100%**. Contoh memperlihatkan **Diproses** 5/5, **Tambah** 5, dan **Gagal** 0. Jika **Gagal** lebih dari 0, buka rinciannya. Pesan **Import tersimpan di perangkat.** berarti kontak sudah tersimpan di perangkat ini sambil menunggu sinkronisasi.",
+        "hp": {
+          "image": "kontak-ponsel-impor-hasil",
+          "alt": "Progress Import memperlihatkan jumlah kontak yang ditambahkan di ponsel"
+        },
+        "tablet": {
+          "image": "kontak-tablet-impor-hasil",
+          "alt": "Progress Import memperlihatkan jumlah kontak yang ditambahkan di tablet"
+        }
       }
     ],
-    "receipt": {
-      "hp": {
-        "image": "kontak-ponsel-impor-hasil",
-        "alt": "Progress Import memperlihatkan jumlah kontak yang ditambahkan di ponsel"
-      },
-      "tablet": {
-        "image": "kontak-tablet-impor-hasil",
-        "alt": "Progress Import memperlihatkan jumlah kontak yang ditambahkan di tablet"
-      }
-    },
     "endLinks": [
       {
         "path": "/tutorial/pelanggan-supplier/jenis-pelanggan/",
@@ -3472,7 +3641,7 @@
       },
       {
         "title": "Pilih tombol ekspor",
-        "text": "Ketuk **Export Sesuai Filter Aktif** (1) untuk hasil pencarian atau filter saat ini. Ketuk **Export Semua Data** (2) untuk cakupan penuh sesuai akses. Informasi kontak disertakan sesuai izin.",
+        "text": "Ketuk **Export Sesuai Filter Aktif** (1) untuk hasil pencarian atau filter saat ini. Ketuk **Export Semua Data** (2) untuk cakupan penuh sesuai akses. Informasi kontak disertakan sesuai izin. Cakupan tetap mengikuti direktori yang dibuka. Dari daftar **Supplier**, misalnya, ekspor mencakup supplier sesuai izin.",
         "hp": {
           "image": "kontak-ponsel-ekspor-pilih",
           "alt": "Nomor 1 menandai Export Sesuai Filter Aktif dan nomor 2 menandai Export Semua Data di ponsel"
@@ -3481,18 +3650,48 @@
           "image": "kontak-tablet-ekspor-pilih",
           "alt": "Nomor 1 menandai Export Sesuai Filter Aktif dan nomor 2 menandai Export Semua Data di tablet"
         }
+      },
+      {
+        "title": "Temukan file yang berhasil dibuat",
+        "text": "Periksa nama file pada **Lokasi File Terakhir**. Di Android, buka **Downloads/NOTAKITA**, lalu cari file **.xlsx** dengan nama tersebut. Jika lembar berbagi muncul, pilih tujuan untuk mengirim salinan.",
+        "hp": {
+          "image": "kontak-ponsel-ekspor-hasil",
+          "alt": "Nama file Excel hasil ekspor pada Lokasi File Terakhir di ponsel"
+        },
+        "tablet": {
+          "image": "kontak-tablet-ekspor-hasil",
+          "alt": "Nama file Excel hasil ekspor pada Lokasi File Terakhir di tablet"
+        }
+      },
+      {
+        "title": "Buka sheet Party dan periksa kontak",
+        "text": "Buka sheet **Party**. Pastikan nama yang cocok dengan filter muncul. Pada contoh hasil pencarian **CV**, file memuat **CV Bahan Kita**. Jika ingin memperbarui kontak lewat Excel, buat salinan file dan pertahankan **id_party**, **revisi**, dan **kode** dari hasil ekspor.",
+        "hp": {
+          "image": "kontak-ekspor-excel",
+          "alt": "Contoh hasil ekspor Excel berisi kode dan nama CV Bahan Kita pada sheet Party",
+          "marks": [
+            [
+              67.5,
+              64.7,
+              32.3,
+              32.8
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "kontak-ekspor-excel",
+          "alt": "Contoh hasil ekspor Excel berisi kode dan nama CV Bahan Kita pada sheet Party",
+          "marks": [
+            [
+              67.5,
+              64.7,
+              32.3,
+              32.8
+            ]
+          ]
+        }
       }
     ],
-    "receipt": {
-      "hp": {
-        "image": "kontak-ponsel-ekspor-hasil",
-        "alt": "Nama file Excel hasil ekspor pada Lokasi File Terakhir di ponsel"
-      },
-      "tablet": {
-        "image": "kontak-tablet-ekspor-hasil",
-        "alt": "Nama file Excel hasil ekspor pada Lokasi File Terakhir di tablet"
-      }
-    },
     "endLinks": [
       {
         "path": "/tutorial/pelanggan-supplier/impor-kontak/",
@@ -9301,6 +9500,10 @@
       {
         "path": "/tutorial/pembelian/cari-nota-pembelian/",
         "label": "Cari kembali nota pembelian"
+      },
+      {
+        "path": "/tutorial/barang-stok/transaksi-multi-satuan/",
+        "label": "Contoh beli per DUS dan jual per PCS sampai cek stok"
       }
     ],
     "searchTerms": [
@@ -11815,6 +12018,15 @@
       {
         "path": "/tutorial/mode-kafe/jual-bahan-langsung/",
         "label": "Atur apakah bahan bisa dijual"
+      },
+      {
+        "path": "/tutorial/barang-stok/impor-barang/",
+        "label": "Cara mengisi Excel untuk Jasa, Menu, dan Bahan",
+        "step": "excel-jenis-item"
+      },
+      {
+        "path": "/tutorial/barang-stok/ekspor-barang/",
+        "label": "Cara ekspor data item ke Excel"
       }
     ],
     "searchTerms": [
@@ -11926,6 +12138,15 @@
       {
         "path": "/tutorial/mode-kafe/makan-di-tempat/",
         "label": "Catat penjualan Kopi Susu sebagai pesanan"
+      },
+      {
+        "path": "/tutorial/barang-stok/impor-barang/",
+        "label": "Cara mengisi Excel untuk Jasa, Menu, dan Bahan",
+        "step": "excel-jenis-item"
+      },
+      {
+        "path": "/tutorial/barang-stok/ekspor-barang/",
+        "label": "Cara ekspor data item ke Excel"
       }
     ],
     "searchTerms": [
@@ -17393,16 +17614,32 @@
         }
       },
       {
-        "title": "Buka Penjualan (Ringkasan Nota)",
+        "title": "Buka Penjualan Harian",
         "hp": {
           "image": "report-ponsel-nota-jual-buka",
-          "alt": "Buka Penjualan (Ringkasan Nota) pada ponsel"
+          "alt": "Menu Laporan dengan pilihan Penjualan Harian pada ponsel",
+          "marks": [
+            [
+              15.22,
+              54.39,
+              27.26,
+              14.21
+            ]
+          ]
         },
         "tablet": {
           "image": "report-tablet-nota-jual-buka",
-          "alt": "Buka Penjualan (Ringkasan Nota) pada tablet"
+          "alt": "Menu Laporan dengan pilihan Penjualan Harian pada tablet",
+          "marks": [
+            [
+              12.88,
+              55.67,
+              19.97,
+              14.43
+            ]
+          ]
         },
-        "text": "Di bagian **Penjualan**, ketuk **Penjualan (Ringkasan Nota)**."
+        "text": "Di bagian **Penjualan**, ketuk **Penjualan Harian**."
       },
       {
         "title": "Buka pemilih periode",
@@ -17520,6 +17757,10 @@
       {
         "path": "/tutorial/laporan/arus-kas/",
         "label": "Periksa arus uang berdasarkan periode"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -17673,6 +17914,10 @@
       {
         "path": "/tutorial/laporan/barang-tidak-laku/",
         "label": "Cari barang yang belum terjual"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -17834,6 +18079,10 @@
       {
         "path": "/tutorial/laporan/ringkasan-nota-penjualan/",
         "label": "Lihat hasil penjualan dari nota"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -17860,16 +18109,32 @@
         }
       },
       {
-        "title": "Buka Pembelian (Ringkasan Nota)",
+        "title": "Buka Pembelian Harian",
         "hp": {
           "image": "report-ponsel-nota-beli-buka",
-          "alt": "Buka Pembelian (Ringkasan Nota) pada ponsel"
+          "alt": "Menu Laporan dengan pilihan Pembelian Harian pada ponsel",
+          "marks": [
+            [
+              15.22,
+              58.22,
+              28.3,
+              13.03
+            ]
+          ]
         },
         "tablet": {
           "image": "report-tablet-nota-beli-buka",
-          "alt": "Buka Pembelian (Ringkasan Nota) pada tablet"
+          "alt": "Menu Laporan dengan pilihan Pembelian Harian pada tablet",
+          "marks": [
+            [
+              15.76,
+              55.67,
+              20.74,
+              14.43
+            ]
+          ]
         },
-        "text": "Di bagian **Pembelian**, ketuk **Pembelian (Ringkasan Nota)**."
+        "text": "Di bagian **Pembelian**, ketuk **Pembelian Harian**."
       },
       {
         "title": "Buka pemilih periode",
@@ -17987,6 +18252,10 @@
       {
         "path": "/tutorial/laporan/hutang-supplier/",
         "label": "Lihat hutang menurut supplier"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18136,6 +18405,10 @@
       {
         "path": "/tutorial/laporan/nilai-persediaan/",
         "label": "Periksa nilai stok yang masih tersimpan"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18281,6 +18554,82 @@
           "alt": "Cocokkan saldo periode pada tablet"
         },
         "text": "Baca **Stok Awal Periode**, **Stok Bertambah**, **Stok Berkurang**, dan **Stok Akhir Periode**. Pilihan jenis perubahan membatasi baris riwayat. Ringkasan tetap menghitung seluruh pergerakan pada periode tersebut."
+      },
+      {
+        "title": "Buka menu Ekspor Kartu Stok",
+        "text": "Setelah memilih barang, periode, dan filter, ketuk ikon **ekspor** di bagian atas **Kartu Stok**. Jika ikon masih abu-abu, tunggu laporan selesai dimuat dan pastikan fitur ekspor tersedia untuk akunmu.",
+        "hp": {
+          "image": "kartu-ponsel-ekspor-aksi",
+          "alt": "Ikon ekspor Kartu Stok pada ponsel",
+          "marks": [
+            [
+              75.69,
+              3.96,
+              9.23,
+              15
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "kartu-tablet-ekspor-aksi",
+          "alt": "Ikon ekspor Kartu Stok pada tablet",
+          "marks": [
+            [
+              87.11,
+              3.52,
+              4.74,
+              13.33
+            ]
+          ]
+        },
+        "id": "ekspor-kartu-stok"
+      },
+      {
+        "title": "Pilih PDF atau Excel",
+        "text": "Ketuk **Export PDF** pada baris berikon PDF merah atau **Export Excel** pada baris berikon tabel hijau. File memuat riwayat sesuai periode, pencarian, dan filter. Saat lembar berbagi perangkat terbuka, pilih tempat menyimpan atau aplikasi tujuan.",
+        "hp": {
+          "image": "kartu-ponsel-ekspor-format",
+          "alt": "Pilihan Export PDF dan Export Excel dalam menu Kartu Stok pada ponsel",
+          "marks": [
+            [
+              55.06,
+              51.02,
+              26.61,
+              11.67
+            ],
+            [
+              55.06,
+              29.35,
+              26.61,
+              11.67
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "kartu-tablet-ekspor-format",
+          "alt": "Pilihan Export PDF dan Export Excel dalam menu Kartu Stok pada tablet",
+          "marks": [
+            [
+              72.5,
+              46.67,
+              18.16,
+              10
+            ],
+            [
+              72.5,
+              27.41,
+              18.16,
+              10
+            ]
+          ]
+        },
+        "links": [
+          {
+            "path": "/tutorial/laporan/ekspor-laporan/",
+            "label": "Lihat cara memeriksa hasil PDF dan Excel",
+            "step": "hasil-pdf"
+          }
+        ]
       }
     ],
     "receipt": {
@@ -18297,6 +18646,10 @@
       {
         "path": "/tutorial/barang-stok/cek-stok-fisik/",
         "label": "Cocokkan stok aplikasi dengan jumlah fisik"
+      },
+      {
+        "path": "/tutorial/barang-stok/transaksi-multi-satuan/",
+        "label": "Contoh beli per DUS dan jual per PCS sampai cek stok"
       }
     ],
     "searchTerms": [
@@ -18438,6 +18791,10 @@
       {
         "path": "/tutorial/laporan/kartu-stok/",
         "label": "Lihat riwayat stok barang"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18579,6 +18936,10 @@
       {
         "path": "/tutorial/laporan/penjualan-terlaris/",
         "label": "Bandingkan dengan barang terlaris"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18720,6 +19081,10 @@
       {
         "path": "/tutorial/laporan/arus-kas/",
         "label": "Lihat komposisi uang masuk dan keluar"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18861,6 +19226,10 @@
       {
         "path": "/tutorial/laporan/laba-rugi/",
         "label": "Lihat hasil usaha di Laba Rugi"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -18990,6 +19359,10 @@
       {
         "path": "/tutorial/kas-keuangan/lunasi-piutang-penjualan-tempo/",
         "label": "Catat pelunasan pelanggan di Piutang"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -19119,6 +19492,10 @@
       {
         "path": "/tutorial/laporan/ringkasan-nota-pembelian/",
         "label": "Telusuri hasil pembelian dari nota"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -19260,6 +19637,10 @@
       {
         "path": "/tutorial/barang-stok/metode-hpp/",
         "label": "Periksa cara aplikasi menghitung HPP"
+      },
+      {
+        "path": "/tutorial/laporan/ekspor-laporan/",
+        "label": "Cara menyimpan laporan sebagai PDF atau Excel"
       }
     ],
     "searchTerms": [
@@ -23795,6 +24176,10 @@
       {
         "path": "/tutorial/pengaturan-bantuan/hubungi-dukungan/",
         "label": "Hubungi dukungan jika kendala berlanjut"
+      },
+      {
+        "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+        "label": "Cara melaporkan masalah dari Bantuan"
       }
     ]
   },
@@ -24444,6 +24829,977 @@
       {
         "path": "/tutorial/mulai-pakai/kenali-beranda/",
         "label": "Kenali Beranda setelah data siap"
+      }
+    ]
+  },
+  "/tutorial/laporan/ekspor-laporan/": {
+    "start": {
+      "hp": "Contoh memakai **Penjualan Harian** di ponsel. Tentukan laporan dan cakupan datanya sebelum memilih PDF atau Excel.",
+      "tablet": "Contoh memakai **Penjualan Harian** di tablet. Tentukan laporan dan cakupan datanya sebelum memilih PDF atau Excel."
+    },
+    "steps": [
+      {
+        "title": "Buka daftar Laporan",
+        "hp": {
+          "image": "report-ponsel-menu",
+          "alt": "Buka Laporan pada ponsel",
+          "text": "Ketuk **Laporan** di navigasi bawah."
+        },
+        "tablet": {
+          "image": "report-tablet-menu",
+          "alt": "Buka Laporan pada tablet",
+          "text": "Ketuk **Laporan** di sidebar."
+        }
+      },
+      {
+        "title": "Tentukan laporan dan cakupan data",
+        "text": "Ketuk **Penjualan Harian** seperti pada contoh. Setelah laporan terbuka, periksa periode, cabang, dan filter yang tersedia. Tunggu sampai ringkasan yang ingin kamu simpan muncul.",
+        "hp": {
+          "image": "report-ponsel-nota-jual-buka",
+          "alt": "Pilihan Penjualan Harian di menu Laporan pada ponsel",
+          "marks": [
+            [
+              15.22,
+              54.39,
+              27.26,
+              14.21
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "report-tablet-nota-jual-buka",
+          "alt": "Pilihan Penjualan Harian di menu Laporan pada tablet",
+          "marks": [
+            [
+              12.88,
+              55.67,
+              19.97,
+              14.43
+            ]
+          ]
+        },
+        "links": [
+          {
+            "path": "/tutorial/laporan/ringkasan-nota-penjualan/",
+            "label": "Cara memilih cakupan Penjualan Harian"
+          },
+          {
+            "path": "/tutorial/laporan/kartu-stok/",
+            "label": "Kartu Stok memakai ikon ekspor sendiri",
+            "step": "ekspor-kartu-stok"
+          }
+        ]
+      },
+      {
+        "title": "Buka Aksi laporan",
+        "text": "Ketuk ikon **Aksi laporan** di bagian atas. Jika tombol ekspor belum aktif, tunggu data dimuat. Jika tetap tidak tersedia, periksa akses ekspor laporan pada akunmu.",
+        "hp": {
+          "image": "laporan-ponsel-ekspor-aksi",
+          "alt": "Ikon Aksi laporan pada Laporan Penjualan pada ponsel",
+          "marks": [
+            [
+              77.74,
+              2.94,
+              9.23,
+              11.15
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "laporan-tablet-ekspor-aksi",
+          "alt": "Ikon Aksi laporan pada Laporan Penjualan pada tablet",
+          "marks": [
+            [
+              92.5,
+              3.52,
+              3,
+              13.33
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Pilih jenis file dan tujuan penyimpanan",
+        "text": "Ketuk **Export PDF** untuk membaca, mencetak, atau mengirim laporan siap baca. Pilih **Export Excel** untuk membuka tabel di aplikasi spreadsheet. Setelah file siap, gunakan menu berbagi perangkat untuk menyimpan ke aplikasi file atau Drive, atau mengirim salinannya. Pilihan tujuan mengikuti aplikasi yang terpasang di perangkat.",
+        "hp": {
+          "image": "laporan-ponsel-ekspor-format",
+          "alt": "Menu Aksi laporan menampilkan Export PDF dan Export Excel pada ponsel",
+          "marks": [
+            [
+              49.49,
+              35.74,
+              22.55,
+              9.29
+            ],
+            [
+              49.49,
+              20.88,
+              20.67,
+              9.29
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "laporan-tablet-ekspor-format",
+          "alt": "Menu Aksi laporan menampilkan Export PDF dan Export Excel pada tablet",
+          "marks": [
+            [
+              84.08,
+              43.89,
+              7.33,
+              11.11
+            ],
+            [
+              84.08,
+              26.11,
+              6.72,
+              11.11
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Buka PDF dan cocokkan ringkasannya",
+        "text": "Buka file **.pdf** dari lokasi yang dipilih. Cocokkan nama laporan, tanggal, cabang, dan total. Pada contoh **Laporan Penjualan**, halaman pertama memuat penjualan bersih **Rp 74.000** serta cakupan **Cabang Utama**. Lanjutkan ke halaman berikutnya untuk melihat rincian yang tersedia.",
+        "hp": {
+          "image": "laporan-ekspor-pdf",
+          "alt": "Halaman pertama PDF hasil ekspor NotaKita menampilkan ringkasan Laporan Penjualan dan cakupan filter",
+          "marks": [
+            [
+              3.1,
+              11,
+              44,
+              11
+            ],
+            [
+              72,
+              3,
+              25,
+              11
+            ],
+            [
+              3,
+              32,
+              23,
+              13
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "laporan-ekspor-pdf",
+          "alt": "Halaman pertama PDF hasil ekspor NotaKita menampilkan ringkasan Laporan Penjualan dan cakupan filter",
+          "marks": [
+            [
+              3.1,
+              11,
+              44,
+              11
+            ],
+            [
+              72,
+              3,
+              25,
+              11
+            ],
+            [
+              3,
+              32,
+              23,
+              13
+            ]
+          ]
+        },
+        "id": "hasil-pdf"
+      },
+      {
+        "title": "Buka Excel dan periksa tab datanya",
+        "text": "Buka file **.xlsx** di Excel atau aplikasi spreadsheet. Pada contoh **Laporan Penjualan**, sheet **Nota dan Pembayaran** menampilkan tiga nota beserta cabang dan nilainya. Nama sheet dan kolom mengikuti jenis laporan yang dipilih.",
+        "hp": {
+          "image": "laporan-ekspor-excel",
+          "alt": "Sheet Nota dan Pembayaran dari file Excel hasil ekspor memuat tiga nota penjualan",
+          "marks": [
+            [
+              19.8,
+              36.9,
+              9.6,
+              61.7
+            ],
+            [
+              69.5,
+              36.9,
+              30.3,
+              61.7
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "laporan-ekspor-excel",
+          "alt": "Sheet Nota dan Pembayaran dari file Excel hasil ekspor memuat tiga nota penjualan",
+          "marks": [
+            [
+              19.8,
+              36.9,
+              9.6,
+              61.7
+            ],
+            [
+              69.5,
+              36.9,
+              30.3,
+              61.7
+            ]
+          ]
+        },
+        "id": "hasil-excel"
+      }
+    ]
+  },
+  "/tutorial/pengaturan-bantuan/laporkan-masalah/": {
+    "start": {
+      "hp": "Kalau ada kendala, kirim laporan dari **Bantuan**. Catat tindakan terakhir sebelum masalah muncul agar tim NotaKita bisa memeriksanya.",
+      "tablet": "Kalau ada kendala, kirim laporan dari **Bantuan**. Catat tindakan terakhir sebelum masalah muncul agar tim NotaKita bisa memeriksanya."
+    },
+    "steps": [
+      {
+        "title": "Buka Pengaturan",
+        "hp": {
+          "image": "tim-ponsel-pengaturan",
+          "alt": "Buka Pengaturan pada ponsel",
+          "text": "Ketuk **Pengaturan** di navigasi bawah."
+        },
+        "tablet": {
+          "image": "tim-tablet-pengaturan",
+          "alt": "Buka Pengaturan pada tablet",
+          "text": "Ketuk **Pengaturan** di sidebar."
+        }
+      },
+      {
+        "title": "Buka Bantuan",
+        "text": "Di **Pengaturan**, ketuk ikon tanda tanya di kanan atas. Kamu juga bisa memilih baris **Bantuan**.",
+        "hp": {
+          "image": "bantuan-ponsel-buka",
+          "alt": "Ikon Bantuan di halaman Pengaturan pada ponsel",
+          "marks": [
+            [
+              86.67,
+              0,
+              13.33,
+              29.21
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-buka",
+          "alt": "Ikon Bantuan di halaman Pengaturan pada tablet",
+          "marks": [
+            [
+              95.67,
+              0,
+              4.33,
+              37.5
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Pilih Laporkan masalah",
+        "text": "Pada menu **Bantuan**, ketuk **Laporkan masalah** untuk membuka formulir.",
+        "hp": {
+          "image": "bantuan-ponsel-menu",
+          "alt": "Pilihan Laporkan masalah di menu Bantuan pada ponsel",
+          "marks": [
+            [
+              13.08,
+              53.95,
+              73.84,
+              7.77
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-menu",
+          "alt": "Pilihan Laporkan masalah di menu Bantuan pada tablet",
+          "marks": [
+            [
+              9.84,
+              53.95,
+              80.17,
+              7.77
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Isi keterangan dan buka rincian",
+        "text": "Di **Keterangan (opsional)**, tulis apa yang kamu lakukan dan apa yang terjadi. Contoh **Tombol cetak tidak merespons setelah saya membuka nota.** Hindari menyertakan PIN atau data pelanggan. Ketuk **Buka rincian** untuk melihat informasi yang akan dikirim.",
+        "hp": {
+          "image": "bantuan-ponsel-form",
+          "alt": "Keterangan dan tombol Buka rincian pada formulir laporan pada ponsel",
+          "marks": [
+            [
+              7.18,
+              16.88,
+              85.64,
+              28.06
+            ],
+            [
+              16.92,
+              72.99,
+              21.99,
+              7.27
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-form",
+          "alt": "Keterangan dan tombol Buka rincian pada formulir laporan pada tablet",
+          "marks": [
+            [
+              4.37,
+              16.88,
+              91.11,
+              28.06
+            ],
+            [
+              10.3,
+              72.99,
+              13.37,
+              7.27
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Periksa rincian yang akan dikirim",
+        "text": "Periksa info perangkat, versi aplikasi, waktu, dan tindakan terakhir. Jika kendala baru saja terjadi, informasi terkait bisa ikut muncul di sini.",
+        "hp": {
+          "image": "bantuan-ponsel-rincian",
+          "alt": "Rincian perangkat, versi aplikasi, waktu, dan tindakan terakhir pada ponsel",
+          "marks": [
+            [
+              7.18,
+              35.39,
+              46.26,
+              7.03
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-rincian",
+          "alt": "Rincian perangkat, versi aplikasi, waktu, dan tindakan terakhir pada tablet",
+          "marks": [
+            [
+              4.37,
+              35.39,
+              28.15,
+              7.03
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Kirim laporan",
+        "text": "Setelah memeriksa rincian, ketuk **Kirim laporan** di bagian bawah.",
+        "hp": {
+          "image": "bantuan-ponsel-kirim",
+          "alt": "Tombol Kirim laporan pada bagian bawah formulir pada ponsel",
+          "marks": [
+            [
+              39.11,
+              49.04,
+              21.78,
+              25
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-kirim",
+          "alt": "Tombol Kirim laporan pada bagian bawah formulir pada tablet",
+          "marks": [
+            [
+              43.52,
+              49.52,
+              12.81,
+              24.04
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Simpan nomor laporan",
+        "text": "Pesan **Laporan terkirim** menampilkan nomor laporan. Catat nomor ini jika kamu perlu menanyakan tindak lanjut ke tim NotaKita.",
+        "hp": {
+          "image": "bantuan-ponsel-terkirim",
+          "alt": "Pesan Laporan terkirim dan nomor laporan contoh pada ponsel",
+          "marks": [
+            [
+              17.44,
+              14,
+              70.93,
+              52
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "bantuan-tablet-terkirim",
+          "alt": "Pesan Laporan terkirim dan nomor laporan contoh pada tablet",
+          "marks": [
+            [
+              13.27,
+              14,
+              62.18,
+              52
+            ]
+          ]
+        },
+        "optional": {
+          "title": "Jika muncul Menunggu dikirim",
+          "text": "Laporan sudah disimpan di perangkat. Sambungkan perangkat ke internet agar NotaKita dapat mencoba mengirimnya lagi. Catat nomor laporan yang tampil.",
+          "hp": {
+            "image": "bantuan-ponsel-antre",
+            "alt": "Pesan Menunggu dikirim dan nomor laporan contoh pada ponsel",
+            "marks": [
+              [
+                17.44,
+                14,
+                70.97,
+                52
+              ]
+            ]
+          },
+          "tablet": {
+            "image": "bantuan-tablet-antre",
+            "alt": "Pesan Menunggu dikirim dan nomor laporan contoh pada tablet",
+            "marks": [
+              [
+                13.27,
+                14,
+                63.09,
+                52
+              ]
+            ]
+          }
+        },
+        "id": "nomor-laporan"
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/pengaturan-bantuan/hubungi-dukungan/",
+        "label": "Hubungi dukungan untuk menindaklanjuti laporan"
+      },
+      {
+        "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+        "label": "Cara memeriksa pengiriman perubahan data"
+      }
+    ]
+  },
+  "/tutorial/barang-stok/transaksi-multi-satuan/": {
+    "start": {
+      "hp": "Contohnya **Teh Lemon 250 ml** dengan stok awal **0 PCS** di **Cabang Utama**. Beli dalam dus dan jual eceran di cabang yang sama.",
+      "tablet": "Contohnya **Teh Lemon 250 ml** dengan stok awal **0 PCS** di **Cabang Utama**. Beli dalam dus dan jual eceran di cabang yang sama."
+    },
+    "steps": [
+      {
+        "title": "Siapkan satuan PCS dan DUS",
+        "text": "Di **Data Barang**, pastikan **Kelola stok** aktif. Atur **PCS** sebagai satuan dasar dan tambahkan **DUS** dengan konversi **1 DUS = 12 PCS**. Contoh ini memakai harga beli **Rp 54.000 per DUS** dan harga jual **Rp 6.000 per PCS**.",
+        "hp": {
+          "image": "lanjutan-barang-ponsel-hasil-satuan",
+          "alt": "Ringkasan Multi Satuan menunjukkan dua satuan dengan PCS sebagai dasar di ponsel"
+        },
+        "tablet": {
+          "image": "lanjutan-barang-tablet-hasil-satuan",
+          "alt": "Ringkasan Multi Satuan menunjukkan dua satuan dengan PCS sebagai dasar di tablet"
+        },
+        "links": [
+          {
+            "path": "/tutorial/barang-stok/multi-satuan/",
+            "label": "Cara mengatur Multi Satuan pada barang"
+          }
+        ]
+      },
+      {
+        "title": "Buka daftar fitur",
+        "hp": {
+          "image": "beli-ponsel-menu",
+          "alt": "Buka daftar fitur pada ponsel",
+          "text": "Ketuk **Menu** di bagian bawah."
+        },
+        "tablet": {
+          "image": "beli-tablet-menu",
+          "alt": "Buka daftar fitur pada tablet",
+          "text": "Ketuk **Semua Fitur** di sidebar."
+        }
+      },
+      {
+        "title": "Buka Pembelian",
+        "text": "Di kelompok **Transaksi**, ketuk **Pembelian**.",
+        "hp": {
+          "image": "beli-ponsel-menu-pembelian",
+          "alt": "Buka Pembelian pada ponsel"
+        },
+        "tablet": {
+          "image": "beli-tablet-menu-pembelian",
+          "alt": "Buka Pembelian pada tablet"
+        }
+      },
+      {
+        "title": "Mulai pembelian baru",
+        "hp": {
+          "image": "beli-ponsel-baru",
+          "alt": "Mulai pembelian baru pada ponsel",
+          "text": "Ketuk ikon **+** untuk membuka **Pilih Barang Pembelian**."
+        },
+        "tablet": {
+          "image": "beli-tablet-baru",
+          "alt": "Mulai pembelian baru pada tablet",
+          "text": "Ketuk **Tambah Pembelian**."
+        }
+      },
+      {
+        "title": "Buka pilihan satuan pada Pembelian",
+        "text": "Cari **Teh Lemon 250 ml** di daftar barang pembelian.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-pembelian",
+          "alt": "Tombol pilihan satuan pada baris Teh Lemon di Pembelian pada ponsel",
+          "marks": [
+            [
+              76.81,
+              70.12,
+              14.3,
+              5.86
+            ]
+          ],
+          "text": "Ketuk **Multi Satuan** pada baris barang."
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-pembelian",
+          "alt": "Tombol pilihan satuan pada baris Teh Lemon di Pembelian pada tablet",
+          "marks": [
+            [
+              1.75,
+              42.48,
+              8.16,
+              18.3
+            ]
+          ],
+          "text": "Ketuk ikon lapisan pada kartu barang untuk membuka **Multi Satuan**."
+        }
+      },
+      {
+        "title": "Masukkan 2 DUS",
+        "text": "Pada baris **DUS**, isi **2** dan periksa harga beli per dus. Biarkan **PCS** kosong atau bernilai 0. Pastikan tertulis **Estimasi masuk stok: 24 PCS**, lalu ketuk **Terapkan**.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-isi-beli",
+          "alt": "Isian 2 DUS dan estimasi stok masuk 24 PCS pada ponsel",
+          "marks": [
+            [
+              6.7,
+              67.24,
+              17.87,
+              3.84
+            ],
+            [
+              15.26,
+              80.18,
+              37.03,
+              4.23
+            ],
+            [
+              42.66,
+              90.31,
+              14.68,
+              4.22
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-isi-beli",
+          "alt": "Isian 2 DUS dan estimasi stok masuk 24 PCS pada tablet",
+          "marks": [
+            [
+              5.43,
+              65.09,
+              10.51,
+              4.23
+            ],
+            [
+              10.41,
+              79.03,
+              21.78,
+              4.66
+            ],
+            [
+              45.61,
+              89.74,
+              8.63,
+              4.66
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Lanjutkan ke pembayaran pembelian",
+        "text": "Periksa kembali barang dan jumlah di keranjang sebelum membuka pembayaran. Total contoh ini **Rp 108.000**.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-keranjang-beli",
+          "alt": "Keranjang pembelian setelah memilih 2 DUS Teh Lemon pada ponsel",
+          "marks": [
+            [
+              54.37,
+              61.68,
+              15.52,
+              19.84
+            ]
+          ],
+          "text": "Ketuk **Checkout**, pilih **Tunai**, lalu ketuk **Bayar**."
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-keranjang-beli",
+          "alt": "Keranjang pembelian setelah memilih 2 DUS Teh Lemon pada tablet",
+          "marks": [
+            [
+              50.51,
+              56.96,
+              18.81,
+              15.19
+            ]
+          ],
+          "text": "Ketuk **Tinjau & Bayar** pada sisi kanan, lalu pilih pembayaran **Lunas**."
+        }
+      },
+      {
+        "title": "Bayar dan simpan pembelian",
+        "text": "Periksa supplier dan akun pada **Bayar dari**. Jika dibayar penuh, ketuk **Uang Pas**. Setelah nominal benar, ketuk **Simpan** dan periksa nota pembelian.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-bayar-beli",
+          "alt": "Pembayaran pembelian Rp 108.000 dengan tombol Uang Pas dan Simpan pada ponsel",
+          "marks": [
+            [
+              41.94,
+              38.79,
+              16.12,
+              3.08
+            ],
+            [
+              43.39,
+              94.31,
+              13.22,
+              3.09
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-bayar-beli",
+          "alt": "Pembayaran pembelian Rp 108.000 dengan tombol Uang Pas dan Simpan pada tablet",
+          "marks": [
+            [
+              89.09,
+              25.71,
+              6.24,
+              3.95
+            ],
+            [
+              81.41,
+              91.17,
+              4.58,
+              3.53
+            ]
+          ]
+        },
+        "links": [
+          {
+            "path": "/tutorial/pembelian/pembelian-tunai/",
+            "label": "Lihat langkah pembayaran pembelian tunai"
+          }
+        ]
+      },
+      {
+        "title": "Buka Penjualan",
+        "hp": {
+          "image": "jual-ponsel-buka-jual",
+          "alt": "Buka Penjualan pada ponsel",
+          "text": "Di navigasi bawah, ketuk ikon keranjang di atas tulisan **PENJUALAN**."
+        },
+        "tablet": {
+          "image": "jual-tablet-buka-jual",
+          "alt": "Buka Penjualan pada tablet",
+          "text": "Ketuk **Jual** di sidebar."
+        }
+      },
+      {
+        "title": "Buka pilihan satuan pada Penjualan",
+        "text": "Cari **Teh Lemon 250 ml** di katalog penjualan.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-penjualan",
+          "alt": "Tombol pilihan satuan pada baris Teh Lemon di Penjualan pada ponsel",
+          "marks": [
+            [
+              76.81,
+              76.47,
+              14.3,
+              4.6
+            ]
+          ],
+          "text": "Ketuk **Multi Satuan** pada baris barang."
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-penjualan",
+          "alt": "Tombol pilihan satuan pada baris Teh Lemon di Penjualan pada tablet",
+          "marks": [
+            [
+              26.68,
+              42.48,
+              8.16,
+              18.3
+            ]
+          ],
+          "text": "Ketuk ikon lapisan pada kartu barang untuk membuka **Multi Satuan**."
+        }
+      },
+      {
+        "title": "Pilih 3 PCS untuk dijual",
+        "text": "Pada baris **PCS**, ubah jumlah menjadi **3**. Biarkan **DUS** kosong atau bernilai 0. Periksa pilihan **3 PCS** sebelum mengetuk **Terapkan**.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-isi-jual",
+          "alt": "Pilihan 3 PCS pada lembar Multi Satuan penjualan pada ponsel",
+          "marks": [
+            [
+              82.72,
+              30.82,
+              10.58,
+              10.47
+            ],
+            [
+              15.26,
+              72.15,
+              10.63,
+              6.34
+            ],
+            [
+              42.66,
+              87.18,
+              14.68,
+              5.59
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-isi-jual",
+          "alt": "Pilihan 3 PCS pada lembar Multi Satuan penjualan pada tablet",
+          "marks": [
+            [
+              88.39,
+              29.53,
+              6.03,
+              14.22
+            ],
+            [
+              10.41,
+              73.23,
+              6.25,
+              6.35
+            ],
+            [
+              45.61,
+              87.71,
+              8.63,
+              5.58
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Lanjutkan ke pembayaran penjualan",
+        "text": "Periksa kembali barang dan jumlah di keranjang sebelum membuka pembayaran. Total contoh ini **Rp 18.000**.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-keranjang-jual",
+          "alt": "Keranjang penjualan setelah memilih 3 PCS Teh Lemon pada ponsel",
+          "marks": [
+            [
+              54.37,
+              61.68,
+              15.52,
+              19.84
+            ]
+          ],
+          "text": "Ketuk **Checkout**, pilih **Tunai**, lalu ketuk **Bayar**."
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-keranjang-jual",
+          "alt": "Keranjang penjualan setelah memilih 3 PCS Teh Lemon pada tablet",
+          "marks": [
+            [
+              50.12,
+              56.96,
+              18.82,
+              15.19
+            ]
+          ],
+          "text": "Ketuk **Tinjau & Bayar** pada sisi kanan, lalu pilih pembayaran **Lunas**."
+        }
+      },
+      {
+        "title": "Bayar dan simpan penjualan",
+        "text": "Catat uang yang diterima dan periksa kembalian. Ketuk **Uang Pas** jika pelanggan membayar sesuai total. Ketuk **Simpan** dan periksa nota penjualan.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-bayar-jual",
+          "alt": "Pembayaran penjualan Rp 18.000 dengan tombol Uang Pas dan Simpan pada ponsel",
+          "marks": [
+            [
+              41.94,
+              38.79,
+              16.12,
+              3.08
+            ],
+            [
+              43.39,
+              94.31,
+              13.22,
+              3.09
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-bayar-jual",
+          "alt": "Pembayaran penjualan Rp 18.000 dengan tombol Uang Pas dan Simpan pada tablet",
+          "marks": [
+            [
+              89.09,
+              25.71,
+              6.24,
+              3.95
+            ],
+            [
+              81.41,
+              91.17,
+              4.58,
+              3.53
+            ]
+          ]
+        },
+        "links": [
+          {
+            "path": "/tutorial/penjualan/penjualan-tunai/",
+            "label": "Lihat langkah pembayaran penjualan tunai"
+          }
+        ]
+      },
+      {
+        "title": "Buka Laporan",
+        "hp": {
+          "image": "report-ponsel-menu",
+          "alt": "Buka Laporan pada ponsel",
+          "text": "Ketuk **Laporan** di navigasi bawah."
+        },
+        "tablet": {
+          "image": "report-tablet-menu",
+          "alt": "Buka Laporan pada tablet",
+          "text": "Ketuk **Laporan** di sidebar."
+        }
+      },
+      {
+        "title": "Buka Kartu Stok",
+        "hp": {
+          "image": "report-ponsel-stok-buka",
+          "alt": "Buka Kartu Stok pada ponsel"
+        },
+        "tablet": {
+          "image": "report-tablet-stok-buka",
+          "alt": "Buka Kartu Stok pada tablet"
+        },
+        "text": "Di bagian **Stok**, ketuk **Kartu Stok**."
+      },
+      {
+        "title": "Buka pemilih barang",
+        "hp": {
+          "image": "report-ponsel-stok-pilih-barang",
+          "alt": "Buka pemilih barang pada ponsel"
+        },
+        "tablet": {
+          "image": "report-tablet-stok-pilih-barang",
+          "alt": "Buka pemilih barang pada tablet"
+        },
+        "text": "Ketuk **Pilih Barang**."
+      },
+      {
+        "title": "Pilih barang dan cocokkan saldo",
+        "text": "Pilih **Teh Lemon 250 ml**, gunakan periode yang memuat pembelian dan penjualan tadi, lalu tampilkan satuan **PCS**. Pada contoh, stok masuk **24 PCS**, stok keluar **3 PCS**, dan **Stok Akhir Periode** menjadi **21 PCS**.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-saldo",
+          "alt": "Ringkasan Kartu Stok Teh Lemon dengan sisa 21 PCS pada ponsel",
+          "marks": [
+            [
+              64.05,
+              60.83,
+              20.64,
+              12.75
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-saldo",
+          "alt": "Ringkasan Kartu Stok Teh Lemon dengan sisa 21 PCS pada tablet",
+          "marks": [
+            [
+              15.08,
+              66.47,
+              18.17,
+              8.91
+            ]
+          ]
+        },
+        "id": "cek-saldo"
+      },
+      {
+        "title": "Cocokkan dua perubahan stok",
+        "text": "Di bagian **Riwayat Perubahan**, pastikan **Pembelian** menambah **24 PCS** dan **Penjualan** mengurangi **3 PCS**. Cocokkan nomor referensi dengan nota yang kamu simpan.",
+        "hp": {
+          "image": "transaksi-satuan-ponsel-mutasi",
+          "alt": "Riwayat Kartu Stok memperlihatkan pembelian dan penjualan Teh Lemon pada ponsel",
+          "marks": [
+            [
+              17.38,
+              69.2,
+              10.68,
+              6.03
+            ],
+            [
+              17.38,
+              26.01,
+              10.25,
+              6.03
+            ]
+          ]
+        },
+        "tablet": {
+          "image": "transaksi-satuan-tablet-mutasi",
+          "alt": "Riwayat Kartu Stok memperlihatkan pembelian dan penjualan Teh Lemon pada tablet",
+          "marks": [
+            [
+              10.24,
+              70.23,
+              5.35,
+              5.84
+            ],
+            [
+              10.24,
+              28.71,
+              5.13,
+              5.85
+            ]
+          ]
+        }
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/laporan/kartu-stok/",
+        "label": "Cara membaca dan menyaring Kartu Stok"
+      },
+      {
+        "path": "/tutorial/barang-stok/multi-satuan/",
+        "label": "Cara mengubah satuan barang"
       }
     ]
   }

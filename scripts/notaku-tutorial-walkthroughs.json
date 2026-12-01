@@ -1,0 +1,405 @@
+{
+  "/tutorial/mulai-pakai/pilih-data-awal/": [
+    {"image": "notaku-onboarding.webp", "alt": "Pengenalan NotaKu dengan tombol Lewati di kiri bawah.", "marks": [[7.03, 93.65, 13.52, 3.49]]},
+    {"image": "notaku-pilih-data-awal.webp", "alt": "Pilihan Template Toko, Template Kafe, dan Mulai Kosong.", "marks": [[23.02, 29.75, 63.58, 3.49], [23.02, 45.67, 63.58, 3.49], [23.02, 65.53, 63.58, 3.49]]},
+    {"image": "notaku-dashboard.webp", "alt": "Dashboard dengan Menu, Penjualan, dan Laporan di navigasi bawah.", "marks": [[28.71, 94.71, 9.25, 2.81], [41.12, 86.8, 17.74, 7.98], [60.46, 94.71, 12.38, 2.81]]}
+  ],
+  "/tutorial/penjualan/penjualan-tunai/": [
+    {"image": "notaku-dashboard.webp", "alt": "Tombol Penjualan di tengah navigasi bawah Dashboard.", "marks": [[41.12, 86.8, 17.74, 7.98]]},
+    {"image": "notaku-pilih-item.webp", "alt": "Produk Contoh seharga Rp8.000 dengan tombol tambah di sebelah kanan.", "marks": [[23.24, 23.31, 31.42, 3.82], [82.85, 26.27, 10.42, 4.69]]},
+    {"image": "notaku-keranjang.webp", "alt": "Keranjang berisi satu Produk Contoh dan tombol Checkout di bawah.", "marks": [[28.81, 92.68, 68.39, 6.01]]},
+    {"image": "notaku-checkout.webp", "alt": "Checkout Penjualan dengan jenis pembayaran Tunai dan tombol Bayar.", "marks": [[6.22, 18.7, 11.83, 3.49], [43.95, 91.08, 12.09, 3.49]]},
+    {"image": "notaku-simpan.webp", "alt": "Bayar Penjualan dengan Kas Utama, tombol Uang Pas, dan tombol Simpan.", "marks": [[49.85, 7.42, 47.36, 7.98], [40.63, 39.84, 18.73, 3.49], [42.31, 93.97, 15.36, 3.49]]},
+    {"image": "notaku-nota.webp", "alt": "Nota penjualan Rp8.000 dengan tombol Bagikan di bawahnya.", "marks": [[68.9, 87.2, 16.19, 3.49]]}
+  ],
+  "/tutorial/mulai-pakai/kenali-dashboard/": [
+    {"image": "notaku-home.webp", "alt": "Pilihan periode dan Ringkasan Penjualan pada Dashboard.", "marks": [[6.47, 37.4, 80.12, 3.27], [7.29, 44.59, 48.7, 3.27]]},
+    {"image": "notaku-home.webp", "alt": "Angka penjualan, transaksi, dan bagian Laba Usaha.", "marks": [[7.29, 51.67, 24.79, 2.95], [49.02, 51.67, 24.48, 2.95], [3.02, 86.02, 22.1, 3.27]]}
+  ],
+  "/tutorial/mulai-pakai/notifikasi/": [
+    {"image": "notaku-home.webp", "alt": "Ikon lonceng Notifikasi di Dashboard.", "marks": [[83.11, 1.31, 13.59, 6.12]]},
+    {"image": "notaku-notifikasi.webp", "alt": "Kategori notifikasi stok, kedaluwarsa, hutang, dan piutang.", "marks": [[21.02, 12.31, 62.22, 3.38], [21.02, 23.53, 62.75, 3.38], [21.02, 34.75, 62.75, 3.38], [21.02, 45.97, 62.75, 3.38]]}
+  ],
+  "/tutorial/mulai-pakai/bantuan-di-aplikasi/": [
+    {"image": "notaku-home.webp", "alt": "Ikon tanda tanya untuk membuka Panduan Dashboard.", "marks": [[71.46, 1.31, 13.59, 6.12]]},
+    {"image": "notaku-panduan-dashboard.webp", "alt": "Panel penjelasan untuk membaca Dashboard.", "marks": [[3.02, 5.9, 57.0, 4.26]]}
+  ],
+  "/tutorial/data/tambah-barang/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Data Barang di bagian Data.", "marks": [[17.4, 10.67, 20.08, 2.95]]},
+    {"image": "notaku-barang.webp", "alt": "Tombol Tambah Barang dan contoh barang yang sudah ada.", "marks": [[75.74, 0.38, 11.65, 5.24], [23.74, 30.44, 27.4, 3.27]]},
+    {"image": "notaku-form-barang.webp", "alt": "Form barang dengan kolom nama, harga, dan stok awal.", "marks": [[3.02, 39.6, 25.25, 3.27], [3.02, 61.31, 20.57, 3.27], [50.62, 61.31, 35.18, 3.27], [3.02, 76.42, 18.94, 3.27]]},
+    {"image": "notaku-form-barang-1.webp", "alt": "Kolom barcode, kedaluwarsa, dan tombol Simpan.", "marks": [[3.02, 55.59, 16.11, 3.27], [3.02, 66.44, 57.46, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/tambah-menu/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Data Menu di bagian Data.", "marks": [[65.27, 10.67, 17.92, 2.95]]},
+    {"image": "notaku-data-menu.webp", "alt": "Tombol tambah di daftar Menu.", "marks": [[75.74, 0.38, 11.65, 5.24]]},
+    {"image": "notaku-form-data-menu.webp", "alt": "Kolom nama, harga jual, dan tombol simpan menu.", "marks": [[3.02, 39.6, 22.76, 3.27], [3.02, 61.31, 20.57, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/tambah-jasa/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Data Jasa di bagian Data.", "marks": [[17.4, 19.15, 16.8, 2.95]]},
+    {"image": "notaku-jasa.webp", "alt": "Tombol tambah di daftar Jasa.", "marks": [[75.74, 0.38, 11.65, 5.24]]},
+    {"image": "notaku-form-jasa.webp", "alt": "Kolom nama, harga jual, dan tombol simpan jasa.", "marks": [[3.02, 39.6, 21.45, 3.27], [3.02, 61.31, 20.57, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/pengaturan-barang/": [
+    {"image": "notaku-barang-opsi.webp", "alt": "Opsi Pengaturan barang di menu Data Barang.", "marks": [[57.62, 8.17, 36.07, 3.27]]},
+    {"image": "notaku-pengaturan-barang.webp", "alt": "Sakelar stok minus dan pengingat stok menipis.", "marks": [[14.96, 19.66, 66.27, 5.68], [14.96, 30.77, 41.32, 3.27]]}
+  ],
+  "/tutorial/data/kategori-satuan/": [
+    {"image": "notaku-barang-pilih-kategori.webp", "alt": "Daftar kategori barang dan tombol Tambah.", "marks": [[6.91, 14.57, 68.69, 3.38], [42.09, 94.07, 15.81, 3.27]]},
+    {"image": "notaku-barang-tambah-kategori.webp", "alt": "Form nama kategori dan tombol Simpan.", "marks": [[3.02, 81.68, 16.38, 3.27], [42.55, 94.07, 14.88, 3.27]]},
+    {"image": "notaku-barang-pilih-satuan.webp", "alt": "Daftar satuan barang dan tombol Tambah.", "marks": [[6.91, 14.57, 84.23, 3.38], [42.09, 94.07, 15.81, 3.27]]},
+    {"image": "notaku-barang-tambah-satuan.webp", "alt": "Form nama satuan dan tombol Simpan.", "marks": [[3.02, 81.68, 29.96, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/cari-item/": [
+    {"image": "notaku-barang.webp", "alt": "Daftar Data Barang dengan pencarian dan ikon pemindai.", "marks": [[3.02, 20.9, 13.59, 6.12], [86.29, 22.21, 7.76, 3.49], [66.27, 1.36, 7.27, 3.27]]},
+    {"image": "notaku-barang-filter.webp", "alt": "Pilihan pengurutan, kategori, satuan, dan tombol Terapkan.", "marks": [[7.51, 9.48, 13.46, 2.95], [7.51, 40.17, 64.67, 2.95], [7.51, 52.39, 64.67, 2.95], [41.12, 93.46, 17.75, 3.27]]},
+    {"image": "notaku-barang-row.webp", "alt": "Menu tindakan pada satu barang.", "marks": [[52.7, 38.6, 36.07, 3.27], [52.7, 57.81, 36.07, 3.27], [52.7, 51.4, 36.07, 3.27]]}
+  ],
+  "/tutorial/data/tambah-pelanggan/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Pelanggan pada Menu.", "marks": [[65.27, 19.15, 17.56, 2.95]]},
+    {"image": "notaku-pelanggan.webp", "alt": "Tombol plus di daftar pelanggan.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-form-pelanggan.webp", "alt": "Form pelanggan dan tombol Simpan.", "marks": [[3.02, 7.53, 31.29, 3.27], [3.02, 18.38, 14.01, 3.27], [3.02, 29.23, 14.2, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/tambah-supplier/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Supplier pada Menu.", "marks": [[17.4, 27.63, 14.01, 2.95]]},
+    {"image": "notaku-supplier.webp", "alt": "Tombol plus di daftar supplier.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-form-supplier.webp", "alt": "Form supplier dan tombol Simpan.", "marks": [[3.02, 7.53, 27.16, 3.27], [3.02, 18.38, 14.01, 3.27], [3.02, 29.23, 14.2, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/data/excel-barang/": [
+    {"image": "notaku-impor-barang.webp", "alt": "Tombol Unduh Template pada halaman Import & Export.", "marks": [[35.06, 20.32, 29.86, 3.27]]},
+    {"image": "notaku-excel-barang-identitas.webp", "alt": "Kolom A sampai E di Template Barang untuk jenis BARANG, dengan judul kolom di baris pertama.", "marks": [[6.5, 20.2, 92.6, 25.8], [38, 47.1, 26.6, 51.7]]},
+    {"image": "notaku-excel-barang-angka.webp", "alt": "Kolom F sampai I dengan contoh nilai stok dan harga untuk jenis BARANG.", "marks": [[9.0, 20.2, 90.0, 25.8]]},
+    {"image": "notaku-excel-barang-pelengkap.webp", "alt": "Kolom J sampai M berisi supplier, barcode, keterangan, dan aktif untuk jenis BARANG.", "marks": [[7.7, 20.2, 91.0, 25.8]]},
+    {"image": "notaku-impor-barang.webp", "alt": "Tombol Pilih File Import pada halaman Import & Export.", "marks": [[35.55, 26.77, 28.88, 3.27]]},
+    {"image": "notaku-excel-import-sukses-barang.webp", "alt": "Progress Import selesai di 100% dengan Tambah 2 dan Gagal 0.", "marks": [[81.63, 42.38, 11.2, 3.27], [33.62, 49.14, 11.95, 5.51], [13.46, 57.06, 9.1, 5.51]]}
+  ],
+  "/tutorial/data/excel-data-menu/": [
+    {"image": "notaku-impor-data-menu.webp", "alt": "Tombol Unduh Template pada halaman Import & Export.", "marks": [[35.06, 20.32, 29.86, 3.27]]},
+    {"image": "notaku-excel-data-menu-identitas.webp", "alt": "Kolom A sampai E di Template Barang untuk jenis MENU, dengan judul kolom di baris pertama.", "marks": [[6.5, 20.2, 92.6, 25.8], [38, 47.1, 26.6, 51.7]]},
+    {"image": "notaku-excel-data-menu-angka.webp", "alt": "Kolom F sampai I dengan contoh nilai stok dan harga untuk jenis MENU.", "marks": [[9.0, 20.2, 90.0, 25.8]]},
+    {"image": "notaku-excel-data-menu-pelengkap.webp", "alt": "Kolom J sampai M berisi supplier, barcode, keterangan, dan aktif untuk jenis MENU.", "marks": [[7.7, 20.2, 91.0, 25.8]]},
+    {"image": "notaku-impor-data-menu.webp", "alt": "Tombol Pilih File Import pada halaman Import & Export.", "marks": [[35.55, 26.77, 28.88, 3.27]]},
+    {"image": "notaku-excel-import-sukses-data-menu.webp", "alt": "Progress Import selesai di 100% dengan Tambah 2 dan Gagal 0.", "marks": [[81.63, 42.38, 11.2, 3.27], [33.62, 49.14, 11.95, 5.51], [13.46, 57.06, 9.1, 5.51]]}
+  ],
+  "/tutorial/data/excel-jasa/": [
+    {"image": "notaku-impor-jasa.webp", "alt": "Tombol Unduh Template pada halaman Import & Export.", "marks": [[35.06, 20.32, 29.86, 3.27]]},
+    {"image": "notaku-excel-jasa-identitas.webp", "alt": "Kolom A sampai E di Template Barang untuk jenis JASA, dengan judul kolom di baris pertama.", "marks": [[6.5, 20.2, 92.6, 25.8], [38, 47.1, 26.6, 51.7]]},
+    {"image": "notaku-excel-jasa-angka.webp", "alt": "Kolom F sampai I dengan contoh nilai stok dan harga untuk jenis JASA.", "marks": [[9.0, 20.2, 90.0, 25.8]]},
+    {"image": "notaku-excel-jasa-pelengkap.webp", "alt": "Kolom J sampai M berisi supplier, barcode, keterangan, dan aktif untuk jenis JASA.", "marks": [[7.7, 20.2, 91.0, 25.8]]},
+    {"image": "notaku-impor-jasa.webp", "alt": "Tombol Pilih File Import pada halaman Import & Export.", "marks": [[35.55, 26.77, 28.88, 3.27]]},
+    {"image": "notaku-excel-import-sukses-jasa.webp", "alt": "Progress Import selesai di 100% dengan Tambah 2 dan Gagal 0.", "marks": [[81.63, 42.38, 11.2, 3.27], [33.62, 49.14, 11.95, 5.51], [13.46, 57.06, 9.1, 5.51]]}
+  ],
+  "/tutorial/data/excel-pelanggan/": [
+    {"image": "notaku-impor-pelanggan.webp", "alt": "Tombol Unduh Template pada halaman Import & Export.", "marks": [[35.06, 20.32, 29.86, 3.27]]},
+    {"image": "notaku-excel-pelanggan-identitas.webp", "alt": "Sheet Template Pelanggan dengan judul kolom di baris pertama dan contoh nomor HP yang diawali nol.", "marks": [[6.6, 20.3, 92.2, 25.7], [37, 47.2, 21.9, 24.7]]},
+    {"image": "notaku-impor-pelanggan.webp", "alt": "Tombol Pilih File Import pada halaman Import & Export.", "marks": [[35.55, 26.77, 28.88, 3.27]]},
+    {"image": "notaku-excel-import-sukses-pelanggan.webp", "alt": "Progress Import selesai di 100% dengan Tambah 2 dan Gagal 0.", "marks": [[81.63, 42.38, 11.2, 3.27], [33.62, 49.14, 11.95, 5.51], [68.47, 49.14, 9.1, 5.51]]}
+  ],
+  "/tutorial/data/excel-supplier/": [
+    {"image": "notaku-impor-supplier.webp", "alt": "Tombol Unduh Template pada halaman Import & Export.", "marks": [[35.06, 20.32, 29.86, 3.27]]},
+    {"image": "notaku-excel-supplier-identitas.webp", "alt": "Sheet Template Supplier dengan judul kolom di baris pertama dan contoh nomor HP yang diawali nol.", "marks": [[6.6, 20.3, 92.2, 25.7], [37, 47.2, 21.9, 24.7]]},
+    {"image": "notaku-impor-supplier.webp", "alt": "Tombol Pilih File Import pada halaman Import & Export.", "marks": [[35.55, 26.77, 28.88, 3.27]]},
+    {"image": "notaku-excel-import-sukses-supplier.webp", "alt": "Progress Import selesai di 100% dengan Tambah 2 dan Gagal 0.", "marks": [[81.63, 42.38, 11.2, 3.27], [33.62, 49.14, 11.95, 5.51], [68.47, 49.14, 9.1, 5.51]]}
+  ],
+  "/tutorial/penjualan/penjualan-tempo/": [
+    {"image": "notaku-jual-checkout.webp", "alt": "Pilihan Tempo pada Checkout Penjualan.", "marks": [[39.75, 8.76, 28.49, 3.27], [53.8, 18.81, 30.59, 3.27]]},
+    {"image": "notaku-jual-pelanggan.webp", "alt": "Pelanggan Demo pada daftar pilihan.", "marks": [[6.91, 14.57, 84.23, 3.38]]},
+    {"image": "notaku-jual-tempo-bayar.webp", "alt": "Kolom uang muka dan tombol Simpan Piutang.", "marks": [[35.06, 32.45, 29.86, 3.27], [35.49, 94.07, 29.01, 3.27]]}
+  ],
+  "/tutorial/penjualan/atur-keranjang-jual/": [
+    {"image": "notaku-edit-keranjang.webp", "alt": "Panel edit jumlah dan harga item penjualan.", "marks": [[76.65, 54.3, 10.47, 4.71], [3.02, 61.91, 20.57, 3.27], [3.02, 72.76, 13.66, 3.27]]},
+    {"image": "notaku-biaya-jual.webp", "alt": "Panel Rincian Biaya penjualan.", "marks": [[3.02, 43.11, 18.44, 3.27], [3.02, 53.58, 11.42, 3.27], [3.02, 64.05, 19.48, 3.27]]}
+  ],
+  "/tutorial/penjualan/tunda-penjualan/": [
+    {"image": "notaku-jual-keranjang.webp", "alt": "Tombol Tunda di kiri bawah keranjang penjualan.", "marks": [[12.87, 94.05, 12.55, 3.27]]},
+    {"image": "notaku-jual-tunda-isi.webp", "alt": "Entri dan tombol Lanjutkan Penjualan di daftar Data Tunda.", "marks": [[6.95, 15.81, 26.93, 3.27], [35.15, 29.9, 36.61, 3.27]]}
+  ],
+  "/tutorial/penjualan/riwayat-penjualan/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Penjualan di bagian Transaksi.", "marks": [[17.4, 39.3, 16.49, 2.95]]},
+    {"image": "notaku-riwayat-jual-isi.webp", "alt": "Filter tanggal pada riwayat Penjualan.", "marks": [[3.02, 32.61, 15.6, 3.27]]},
+    {"image": "notaku-jual-nota-lama.webp", "alt": "Tombol Bagikan pada nota yang dibuka kembali.", "marks": [[69.14, 87.31, 15.7, 3.27]]}
+  ],
+  "/tutorial/penjualan/retur-penjualan/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Retur Penjualan di bagian Transaksi.", "marks": [[17.4, 56.26, 25.21, 2.95]]},
+    {"image": "notaku-retur-jual.webp", "alt": "Tombol buat retur pada daftar retur penjualan.", "marks": [[87.37, 0.0, 12.62, 6.06]]},
+    {"image": "notaku-form-retur-jual.webp", "alt": "Tombol memilih transaksi penjualan asal.", "marks": [[40.37, 11.9, 27.25, 3.27]]},
+    {"image": "notaku-retur-jual-pilih.webp", "alt": "Tombol memilih barang yang akan diretur.", "marks": [[37.72, 24.48, 32.55, 3.27]]},
+    {"image": "notaku-retur-jual-jumlah.webp", "alt": "Jumlah barang kembali dan tombol Terapkan Pilihan.", "marks": [[5.88, 32.21, 35.65, 3.27], [35.89, 94.07, 36.21, 3.27]]},
+    {"image": "notaku-retur-jual-simpan.webp", "alt": "Alasan, akun pengembalian dana, dan tombol Simpan Retur.", "marks": [[3.02, 34.24, 23.79, 3.27], [3.02, 49.3, 31.71, 3.27], [60.83, 93.68, 24.98, 3.27]]}
+  ],
+  "/tutorial/pembelian/pembelian-tunai/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Pembelian di bagian Transaksi.", "marks": [[65.27, 39.3, 17.53, 2.95]]},
+    {"image": "notaku-riwayat-beli.webp", "alt": "Tombol plus di kanan atas riwayat Pembelian.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-beli-keranjang.webp", "alt": "Barang contoh dan tombol checkout pembelian.", "marks": [[6.22, 26.72, 79.51, 3.27], [53.94, 94.05, 18.14, 3.27]]},
+    {"image": "notaku-beli-checkout.webp", "alt": "Checkout pembelian dengan supplier dan opsi Tunai.", "marks": [[41.81, 8.76, 24.36, 3.27], [6.47, 18.81, 11.35, 3.27], [44.19, 91.19, 11.6, 3.27]]},
+    {"image": "notaku-beli-bayar.webp", "alt": "Layar pembayaran pembelian dan tombol Simpan.", "marks": [[40.87, 39.95, 18.24, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/pembelian/pembelian-tempo/": [
+    {"image": "notaku-beli-checkout.webp", "alt": "Pilihan supplier dan Tempo pada Checkout Pembelian.", "marks": [[41.81, 8.76, 24.36, 3.27], [53.8, 18.81, 29.93, 3.27]]},
+    {"image": "notaku-beli-supplier.webp", "alt": "Supplier Demo Toko di daftar pilihan.", "marks": [[6.91, 14.57, 84.23, 3.38]]},
+    {"image": "notaku-beli-tempo-bayar.webp", "alt": "Uang muka pembelian dan tombol simpan hutang.", "marks": [[35.06, 32.45, 29.86, 3.27], [35.82, 94.07, 28.35, 3.27]]}
+  ],
+  "/tutorial/pembelian/tunda-pembelian/": [
+    {"image": "notaku-beli-keranjang.webp", "alt": "Tombol Tunda pada pemilihan barang pembelian.", "marks": [[12.87, 94.05, 12.55, 3.27]]},
+    {"image": "notaku-beli-tunda-isi.webp", "alt": "Entri dan tombol Lanjutkan Pembelian di daftar Data Tunda.", "marks": [[6.95, 15.81, 26.93, 3.27], [34.55, 29.9, 37.82, 3.27]]}
+  ],
+  "/tutorial/pembelian/riwayat-pembelian/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Pembelian untuk membuka riwayat.", "marks": [[65.27, 39.3, 17.53, 2.95]]},
+    {"image": "notaku-riwayat-beli-isi.webp", "alt": "Pilihan tanggal di halaman Pembelian.", "marks": [[3.02, 32.61, 15.6, 3.27]]},
+    {"image": "notaku-beli-nota-lama.webp", "alt": "Nota pembelian yang dibuka dari riwayat.", "marks": [[74.75, 0.38, 11.65, 5.24], [69.14, 87.31, 15.7, 3.27]]}
+  ],
+  "/tutorial/pembelian/retur-pembelian/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Retur Pembelian di bagian Transaksi.", "marks": [[65.27, 56.26, 26.25, 2.95]]},
+    {"image": "notaku-retur-beli.webp", "alt": "Tombol buat retur pada daftar retur pembelian.", "marks": [[87.37, 0.0, 12.62, 6.06]]},
+    {"image": "notaku-form-retur-beli.webp", "alt": "Tombol memilih transaksi pembelian asal.", "marks": [[39.76, 11.9, 28.46, 3.27]]},
+    {"image": "notaku-retur-beli-pilih.webp", "alt": "Tombol memilih barang dalam retur pembelian.", "marks": [[37.72, 24.48, 32.55, 3.27]]},
+    {"image": "notaku-retur-beli-jumlah.webp", "alt": "Jumlah barang ke supplier dan tombol Terapkan Pilihan.", "marks": [[5.88, 32.21, 35.65, 3.27], [35.89, 94.07, 36.21, 3.27]]},
+    {"image": "notaku-retur-beli-simpan.webp", "alt": "Alasan, akun penerima uang, dan tombol Simpan Retur.", "marks": [[3.02, 34.24, 23.79, 3.27], [3.02, 49.3, 49.0, 3.27], [60.83, 93.68, 24.98, 3.27]]}
+  ],
+  "/tutorial/stok/ubah-stok/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Perubahan Stok di bagian Stok.", "marks": [[17.4, 67.92, 25.28, 2.95]]},
+    {"image": "notaku-perubahan-stok.webp", "alt": "Tombol Ubah Stok di kanan atas halaman.", "marks": [[86.4, 0.38, 11.65, 5.24]]},
+    {"image": "notaku-form-perubahan-stok.webp", "alt": "Tombol memilih barang yang akan dikoreksi.", "marks": [[16.03, 12.83, 55.13, 3.27]]},
+    {"image": "notaku-form-perubahan-isi.webp", "alt": "Alasan perubahan dan tombol simpan pada form stok.", "marks": [[3.02, 61.13, 32.89, 3.27], [28.51, 94.07, 42.96, 3.27]]}
+  ],
+  "/tutorial/stok/alasan-perubahan/": [
+    {"image": "notaku-form-perubahan-isi.webp", "alt": "Tombol memilih alasan pada perubahan stok.", "marks": [[33.54, 66.0, 40.9, 3.27]]},
+    {"image": "notaku-alasan-stok.webp", "alt": "Tombol tambah di daftar alasan perubahan.", "marks": [[86.4, 0.38, 11.65, 5.24]]},
+    {"image": "notaku-alasan-stok-form.webp", "alt": "Nama alasan dan tombol Simpan pada form.", "marks": [[3.02, 32.08, 24.51, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/stok/cek-stok-fisik/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Cek Stok Fisik di bagian Stok.", "marks": [[65.27, 67.92, 22.72, 2.95]]},
+    {"image": "notaku-cek-stok.webp", "alt": "Tombol Mulai cek stok pada daftar pemeriksaan.", "marks": [[86.4, 0.38, 11.65, 5.24]]},
+    {"image": "notaku-form-cek-stok.webp", "alt": "Form nama, cakupan barang, dan tombol mulai pemeriksaan.", "marks": [[3.29, 7.65, 35.26, 3.27], [30.08, 29.08, 39.82, 3.27], [36.63, 93.95, 34.72, 3.27]]},
+    {"image": "notaku-stok-fisik-detail.webp", "alt": "Kolom jumlah fisik dan tombol simpan hasil hitung.", "marks": [[53.0, 52.52, 17.24, 2.62], [53.0, 54.76, 32.28, 3.27], [36.13, 73.19, 35.73, 3.27]]},
+    {"image": "notaku-stok-fisik-detail.webp", "alt": "Pilihan menyimpan sementara dan meninjau selisih pemeriksaan.", "marks": [[11.48, 93.97, 29.69, 3.27], [59.21, 93.97, 28.9, 3.27]]}
+  ],
+  "/tutorial/keuangan/tambah-kas-bank/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Kas/Bank di bagian Data.", "marks": [[65.27, 27.63, 16.26, 2.95]]},
+    {"image": "notaku-kas-bank.webp", "alt": "Tombol plus pada daftar Kas/Bank.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-form-kas-bank.webp", "alt": "Form nama Kas/Bank dan jenis penyimpanan.", "marks": [[3.02, 7.53, 29.79, 3.27], [3.02, 18.38, 33.63, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/saldo-awal-kas/": [
+    {"image": "notaku-kas-bank.webp", "alt": "Menu tindakan pada baris Kas Utama di bagian Kas/Bank.", "marks": [[20.28, 28.94, 20.68, 3.27], [81.5, 31.23, 12.6, 6.78]]},
+    {"image": "notaku-kas-bank-opsi.webp", "alt": "Pilihan Atur saldo awal di menu per akun.", "marks": [[52.7, 39.79, 36.07, 3.27]]},
+    {"image": "notaku-kas-saldo-form.webp", "alt": "Tanggal, jumlah saldo awal, dan tombol Simpan.", "marks": [[3.02, 20.22, 34.7, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/catatan-kas/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Catatan Kas Manual di bagian Keuangan.", "marks": [[17.4, 79.59, 30.12, 2.95]]},
+    {"image": "notaku-catatan-kas.webp", "alt": "Tombol plus pada Catatan Kas Manual.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-form-catatan-kas.webp", "alt": "Pilihan arah uang dan kategori pencatatan.", "marks": [[18.04, 12.01, 23.24, 3.27], [65.54, 12.01, 22.66, 3.27], [41.59, 18.54, 24.8, 3.27]]},
+    {"image": "notaku-form-catatan-kas.webp", "alt": "Kas/Bank, jumlah, dan tombol simpan pencatatan kas.", "marks": [[29.55, 31.23, 48.88, 3.27], [3.02, 36.34, 14.68, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/kategori-kas/": [
+    {"image": "notaku-form-catatan-kas.webp", "alt": "Pilihan arah kas dan pemilih kategori.", "marks": [[18.04, 12.01, 23.24, 3.27], [65.54, 12.01, 22.66, 3.27], [41.59, 18.54, 24.8, 3.27]]},
+    {"image": "notaku-kas-kategori.webp", "alt": "Daftar kategori uang masuk, pengelompokan, dan tombol tambah.", "marks": [[86.4, 0.38, 11.65, 5.24], [4.09, 14.99, 33.87, 3.27], [4.09, 45.41, 33.9, 3.27]]},
+    {"image": "notaku-kas-kategori-form.webp", "alt": "Form nama kategori dan tombol Simpan.", "marks": [[3.02, 45.43, 27.16, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/transfer-kas/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Transfer Kas di bagian Keuangan.", "marks": [[65.27, 79.59, 20.67, 2.95]]},
+    {"image": "notaku-transfer-isi.webp", "alt": "Tombol plus pada halaman Transfer Kas.", "marks": [[88.34, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-form-transfer.webp", "alt": "Akun asal dan tujuan, jumlah transfer, dan biaya admin.", "marks": [[41.31, 8.76, 25.36, 3.27], [39.36, 15.1, 29.26, 3.27], [3.02, 26.56, 29.87, 3.27], [3.02, 36.43, 23.31, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/piutang-manual/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Piutang di bagian Transaksi.", "marks": [[17.4, 47.78, 13.27, 2.95]]},
+    {"image": "notaku-piutang.webp", "alt": "Tombol tambah piutang manual.", "marks": [[88.34, 0.38, 9.7, 5.24]]},
+    {"image": "notaku-form-piutang.webp", "alt": "Form bon dengan pilihan pelanggan, akun, jumlah, dan tombol Simpan.", "marks": [[39.75, 8.76, 28.49, 3.27], [32.42, 15.1, 43.15, 3.27], [3.02, 32.91, 34.97, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/bayar-piutang/": [
+    {"image": "notaku-piutang.webp", "alt": "Contoh pelanggan yang masih punya tagihan terbuka.", "marks": [[7.53, 40.9, 35.17, 3.6]]},
+    {"image": "notaku-piutang-detail.webp", "alt": "Tombol Bayar Piutang di detail tagihan.", "marks": [[37.13, 94.07, 25.73, 3.27]]},
+    {"image": "notaku-piutang-bayar.webp", "alt": "Nominal pembayaran, pembagian, dan tombol Simpan dan Cetak.", "marks": [[3.29, 50.03, 38.65, 3.27], [35.46, 75.09, 36.27, 2.95], [59.05, 93.68, 29.08, 3.27]]},
+    {"image": "notaku-piutang.webp", "alt": "Tautan Lihat riwayat pembayaran pada daftar piutang.", "marks": [[31.03, 22.58, 45.92, 3.27]]}
+  ],
+  "/tutorial/keuangan/hutang-manual/": [
+    {"image": "notaku-menu.webp", "alt": "Kartu Hutang di bagian Transaksi.", "marks": [[65.27, 47.78, 12.69, 2.95]]},
+    {"image": "notaku-hutang-isi.webp", "alt": "Tombol tambah hutang manual.", "marks": [[88.34, 0.38, 9.7, 5.24]]},
+    {"image": "notaku-form-hutang.webp", "alt": "Form bon dengan pilihan supplier, akun, jumlah, dan tombol Simpan.", "marks": [[41.81, 8.76, 24.36, 3.27], [34.47, 15.1, 39.04, 3.27], [3.02, 32.91, 34.31, 3.27], [42.55, 94.07, 14.88, 3.27]]}
+  ],
+  "/tutorial/keuangan/bayar-hutang/": [
+    {"image": "notaku-hutang-isi.webp", "alt": "Contoh supplier yang masih punya tagihan terbuka.", "marks": [[7.53, 40.9, 41.1, 3.6]]},
+    {"image": "notaku-hutang-detail.webp", "alt": "Tombol Bayar Hutang di detail tagihan.", "marks": [[37.46, 94.07, 25.07, 3.27]]},
+    {"image": "notaku-hutang-bayar.webp", "alt": "Nominal pembayaran, pembagian, dan tombol Simpan dan Cetak.", "marks": [[3.29, 50.03, 38.65, 3.27], [35.46, 75.09, 36.27, 2.95], [59.05, 93.68, 29.08, 3.27]]},
+    {"image": "notaku-hutang-isi.webp", "alt": "Tautan Lihat riwayat pembayaran pada daftar hutang.", "marks": [[31.03, 22.58, 45.92, 3.27]]}
+  ],
+  "/tutorial/laporan/ringkasan-penjualan/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Penjualan (Ringkasan Nota) pada halaman Laporan.", "marks": [[17.4, 10.67, 30.12, 2.95]]},
+    {"image": "notaku-lap-penjualan.webp", "alt": "Tampilan awal Penjualan (Ringkasan Nota) dengan bagian yang perlu diperiksa.", "marks": [[3.02, 56.53, 15.6, 3.27], [20.62, 14.63, 36.2, 2.95], [60.73, 33.63, 32.78, 2.95]]},
+    {"image": "notaku-lap-penjualan-1.webp", "alt": "Bagian rincian yang digunakan untuk membaca Penjualan (Ringkasan Nota).", "marks": [[3.02, 68.29, 71.26, 3.27], [74.48, 68.45, 20.35, 2.95]]}
+  ],
+  "/tutorial/laporan/penjualan-terlaris/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Penjualan Terlaris pada halaman Laporan.", "marks": [[65.27, 10.67, 28.33, 2.95]]},
+    {"image": "notaku-lap-terlaris.webp", "alt": "Tampilan awal Penjualan Terlaris dengan bagian yang perlu diperiksa.", "marks": [[3.02, 19.91, 15.6, 3.27], [3.02, 64.61, 35.02, 3.27]]},
+    {"image": "notaku-lap-terlaris.webp", "alt": "Bagian rincian yang digunakan untuk membaca Penjualan Terlaris.", "marks": [[3.02, 67.02, 34.35, 2.62], [74.48, 65.65, 20.35, 2.95]]}
+  ],
+  "/tutorial/laporan/aktivitas-penjualan/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Aktivitas Penjualan pada halaman Laporan.", "marks": [[17.4, 19.15, 30.12, 2.95]]},
+    {"image": "notaku-lap-aktivitas.webp", "alt": "Tampilan awal Aktivitas Penjualan dengan bagian yang perlu diperiksa.", "marks": [[3.02, 19.91, 15.6, 3.27], [6.39, 32.61, 58.78, 3.27]]},
+    {"image": "notaku-lap-aktivitas.webp", "alt": "Bagian rincian yang digunakan untuk membaca Aktivitas Penjualan.", "marks": [[3.02, 67.02, 19.86, 2.62], [74.48, 65.65, 20.35, 2.95]]}
+  ],
+  "/tutorial/laporan/ringkasan-pembelian/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Pembelian (Ringkasan Nota) pada halaman Laporan.", "marks": [[17.4, 30.82, 30.12, 2.95]]},
+    {"image": "notaku-lap-pembelian.webp", "alt": "Tampilan awal Pembelian (Ringkasan Nota) dengan bagian yang perlu diperiksa.", "marks": [[3.02, 56.53, 15.6, 3.27], [20.62, 14.63, 36.2, 2.95], [60.73, 33.63, 32.78, 2.95]]},
+    {"image": "notaku-lap-pembelian-1.webp", "alt": "Bagian rincian yang digunakan untuk membaca Pembelian (Ringkasan Nota).", "marks": [[3.02, 68.29, 71.26, 3.27], [74.48, 68.45, 20.35, 2.95]]}
+  ],
+  "/tutorial/laporan/pembelian-per-barang/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Pembelian per Barang pada halaman Laporan.", "marks": [[65.27, 30.82, 30.12, 2.95]]},
+    {"image": "notaku-lap-pembelian-barang.webp", "alt": "Tampilan awal Pembelian per Barang dengan bagian yang perlu diperiksa.", "marks": [[3.02, 19.91, 15.6, 3.27], [20.62, 14.63, 36.2, 2.95]]},
+    {"image": "notaku-lap-pembelian-barang.webp", "alt": "Bagian rincian yang digunakan untuk membaca Pembelian per Barang.", "marks": [[3.02, 64.61, 51.26, 3.27], [74.48, 65.65, 20.35, 2.95]]}
+  ],
+  "/tutorial/laporan/kartu-stok/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Kartu Stok pada halaman Laporan.", "marks": [[17.4, 42.48, 17.41, 2.95]]},
+    {"image": "notaku-lap-kartu-stok.webp", "alt": "Tampilan awal Kartu Stok dengan bagian yang perlu diperiksa.", "marks": [[42.77, 88.0, 22.45, 3.27], [41.19, 93.97, 25.6, 3.27]]},
+    {"image": "notaku-lap-kartu-isi.webp", "alt": "Bagian rincian yang digunakan untuk membaca Kartu Stok.", "marks": [[3.02, 28.13, 33.99, 3.27], [3.02, 69.93, 75.54, 3.6]]}
+  ],
+  "/tutorial/laporan/nilai-persediaan/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Nilai Persediaan pada halaman Laporan.", "marks": [[65.27, 42.48, 26.0, 2.95]]},
+    {"image": "notaku-lap-persediaan.webp", "alt": "Tampilan awal Nilai Persediaan dengan bagian yang perlu diperiksa.", "marks": [[75.64, 0.0, 13.59, 6.06], [20.62, 14.63, 72.6, 2.95]]},
+    {"image": "notaku-lap-persediaan.webp", "alt": "Bagian rincian yang digunakan untuk membaca Nilai Persediaan.", "marks": [[3.02, 44.67, 81.0, 3.6], [6.47, 50.18, 27.4, 3.27]]}
+  ],
+  "/tutorial/laporan/barang-tidak-laku/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Barang Tidak Laku pada halaman Laporan.", "marks": [[17.4, 50.96, 29.25, 2.95]]},
+    {"image": "notaku-lap-tidak-laku.webp", "alt": "Tampilan awal Barang Tidak Laku dengan bagian yang perlu diperiksa.", "marks": [[3.02, 32.29, 36.25, 3.27], [9.42, 23.58, 14.25, 2.62]]},
+    {"image": "notaku-lap-tidak-laku.webp", "alt": "Bagian rincian yang digunakan untuk membaca Barang Tidak Laku.", "marks": [[3.02, 49.79, 81.0, 3.6], [12.26, 67.55, 81.33, 2.62]]}
+  ],
+  "/tutorial/laporan/laporan-piutang/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Piutang Pelanggan pada halaman Laporan.", "marks": [[17.4, 62.63, 29.74, 2.95]]},
+    {"image": "notaku-lap-piutang.webp", "alt": "Tampilan awal Piutang Pelanggan dengan bagian yang perlu diperiksa.", "marks": [[6.18, 12.5, 28.2, 2.95], [6.18, 21.74, 39.62, 2.95]]},
+    {"image": "notaku-lap-piutang.webp", "alt": "Bagian rincian yang digunakan untuk membaca Piutang Pelanggan.", "marks": [[75.74, 0.38, 11.65, 5.24], [6.18, 33.93, 25.0, 3.27], [3.02, 59.83, 46.33, 3.6]]}
+  ],
+  "/tutorial/laporan/laporan-hutang/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Hutang Supplier pada halaman Laporan.", "marks": [[65.27, 62.63, 25.62, 2.95]]},
+    {"image": "notaku-lap-hutang.webp", "alt": "Tampilan awal Hutang Supplier dengan bagian yang perlu diperiksa.", "marks": [[6.18, 12.5, 28.2, 2.95], [6.18, 21.74, 39.62, 2.95]]},
+    {"image": "notaku-lap-hutang.webp", "alt": "Bagian rincian yang digunakan untuk membaca Hutang Supplier.", "marks": [[75.74, 0.38, 11.65, 5.24], [53.39, 21.74, 37.69, 2.95]]}
+  ],
+  "/tutorial/laporan/laporan-kas/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Laporan Kas pada halaman Laporan.", "marks": [[17.4, 71.11, 20.4, 2.95]]},
+    {"image": "notaku-lap-kas.webp", "alt": "Tampilan awal Laporan Kas dengan bagian yang perlu diperiksa.", "marks": [[75.74, 0.38, 11.65, 5.24], [18.49, 10.05, 21.47, 3.27], [3.02, 48.92, 15.6, 3.27]]},
+    {"image": "notaku-lap-kas.webp", "alt": "Bagian rincian yang digunakan untuk membaca Laporan Kas.", "marks": [[3.02, 58.87, 77.67, 3.6]]}
+  ],
+  "/tutorial/laporan/arus-kas/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Ringkasan Arus Kas pada halaman Laporan.", "marks": [[65.27, 71.11, 30.12, 2.95]]},
+    {"image": "notaku-lap-arus-kas.webp", "alt": "Tampilan awal Ringkasan Arus Kas dengan bagian yang perlu diperiksa.", "marks": [[3.02, 39.95, 15.6, 3.27], [15.46, 28.39, 31.33, 2.95], [62.53, 28.39, 31.33, 2.95]]},
+    {"image": "notaku-lap-arus-kas.webp", "alt": "Bagian rincian yang digunakan untuk membaca Ringkasan Arus Kas.", "marks": [[18.49, 10.05, 56.78, 3.27], [6.39, 52.7, 43.5, 3.27]]}
+  ],
+  "/tutorial/laporan/laba-rugi/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Laporan Laba Rugi pada halaman Laporan.", "marks": [[17.4, 79.59, 29.47, 2.95]]},
+    {"image": "notaku-lap-laba-rugi.webp", "alt": "Tampilan awal Laporan Laba Rugi dengan bagian yang perlu diperiksa.", "marks": [[3.02, 77.36, 15.6, 3.27], [18.49, 10.05, 56.78, 3.27]]},
+    {"image": "notaku-lap-laba-rugi.webp", "alt": "Bagian rincian yang digunakan untuk membaca Laporan Laba Rugi.", "marks": [[12.87, 27.83, 33.85, 2.95], [59.93, 27.83, 33.85, 2.95], [11.27, 53.91, 44.92, 2.95], [11.27, 60.04, 44.92, 2.95]]}
+  ],
+  "/tutorial/laporan/filter-periode/": [
+    {"image": "notaku-lap-penjualan.webp", "alt": "Tombol periode pada Laporan Penjualan.", "marks": [[3.02, 56.53, 15.6, 3.27], [6.47, 61.26, 80.12, 3.27]]},
+    {"image": "notaku-lap-periode.webp", "alt": "Pilihan rentang dan tombol Terapkan.", "marks": [[14.67, 58.09, 25.58, 3.27], [14.67, 71.51, 23.22, 3.27], [14.67, 78.23, 19.81, 3.27], [14.67, 84.96, 20.08, 3.27], [41.12, 94.07, 17.75, 3.27]]}
+  ],
+  "/tutorial/laporan/ekspor-laporan/": [
+    {"image": "notaku-lap-penjualan.webp", "alt": "Menu tindakan dan tanggal aktif di Laporan Penjualan.", "marks": [[86.42, 0.0, 12.6, 6.39], [3.02, 56.53, 15.6, 3.27]]},
+    {"image": "notaku-lap-aksi.webp", "alt": "Menu pilihan Export PDF dan Export Excel.", "marks": [[70.17, 8.17, 23.51, 3.27], [70.17, 14.58, 23.51, 3.27]]},
+    {"image": "notaku-excel-laporan-penjualan-hasil.webp", "alt": "File Excel hasil ekspor dengan nama Laporan Penjualan, periode, dan ringkasan.", "marks": [[8.5, 16.9, 54.0, 16.5]]},
+    {"image": "notaku-pdf-laporan-penjualan-hasil.webp", "alt": "Halaman PDF hasil ekspor dengan nama Laporan Penjualan dan periode.", "marks": [[3.3, 16.3, 41.0, 9.9]]}
+  ],
+  "/tutorial/pengaturan/profil-toko/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Kartu Profil Toko di bagian atas Pengaturan.", "marks": [[26.73, 9.32, 20.47, 3.27], [26.73, 12.09, 34.02, 2.95]]},
+    {"image": "notaku-profil.webp", "alt": "Kolom identitas dan tombol upload logo.", "marks": [[3.02, 7.53, 21.53, 3.27], [3.02, 17.39, 23.55, 3.27], [3.02, 29.44, 31.78, 3.27], [42.2, 64.04, 23.58, 3.27]]},
+    {"image": "notaku-profil-1.webp", "alt": "Bagian tanda tangan dan tombol simpan profil.", "marks": [[3.02, 54.45, 58.01, 3.27], [36.79, 94.07, 34.4, 3.27]]}
+  ],
+  "/tutorial/pengaturan/tema/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Menu Pengaturan Umum pada tab Pengaturan.", "marks": [[14.18, 23.99, 33.85, 3.27]]},
+    {"image": "notaku-umum-tampilan.webp", "alt": "Grup Tampilan Aplikasi dan baris Tema Aplikasi.", "marks": [[21.4, 44.48, 32.31, 3.27], [7.0, 52.36, 22.74, 2.95]]}
+  ],
+  "/tutorial/pengaturan/ukuran-teks/": [
+    {"image": "notaku-umum-tampilan.webp", "alt": "Baris Ukuran teks aplikasi pada Tampilan Aplikasi.", "marks": [[7.0, 59.51, 31.61, 2.95]]},
+    {"image": "notaku-font.webp", "alt": "Sakelar ukuran perangkat, penggeser, dan tombol simpan.", "marks": [[5.94, 19.43, 69.66, 3.38], [6.22, 73.68, 87.54, 6.12], [35.55, 94.07, 36.88, 3.27]]}
+  ],
+  "/tutorial/pengaturan/metode-hpp/": [
+    {"image": "notaku-umum-stok.webp", "alt": "Bagian Barang dan Stok dengan tautan metode HPP.", "marks": [[21.4, 15.63, 26.04, 3.27], [7.0, 23.51, 38.99, 2.95]]},
+    {"image": "notaku-hpp.webp", "alt": "Pilihan Harga beli terakhir dan Rata-rata tertimbang.", "marks": [[15.8, 15.81, 33.4, 3.27], [15.87, 68.14, 37.38, 3.27]]}
+  ],
+  "/tutorial/pengaturan/pengingat/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Pintu masuk ke Pengaturan Umum.", "marks": [[14.18, 23.99, 33.85, 3.27]]},
+    {"image": "notaku-umum-notifikasi.webp", "alt": "Empat sakelar pengingat di grup Notifikasi.", "marks": [[7.0, 33.13, 41.79, 2.95], [7.0, 40.28, 45.35, 2.95], [7.0, 47.43, 44.41, 2.95], [7.0, 54.58, 45.28, 2.95]]}
+  ],
+  "/tutorial/pengaturan/pengaturan-transaksi/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Tautan Pengaturan Umum pada tab Pengaturan.", "marks": [[14.18, 23.99, 33.85, 3.27]]},
+    {"image": "notaku-umum-transaksi.webp", "alt": "Grup Penjualan dan Pembelian dengan kedua opsi keranjang.", "marks": [[21.4, 34.86, 41.28, 3.27], [7.0, 42.74, 48.02, 2.95], [7.0, 49.89, 42.26, 2.95]]}
+  ],
+  "/tutorial/pengaturan/setting-nota/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Tautan Setting Nota pada tab Pengaturan.", "marks": [[14.18, 33.58, 23.32, 3.27]]},
+    {"image": "notaku-nota-thermal.webp", "alt": "Perluasan Nota Thermal dengan tombol Preview dan opsi logo.", "marks": [[3.02, 7.53, 28.52, 3.6], [67.46, 10.12, 13.97, 3.06], [5.94, 16.65, 55.1, 3.27]]},
+    {"image": "notaku-nota-a4.webp", "alt": "Perluasan Nota A4 dengan opsi tanda tangan dan pratinjau.", "marks": [[3.02, 15.78, 35.78, 3.6], [67.46, 18.37, 13.97, 3.06], [5.94, 58.48, 75.06, 3.27]]},
+    {"image": "notaku-nota-footer.webp", "alt": "Kolom footer dan tombol Simpan Pengaturan Nota.", "marks": [[5.94, 41.08, 25.92, 3.27], [31.6, 94.07, 44.79, 3.27]]}
+  ],
+  "/tutorial/pengaturan/setting-printer/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Tautan Setting Printer pada tab Pengaturan.", "marks": [[14.18, 43.18, 26.51, 3.27]]},
+    {"image": "notaku-printer.webp", "alt": "Jenis koneksi dan tombol Pilih Printer Thermal.", "marks": [[35.55, 45.88, 36.89, 3.27], [6.22, 39.02, 29.59, 2.95]]},
+    {"image": "notaku-printer.webp", "alt": "Ukuran kertas, format cetak, dan tombol simpan pengaturan.", "marks": [[33.72, 70.43, 40.54, 3.27], [23.78, 52.58, 60.43, 3.27], [30.0, 94.07, 47.98, 3.27]]},
+    {"image": "notaku-printer-1.webp", "alt": "Tombol uji cetak thermal dan A4.", "marks": [[37.0, 45.08, 33.98, 3.27], [33.15, 84.07, 41.69, 3.27]]}
+  ],
+  "/tutorial/pengaturan/cetak-nota/": [
+    {"image": "notaku-printer.webp", "alt": "Pilihan printer thermal pada Pengaturan.", "marks": [[35.55, 45.88, 36.89, 3.27], [30.0, 94.07, 47.98, 3.27]]},
+    {"image": "notaku-beli-nota-lama.webp", "alt": "Tombol printer thermal, ikon Cetak A4, dan opsi Bagikan.", "marks": [[20.25, 87.31, 21.49, 3.27], [74.75, 0.38, 11.65, 5.24], [69.14, 87.31, 15.7, 3.27]]}
+  ],
+  "/tutorial/pengaturan/kunci-aplikasi/": [
+    {"image": "notaku-umum-keamanan.webp", "alt": "Jalur Keamanan dan Akses pada Pengaturan Umum.", "marks": [[21.4, 54.09, 20.18, 3.27], [7.0, 61.97, 30.4, 2.95]]},
+    {"image": "notaku-keamanan-bersih.webp", "alt": "Sakelar Aktifkan keamanan.", "marks": [[20.33, 9.35, 30.37, 2.95]]},
+    {"image": "notaku-keamanan-aktif.webp", "alt": "Opsi verifikasi awal, durasi kunci kembali, dan Mode Kasir.", "marks": [[20.33, 53.15, 31.54, 2.95], [20.33, 60.54, 22.65, 2.95], [34.89, 77.06, 38.2, 3.27]]}
+  ],
+  "/tutorial/pengaturan/backup-lokal/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Tautan Backup dan Restore di tab Pengaturan.", "marks": [[14.18, 52.78, 32.15, 3.27]]},
+    {"image": "notaku-backup.webp", "alt": "Tombol Pilih Folder dan Backup Lokal Sekarang.", "marks": [[21.63, 59.76, 21.13, 3.27], [33.06, 53.55, 41.87, 3.27]]},
+    {"image": "notaku-backup.webp", "alt": "Daftar file lokal dan tombol membuat serta mengirim backup.", "marks": [[6.76, 70.48, 80.32, 2.95], [20.24, 65.53, 33.13, 3.06]]}
+  ],
+  "/tutorial/pengaturan/backup-google-drive/": [
+    {"image": "notaku-backup-drive.webp", "alt": "Panel Google Drive dan tombol hubungkan akun.", "marks": [[20.77, 71.86, 62.74, 3.38], [31.85, 85.27, 44.29, 3.27]]},
+    {"image": "notaku-backup-drive.webp", "alt": "Status koneksi sebelum cadangan ke Drive.", "marks": [[20.77, 74.74, 62.74, 2.62], [31.85, 85.27, 44.29, 3.27]]}
+  ],
+  "/tutorial/pengaturan/backup-otomatis/": [
+    {"image": "notaku-backup.webp", "alt": "Sakelar Auto Backup dan tombol Pilih Folder.", "marks": [[19.56, 22.42, 60.28, 3.27], [21.63, 59.76, 21.13, 3.27]]},
+    {"image": "notaku-backup-otomatis.webp", "alt": "Pilihan tujuan penyimpanan Auto Backup.", "marks": [[6.76, 30.5, 31.36, 2.95], [20.84, 34.9, 22.96, 3.27], [63.78, 34.9, 23.75, 3.27]]}
+  ],
+  "/tutorial/pengaturan/pulihkan-backup/": [
+    {"image": "notaku-pengaturan.webp", "alt": "Pintu masuk ke halaman cadangan dan pemulihan.", "marks": [[14.18, 52.78, 32.15, 3.27]]},
+    {"image": "notaku-backup.webp", "alt": "Tombol Restore File dan daftar file cadangan lokal.", "marks": [[64.71, 59.76, 22.16, 3.27], [6.76, 70.48, 80.32, 2.95]]},
+    {"image": "notaku-restore-konfirmasi.webp", "alt": "Konfirmasi untuk memulihkan cadangan.", "marks": [[14.07, 43.56, 27.83, 2.95]]}
+  ],
+  "/tutorial/pengaturan/reset-data/": [
+    {"image": "notaku-pengaturan-1.webp", "alt": "Tautan Reset Database di bagian bawah Pengaturan.", "marks": [[14.18, 75.65, 28.87, 3.27]]},
+    {"image": "notaku-reset.webp", "alt": "Opsi perlakuan stok dan tombol Reset Transaksi.", "marks": [[20.68, 41.31, 34.93, 2.95], [20.68, 49.35, 48.63, 2.95], [39.42, 59.62, 29.15, 3.27]]},
+    {"image": "notaku-reset-konfirmasi.webp", "alt": "Layar konfirmasi Reset Transaksi.", "marks": [[3.02, 79.19, 20.62, 3.27], [35.28, 94.07, 29.42, 3.27]]},
+    {"image": "notaku-reset.webp", "alt": "Zona Berbahaya dan tombol Reset Semua Data.", "marks": [[3.02, 68.0, 93.94, 3.6], [37.27, 88.32, 33.44, 3.27]]}
+  ],
+  "/tutorial/pengaturan/dukungan/": [
+    {"image": "notaku-pengaturan-1.webp", "alt": "Tautan Saran dan Masukan serta informasi versi aplikasi.", "marks": [[14.18, 39.33, 31.8, 3.27], [14.18, 68.13, 25.17, 3.27]]},
+    {"image": "notaku-pengaturan-1.webp", "alt": "Tautan rating dan dukungan pengembangan NotaKu.", "marks": [[14.18, 58.53, 35.18, 3.27], [14.18, 48.93, 28.25, 3.27]]}
+  ],
+  "/tutorial/data/ekspor-excel-barang/": [
+    {"image": "notaku-barang-opsi.webp", "alt": "Opsi Impor dan ekspor pada Data Barang.", "marks": [[57.62, 14.58, 36.07, 3.27]]},
+    {"image": "notaku-ekspor-barang.webp", "alt": "Pilihan ekspor sesuai filter atau ekspor seluruh data.", "marks": [[27.87, 46.92, 44.25, 3.27], [32.56, 53.38, 34.87, 3.27]]},
+    {"image": "notaku-excel-export-sukses-barang.webp", "alt": "File Tersimpan setelah mengekspor Data Barang, dengan opsi Buka File dan Bagikan.", "marks": [[7.15, 19.16, 30.54, 3.6], [7.15, 22.87, 73.75, 3.27], [16.37, 30.36, 15.88, 3.06], [45.37, 30.36, 14.25, 3.06]]}
+  ],
+  "/tutorial/data/ekspor-excel-data-menu/": [
+    {"image": "notaku-data-menu-opsi.webp", "alt": "Opsi Impor dan ekspor pada Data Menu.", "marks": [[57.62, 8.17, 36.07, 3.27]]},
+    {"image": "notaku-ekspor-data-menu.webp", "alt": "Pilihan ekspor sesuai filter atau ekspor seluruh data.", "marks": [[27.87, 46.92, 44.25, 3.27], [32.56, 53.38, 34.87, 3.27]]},
+    {"image": "notaku-excel-export-sukses-data-menu.webp", "alt": "File Tersimpan setelah mengekspor Data Menu, dengan opsi Buka File dan Bagikan.", "marks": [[7.15, 19.16, 30.54, 3.6], [7.15, 22.87, 73.75, 3.27], [16.37, 30.36, 15.88, 3.06], [45.37, 30.36, 14.25, 3.06]]}
+  ],
+  "/tutorial/data/ekspor-excel-jasa/": [
+    {"image": "notaku-jasa-opsi.webp", "alt": "Opsi Impor dan ekspor pada Data Jasa.", "marks": [[57.62, 8.17, 36.07, 3.27]]},
+    {"image": "notaku-ekspor-jasa.webp", "alt": "Pilihan ekspor sesuai filter atau ekspor seluruh data.", "marks": [[27.87, 46.92, 44.25, 3.27], [32.56, 53.38, 34.87, 3.27]]},
+    {"image": "notaku-excel-export-sukses-jasa.webp", "alt": "File Tersimpan setelah mengekspor Data Jasa, dengan opsi Buka File dan Bagikan.", "marks": [[7.15, 19.16, 30.54, 3.6], [7.15, 22.87, 73.75, 3.27], [16.37, 30.36, 15.88, 3.06], [45.37, 30.36, 14.25, 3.06]]}
+  ],
+  "/tutorial/data/ekspor-excel-pelanggan/": [
+    {"image": "notaku-pelanggan.webp", "alt": "Ikon impor dan ekspor pada daftar pelanggan.", "marks": [[76.69, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-ekspor-pelanggan.webp", "alt": "Pilihan ekspor sesuai filter atau ekspor seluruh data.", "marks": [[27.87, 49.0, 44.25, 3.27], [32.56, 55.46, 34.87, 3.27]]},
+    {"image": "notaku-excel-export-sukses-pelanggan.webp", "alt": "File Tersimpan setelah mengekspor Pelanggan, dengan opsi Buka File dan Bagikan.", "marks": [[7.15, 24.18, 30.54, 3.6], [7.15, 27.9, 84.02, 3.27], [16.37, 35.39, 15.88, 3.06], [45.37, 35.39, 14.25, 3.06]]}
+  ],
+  "/tutorial/data/ekspor-excel-supplier/": [
+    {"image": "notaku-supplier.webp", "alt": "Ikon impor dan ekspor pada daftar supplier.", "marks": [[76.69, 1.25, 7.76, 3.49]]},
+    {"image": "notaku-ekspor-supplier.webp", "alt": "Pilihan ekspor sesuai filter atau ekspor seluruh data.", "marks": [[27.87, 49.0, 44.25, 3.27], [32.56, 55.46, 34.87, 3.27]]},
+    {"image": "notaku-excel-export-sukses-supplier.webp", "alt": "File Tersimpan setelah mengekspor Supplier, dengan opsi Buka File dan Bagikan.", "marks": [[7.15, 26.26, 30.54, 3.6], [7.15, 29.98, 79.84, 3.27], [16.37, 37.47, 15.88, 3.06], [45.37, 37.47, 14.25, 3.06]]}
+  ],
+  "/tutorial/laporan/ekspor-tagihan/": [
+    {"image": "notaku-laporan.webp", "alt": "Kartu Piutang Pelanggan dan Hutang Supplier di halaman Laporan.", "marks": [[17.4, 62.63, 29.74, 2.95], [65.27, 62.63, 25.62, 2.95]]},
+    {"image": "notaku-excel-laporan-piutang-aksi.webp", "alt": "Pilihan Ekspor PDF dan Ekspor Excel pada Piutang Pelanggan.", "marks": [[58.4, 7.6, 34.51, 3.27], [58.4, 12.84, 34.51, 3.27]]},
+    {"image": "notaku-excel-laporan-piutang-xlsx.webp", "alt": "File Tersimpan untuk ekspor Excel Piutang Pelanggan.", "marks": [[7.15, 12.94, 30.54, 3.6], [7.15, 16.66, 70.94, 3.27], [16.37, 24.14, 15.88, 3.06], [45.37, 24.14, 14.25, 3.06]]},
+    {"image": "notaku-excel-laporan-hutang-pdf.webp", "alt": "File Tersimpan untuk ekspor PDF Hutang Supplier.", "marks": [[7.15, 12.94, 30.54, 3.6], [7.15, 16.66, 68.84, 3.27], [16.37, 24.14, 15.88, 3.06], [45.37, 24.14, 14.25, 3.06]]}
+  ]
+}

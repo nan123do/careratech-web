@@ -1,0 +1,203 @@
+{
+  "/tutorial/simpan-struk/scan-struk/": [
+    {"image":"rk-simpan-beranda.webp","alt":"Tombol SCAN bergambar kamera di tengah menu bawah pada Beranda.","marks":[[42.23,87.69,15.53,6.99]]},
+    {"image":"rk-simpan-pilihan.webp","alt":"Pilihan Scan dari Kamera di lembar Tambah Struk.","marks":[[4.36,61.47,91.28,11.77]]},
+    {"image":"rk-simpan-kamera-preview.webp","alt":"Pratinjau struk contoh dan keterangan Hasil OCR siap dicek.","marks":[[7.16,10.39,42.34,3.61],[7.16,19.52,85.69,40.22]]},
+    {"image":"rk-simpan-ocr-item.webp","alt":"Tombol Bawa Pilihan ke Draft di bawah daftar calon item.","marks":[[3.03,90.22,93.94,5.74]]},
+    {"image":"rk-simpan-draft.webp","alt":"Daftar Item, ringkasan Total Belanja, dan tombol Simpan Struk pada draft.","marks":[[7.16,11.12,21.31,3.28],[7.16,85.41,21.14,2.95],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/simpan-struk/pilih-foto-struk/": [
+    {"image":"rk-simpan-beranda.webp","alt":"Tombol SCAN di tengah menu bawah pada Beranda.","marks":[[42.23,87.69,15.53,6.99]]},
+    {"image":"rk-simpan-pilihan.webp","alt":"Pilihan Pilih dari Galeri di lembar Tambah Struk.","marks":[[4.36,73.84,91.28,11.77]]},
+    {"image":"rk-simpan-galeri-preview.webp","alt":"Pratinjau foto dari Galeri dan tombol Bawa Pilihan ke Draft.","marks":[[7.16,19.52,85.69,40.22],[3.03,90.22,93.94,5.74]]},
+    {"image":"rk-simpan-draft.webp","alt":"Daftar Item dan tombol Simpan Struk pada draft hasil pemindaian.","marks":[[7.16,11.12,21.31,3.28],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/simpan-struk/periksa-hasil-ocr/": [
+    {"image":"rk-simpan-ocr-utama.webp","alt":"Nama Toko, Tanggal Beli, Total Belanja, dan tindakan Ubah hasil OCR.","marks":[[23.22,19.19,18.81,2.95],[23.22,35.4,20.05,2.95],[23.22,51.6,21.14,2.95],[28.67,27.23,9.41,2.95]]},
+    {"image":"rk-simpan-ocr-item.webp","alt":"Centang pemilihan calon item dan tindakan Edit Item.","marks":[[11.04,34.28,7.28,3.28],[25.98,52.18,14.78,2.95]]},
+    {"image":"rk-simpan-ocr-item.webp","alt":"Tombol Tambah Item Manual dan Bawa Pilihan ke Draft.","marks":[[57.4,27.39,32.54,2.95],[3.03,90.22,93.94,5.74]]},
+    {"image":"rk-simpan-draft.webp","alt":"Daftar Item dan Total Belanja yang perlu dicocokkan sebelum menyimpan struk.","marks":[[7.16,11.12,21.31,3.28],[7.16,85.41,21.14,2.95],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/simpan-struk/coba-ulang-ocr/": [
+    {"image":"rk-simpan-ocr-gagal.webp","alt":"Pesan Teks belum terbaca jelas dan tombol Coba Baca OCR Lagi.","marks":[[27.69,63.89,44.62,3.28],[3.03,77.1,93.94,5.96]]},
+    {"image":"rk-simpan-ocr-gagal.webp","alt":"Tombol Scan ulang untuk mengganti foto yang sulit dibaca.","marks":[[3.03,83.66,93.94,5.96]]},
+    {"image":"rk-simpan-ocr-gagal.webp","alt":"Tombol Lanjut Isi Manual saat OCR belum menemukan tulisan.","marks":[[3.03,90.22,93.94,5.74]]},
+    {"image":"rk-simpan-draft-manual-foto.webp","alt":"Daftar Item yang diisi manual, total, dan tombol Simpan Struk.","marks":[[7.16,11.12,21.31,3.28],[7.16,85.41,21.14,2.95],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/simpan-struk/isi-struk-manual/": [
+    {"image":"rk-simpan-pilihan.webp","alt":"Pilihan Isi manual di lembar Tambah Struk.","marks":[[4.36,86.21,91.28,11.77]]},
+    {"image":"rk-simpan-manual-utama.webp","alt":"Kolom Tanggal Beli dan Nama Toko dalam Informasi Utama.","marks":[[7.16,24.71,85.69,9.26],[7.16,34.82,85.69,9.26]]},
+    {"image":"rk-simpan-manual-item.webp","alt":"Lembar Tambah Item dengan kolom Nama Produk, Jumlah, Harga, dan tombol Simpan Item.","marks":[[3.03,40.5,93.94,9.26],[3.03,50.61,46.34,9.26],[50.63,50.61,46.34,9.26],[3.03,92.85,93.94,5.74]]},
+    {"image":"rk-simpan-manual-total.webp","alt":"Ringkasan Total Belanja dari item dan tombol Simpan Struk.","marks":[[7.16,85.41,21.14,2.95],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/simpan-struk/tambah-foto-struk/": [
+    {"image":"rk-simpan-manual-foto.webp","alt":"Bagian Foto Struk Original pada formulir Tambah Struk Manual.","marks":[[7.16,16.87,33.79,3.28]]},
+    {"image":"rk-simpan-manual-foto.webp","alt":"Tombol Kamera dan Galeri di bagian Foto Struk Original.","marks":[[7.16,50.62,42.48,5.96],[50.36,50.62,42.48,5.96]]},
+    {"image":"rk-simpan-manual-foto-preview.webp","alt":"Pratinjau Foto Struk, sumber Galeri, dan tindakan Hapus Foto.","marks":[[7.16,16.99,85.69,29.29],[43.34,59.96,19.62,3.06]]},
+    {"image":"rk-simpan-manual-total.webp","alt":"Daftar Item dan tombol Simpan Struk untuk menyimpan data bersama foto.","marks":[[7.16,19.41,21.31,3.28],[3.03,92.85,93.94,5.74]]}
+  ],
+  "/tutorial/kelola-struk/kenali-beranda/": [
+    {"image":"rk-kelola-beranda.webp","alt":"Ringkasan jumlah struk dan garansi aktif pada Beranda","marks":[[22.263,34.844,18.271,3.279],[65.468,34.844,21.347,3.279]]},
+    {"image":"rk-kelola-beranda.webp","alt":"Tombol Cari Struk dan Lihat Garansi pada ringkasan Beranda","marks":[[53.627,59.333,19.069,3.607],[10.422,59.333,24.87,3.607]]}
+  ],
+  "/tutorial/kelola-struk/cari-struk/": [
+    {"image":"rk-kelola-beranda.webp","alt":"Tombol Cari Struk pada Beranda","marks":[[53.627,59.333,19.069,3.607]]},
+    {"image":"rk-kelola-filter.webp","alt":"Kolom Cari toko atau catatan pada bagian Cari & Urutkan","marks":[[6.294,15.713,87.413,6.339]]},
+    {"image":"rk-kelola-hasil.webp","alt":"Kartu Toko Kertas dalam hasil pencarian struk","marks":[[27.383,55.859,22.847,3.388]]}
+  ],
+  "/tutorial/kelola-struk/filter-urutkan-struk/": [
+    {"image":"rk-kelola-filter.webp","alt":"Pemilih tanggal pada bagian Cari & Urutkan","marks":[[9.723,24.024,73.769,3.607]]},
+    {"image":"rk-kelola-tanggal.webp","alt":"Pilihan 7 hari terakhir dan tombol Terapkan","marks":[[13.862,57.823,25.891,3.607],[40.962,93.861,18.076,3.607]]},
+    {"image":"rk-kelola-filter.webp","alt":"Tombol Terbaru yang membuka pilihan urutan","marks":[[46.913,30.805,13.611,3.279]]},
+    {"image":"rk-kelola-urut.webp","alt":"Pilihan Urutkan terbaru dan Urutkan terlama","marks":[[25.431,32.007,24.807,3.279],[25.431,37.253,25.489,3.279]]}
+  ],
+  "/tutorial/kelola-struk/favorit-struk/": [
+    {"image":"rk-kelola-hasil.webp","alt":"Ikon bintang pada kartu struk Toko Kertas","marks":[[75.518,55.859,9.174,4.372]]},
+    {"image":"rk-kelola-favorit.webp","alt":"Pilihan Favorit saja pada bagian Cari & Urutkan","marks":[[71.825,42.028,19.358,3.279]]},
+    {"image":"rk-kelola-favorit.webp","alt":"Bintang yang sudah aktif pada kartu struk Toko Kertas","marks":[[75.518,55.859,9.174,4.372]]}
+  ],
+  "/tutorial/kelola-struk/lihat-foto-struk/": [
+    {"image":"rk-kelola-hasil.webp","alt":"Kartu struk Toko Kertas dengan foto asli tersimpan","marks":[[27.383,55.859,22.847,3.388]]},
+    {"image":"rk-kelola-detail.webp","alt":"Tombol Tap untuk perbesar di atas foto struk","marks":[[62.542,53.005,26.119,2.951]]},
+    {"image":"rk-kelola-foto.webp","alt":"Area foto yang dapat diperbesar dan ikon X untuk menutupnya","marks":[[2.523,20.189,94.954,59.621],[84.174,21.501,10.55,5.027]]}
+  ],
+  "/tutorial/kelola-struk/edit-struk/": [
+    {"image":"rk-kelola-hasil.webp","alt":"Tombol Edit pada kartu struk Toko Kertas","marks":[[35.406,78.437,7.939,3.279]]},
+    {"image":"rk-kelola-edit-struk.webp","alt":"Tanggal beli dan kolom Nama Toko pada formulir edit","marks":[[7.2,53.2,86,8.5],[6.752,63.979,86.495,9.591]]},
+    {"image":"rk-kelola-edit-struk.webp","alt":"Tombol Simpan Perubahan pada formulir edit","marks":[[32.692,93.861,34.616,3.607]]}
+  ],
+  "/tutorial/kelola-struk/tambah-item-struk/": [
+    {"image":"rk-kelola-item.webp","alt":"Tombol Tambah Item pada Daftar Item","marks":[[41.498,64.576,24.839,3.607]]},
+    {"image":"rk-kelola-tambah-item.webp","alt":"Kolom Nama Produk, Jumlah, dan Harga untuk item baru","marks":[[2.853,49.319,94.294,9.591],[2.853,59.542,46.694,9.591],[50.453,59.542,46.694,9.591]]},
+    {"image":"rk-kelola-tambah-item.webp","alt":"Tombol Simpan Item pada formulir item baru","marks":[[38.044,93.861,23.912,3.607]]}
+  ],
+  "/tutorial/kelola-struk/edit-item-struk/": [
+    {"image":"rk-kelola-item.webp","alt":"Ikon pensil pada baris item dalam struk","marks":[[74.142,70.155,9.633,4.59]]},
+    {"image":"rk-kelola-edit-item.webp","alt":"Kolom Nama Produk, Jumlah, dan Harga item yang sudah tersimpan","marks":[[2.853,49.319,94.294,9.591],[2.853,59.542,46.694,9.591],[50.453,59.542,46.694,9.591]]},
+    {"image":"rk-kelola-edit-item.webp","alt":"Tombol Simpan Perubahan pada formulir edit item","marks":[[32.692,93.861,34.616,3.607]]}
+  ],
+  "/tutorial/kelola-struk/hapus-item-struk/": [
+    {"image":"rk-kelola-item.webp","alt":"Ikon tempat sampah pada baris item dalam struk","marks":[[83.615,70.155,9.633,4.59]]},
+    {"image":"rk-kelola-hapus-item.webp","alt":"Tombol Hapus pada konfirmasi penghapusan item","marks":[[70.624,54.447,11.64,3.279]]}
+  ],
+  "/tutorial/kelola-struk/arsipkan-struk/": [
+    {"image":"rk-kelola-hasil.webp","alt":"Tombol Edit pada kartu struk yang akan dipindah ke arsip","marks":[[35.406,78.437,7.939,3.279]]},
+    {"image":"rk-kelola-edit-struk.webp","alt":"Ikon tiga titik di kanan atas halaman edit struk","marks":[[88.761,1.148,7.798,3.716]]},
+    {"image":"rk-kelola-arsip-menu.webp","alt":"Pilihan Arsipkan Struk dalam menu halaman edit","marks":[[71.789,6.175,24.771,3.279]]}
+  ],
+  "/tutorial/kelola-struk/hapus-struk/": [
+    {"image":"rk-kelola-aksi.webp","alt":"Tombol Hapus Struk di bagian Aksi Struk","marks":[[41.498,91.814,23.266,3.607]]},
+    {"image":"rk-kelola-hapus-struk.webp","alt":"Tombol Hapus pada konfirmasi penghapusan struk","marks":[[71.789,54.447,11.64,3.279]]}
+  ],
+  "/tutorial/kelola-struk/bagikan-pdf/": [
+    {"image":"rk-kelola-aksi.webp","alt":"Tombol Export di bagian Aksi Struk pada detail struk","marks":[[68.278,78.148,13.407,3.607]]},
+    {"image":"rk-kelola-export-lanjut.webp","alt":"Tombol Lanjut Export pada dialog pengguna gratis","marks":[[62.556,56.888,21.417,3.279]]},
+    {"image":"rk-kelola-export-lanjut.webp","alt":"Tombol Lanjut Export yang membuka pilihan berbagi perangkat","marks":[[62.556,56.888,21.417,3.279]]}
+  ],
+  "/tutorial/garansi/tambah-garansi/": [
+    {"image":"rk-garansi-beranda-struk.webp","alt":"Struk Electronic City pada Beranda.","marks":[[28.8,35.46,24.66,2.84]]},
+    {"image":"rk-garansi-tambah-aksi.webp","alt":"Tombol Tambah Garansi di kartu item Piring Keramik.","marks":[[7.16,33.44,85.69,7.47]]},
+    {"image":"rk-garansi-tambah-form.webp","alt":"Produk, tanggal beli, dan kolom Durasi Garansi (Bulan) pada formulir tambah.","marks":[[3.03,54.51,93.94,9.04],[3.03,64.41,93.94,9.04],[3.03,74.3,93.94,9.04]]},
+    {"image":"rk-garansi-tambah-form.webp","alt":"Tombol Simpan Garansi pada formulir tambah.","marks":[[3.03,93.07,93.94,5.52]]}
+  ],
+  "/tutorial/garansi/garansi-saat-catat-struk/": [
+    {"image":"rk-garansi-manual-tambah-item.webp","alt":"Tombol Tambah Item pada struk manual.","marks":[[7.16,28.63,85.69,5.96]]},
+    {"image":"rk-garansi-manual-garansi.webp","alt":"Sakelar Produk Bergaransi, durasi dalam bulan, dan tombol Simpan Item.","marks":[[81.68,54,12.14,3.5],[3.03,61.68,93.94,9.04],[3.03,93.07,93.94,5.52]]},
+    {"image":"rk-garansi-manual-simpan.webp","alt":"Item bergaransi pada formulir dan tombol Simpan Struk.","marks":[[37.21,51.57,21.23,2.4],[3.03,93.07,93.94,5.52]]}
+  ],
+  "/tutorial/garansi/edit-garansi/": [
+    {"image":"rk-garansi-status-kartu-aktif.webp","alt":"Kartu Piring Keramik di menu Garansi yang membuka detail struk.","marks":[[3.03,42.97,93.94,20.8]]},
+    {"image":"rk-garansi-edit-aksi.webp","alt":"Tombol Edit Garansi pada item Piring Keramik.","marks":[[7.16,33.44,85.69,7.47]]},
+    {"image":"rk-garansi-edit-form.webp","alt":"Durasi Garansi (Bulan) yang diubah dan tombol Simpan Perubahan.","marks":[[3.03,74.3,93.94,9.04],[3.03,93.07,93.94,5.52]]}
+  ],
+  "/tutorial/garansi/hapus-garansi/": [
+    {"image":"rk-garansi-status-kartu-aktif.webp","alt":"Kartu Piring Keramik di menu Garansi yang membuka detail struk.","marks":[[3.03,42.97,93.94,20.8]]},
+    {"image":"rk-garansi-hapus-aksi.webp","alt":"Ikon tempat sampah di sebelah garansi Piring Keramik pada detail struk.","marks":[[79.5,42.21,9.71,4.37]]},
+    {"image":"rk-garansi-hapus-konfirmasi.webp","alt":"Tombol Hapus pada konfirmasi penghapusan garansi.","marks":[[68.45,53.57,17.48,6.12]]}
+  ],
+  "/tutorial/garansi/durasi-garansi-default/": [
+    {"image":"rk-garansi-durasi-pengaturan.webp","alt":"Menu Durasi garansi default pada bagian Keamanan & Garansi.","marks":[[20.55,44.19,51.97,3.06]]},
+    {"image":"rk-garansi-durasi-pilihan.webp","alt":"Pilihan durasi 1, 3, 6, 12, dan 24 bulan.","marks":[[6.91,14.69,84.23,3.17],[6.91,20.92,84.23,3.17],[6.91,27.15,84.23,3.17],[6.91,33.38,84.23,3.17],[6.91,39.61,84.23,3.17]]},
+    {"image":"rk-garansi-durasi-isian-awal.webp","alt":"Isian awal 24 bulan pada formulir Tambah Garansi di detail struk.","marks":[[3.03,74.3,93.94,9.04]]}
+  ],
+  "/tutorial/garansi/lihat-status-garansi/": [
+    {"image":"rk-garansi-status-list.webp","alt":"Menu Garansi dan ringkasan jumlah garansi.","marks":[[24.9,95.04,10.7,2.4],[39.12,24.68,13.75,2.4]]},
+    {"image":"rk-garansi-status-list.webp","alt":"Penyaring Semua, Aktif, Hampir habis, dan Habis.","marks":[[6.67,46.24,76.87,4.7]]},
+    {"image":"rk-garansi-status-mendesak.webp","alt":"Kartu Headphone Nirkabel yang memperlihatkan status dan tanggal habis.","marks":[[3.03,55.1,93.94,20.8]]}
+  ],
+  "/tutorial/garansi/aktifkan-pengingat-garansi/": [
+    {"image":"rk-garansi-pengingat-nonaktif.webp","alt":"Sakelar Notifikasi Garansi sebelum diaktifkan.","marks":[[19.09,32.39,26.28,2.73],[81.19,32.39,12.14,3.5]]},
+    {"image":"rk-garansi-pengingat-global-aktif.webp","alt":"Sakelar Notifikasi Garansi menyala setelah izin diberikan.","marks":[[19.09,32.39,26.28,2.73],[81.19,32.39,12.14,3.5]]},
+    {"image":"rk-garansi-pengingat-item.webp","alt":"Sakelar Pengingat untuk produk ini di bawah kartu produk.","marks":[[81.19,78.96,12.14,3.5]]},
+    {"image":"rk-garansi-pengingat-item-aktif.webp","alt":"Teks Pengingat aktif untuk item ini dan sakelarnya.","marks":[[17.59,81.31,36.24,2.4],[81.19,78.96,12.14,3.5]]}
+  ],
+  "/tutorial/garansi/pilih-mode-pengingat/": [
+    {"image":"rk-garansi-atur-mode.webp","alt":"Menu Mode pengingat pada bagian Notifikasi di Pengaturan.","marks":[[20.55,45.11,28.27,3.06]]},
+    {"image":"rk-garansi-pilih-mode.webp","alt":"Pilihan Dicek saat aplikasi dibuka dan Otomatis di latar belakang.","marks":[[6.91,14.69,84.23,3.17],[6.91,20.92,84.23,3.17]]},
+    {"image":"rk-garansi-mode-konfirmasi.webp","alt":"Tombol Aktifkan pada dialog pengingat otomatis di latar belakang.","marks":[[67.63,57.8,18.3,6.12]]},
+    {"image":"rk-garansi-mode-latar-belakang.webp","alt":"Mode Otomatis di latar belakang pada kartu Notifikasi Garansi.","marks":[[48.53,45.28,37.86,2.73]]}
+  ],
+  "/tutorial/garansi/atur-waktu-pengingat/": [
+    {"image":"rk-garansi-atur-awal.webp","alt":"Menu Pengingat awal garansi pada pengaturan notifikasi.","marks":[[20.55,48.78,58.96,3.06]]},
+    {"image":"rk-garansi-pilih-awal.webp","alt":"Pilihan H-5, H-7, H-14, dan H-30 sebelum garansi habis.","marks":[[6.91,14.69,84.23,3.17],[6.91,20.92,84.23,3.17],[6.91,27.15,84.23,3.17],[6.91,33.38,84.23,3.17]]},
+    {"image":"rk-garansi-awal-tersimpan.webp","alt":"Nilai H-14 tersimpan di samping Pengingat awal garansi.","marks":[[77.99,48.94,8.4,2.73]]}
+  ],
+  "/tutorial/premium/pahami-paket/": [
+    {"image":"rk-pengaturan-beranda.webp","alt":"Menu Premium di navigasi bawah Beranda","marks":[[60.01,94.87,12.48,2.51]]},
+    {"image":"rk-pengaturan-premium-kuota.webp","alt":"Kuota penggunaan Struk dan OCR pada halaman Premium","marks":[[7.39,14.4,56.07,3.38],[10.55,24.76,8.05,2.51],[53.25,24.76,7.02,2.51]]},
+    {"image":"rk-pengaturan-premium-bandingkan.webp","alt":"Perbandingan paket Gratis dan Premium Lifetime","marks":[[7.15,47.2,45.73,3.16],[10.79,52.86,10.21,2.84],[54,52.86,26.69,2.84]]}
+  ],
+  "/tutorial/premium/aktifkan-premium/": [
+    {"image":"rk-pengaturan-beranda.webp","alt":"Menu Premium di navigasi bawah Beranda","marks":[[60.01,94.87,12.48,2.51]]},
+    {"image":"rk-pengaturan-premium-aksi.webp","alt":"Tombol Buka Premium dengan harga contoh","marks":[[33.08,30.81,41.83,3.16]]},
+    {"image":"rk-pengaturan-premium-aktif.webp","alt":"Status Premium Sudah Aktif pada contoh tampilan Premium","marks":[[35.94,36.82,36.11,3.16]]}
+  ],
+  "/tutorial/premium/pulihkan-pembelian/": [
+    {"image":"rk-pengaturan-beranda.webp","alt":"Menu Premium di navigasi bawah Beranda","marks":[[60.01,94.87,12.48,2.51]]},
+    {"image":"rk-pengaturan-premium-aksi.webp","alt":"Tombol Restore Pembelian pada halaman Premium","marks":[[39.19,36.93,28.11,2.84]]},
+    {"image":"rk-pengaturan-premium-aktif.webp","alt":"Status Premium Sudah Aktif pada contoh tampilan Premium","marks":[[35.94,36.82,36.11,3.16]]}
+  ],
+  "/tutorial/pengaturan/atur-scan/": [
+    {"image":"rk-pengaturan-beranda.webp","alt":"Menu Pengaturan di navigasi bawah Beranda","marks":[[77.47,94.87,15.34,2.51]]},
+    {"image":"rk-pengaturan-preferensi-scan.webp","alt":"Pilihan OCR otomatis pada bagian Scan","marks":[[20.54,27.14,24.3,3.16]]},
+    {"image":"rk-pengaturan-preferensi-scan.webp","alt":"Pilihan Sumber scan utama pada bagian Scan","marks":[[20.54,36.82,52.99,3.16]]},
+    {"image":"rk-pengaturan-pilih-sumber.webp","alt":"Pilihan Kamera dan Galeri pada Sumber Scan Utama","marks":[[6.91,14.63,84.23,3.27],[6.91,20.86,84.23,3.27]]}
+  ],
+  "/tutorial/pengaturan/aktifkan-biometrik/": [
+    {"image":"rk-pengaturan-beranda.webp","alt":"Menu Pengaturan di navigasi bawah Beranda","marks":[[77.47,94.87,15.34,2.51]]},
+    {"image":"rk-pengaturan-biometrik.webp","alt":"Pilihan Biometrik saat buka aplikasi di Pengaturan","marks":[[20.54,36.97,47.47,3.16]]},
+    {"image":"rk-pengaturan-verifikasi.webp","alt":"Layar Verifikasi Biometrik dan tombol Coba Lagi","marks":[[31.11,46.36,37.76,3.49],[44.93,57.9,18.13,3.16]]}
+  ],
+  "/tutorial/pengaturan/buat-backup/": [
+    {"image":"rk-pengaturan-buka-backup.webp","alt":"Pilihan Backup dan restore data di Pengaturan","marks":[[20.54,36.04,38.01,5.46]]},
+    {"image":"rk-pengaturan-folder-utama.webp","alt":"Tombol Pilih Folder Utama di Data dan Backup","marks":[[38.21,64.17,31.57,3.16]]},
+    {"image":"rk-pengaturan-aksi-backup.webp","alt":"Tombol Backup ke Folder Utama","marks":[[33.4,36.82,41.19,3.16]]},
+    {"image":"rk-pengaturan-daftar-backup.webp","alt":"Nama file SQLite di daftar cadangan","marks":[[23.7,37.66,65.98,4.59]]}
+  ],
+  "/tutorial/pengaturan/pulihkan-backup/": [
+    {"image":"rk-pengaturan-buka-backup.webp","alt":"Pilihan Backup dan restore data di Pengaturan","marks":[[20.54,36.04,38.01,5.46]]},
+    {"image":"rk-pengaturan-daftar-backup.webp","alt":"Nama file cadangan dan tombol Restore pada barisnya","marks":[[23.7,37.66,65.98,4.59],[19.43,68.46,12.61,2.84]]},
+    {"image":"rk-pengaturan-konfirmasi-restore.webp","alt":"Judul konfirmasi Restore Backup Lokal dan tombol Restore","marks":[[26.87,39.55,59.05,3.16],[70.9,57.09,12.36,2.84]]},
+    {"image":"rk-pengaturan-beranda-dipulihkan.webp","alt":"Struk contoh yang kembali terlihat di Beranda setelah data dimuat","marks":[[28.8,57.38,25.13,2.95]]}
+  ],
+  "/tutorial/pengaturan/pulihkan-file-backup/": [
+    {"image":"rk-pengaturan-buka-backup.webp","alt":"Pilihan Backup dan restore data di Pengaturan","marks":[[20.54,36.04,38.01,5.46]]},
+    {"image":"rk-pengaturan-aksi-backup.webp","alt":"Tombol Restore dari File Backup untuk membuka pemilih file","marks":[[33.49,43.02,41,3.16]]},
+    {"image":"rk-pengaturan-konfirmasi-restore-file.webp","alt":"Dialog Restore dari File Backup dan tombol konfirmasi Restore","marks":[[26.87,39.55,59.05,3.16],[70.9,57.09,12.36,2.84]]},
+    {"image":"rk-pengaturan-beranda-dipulihkan.webp","alt":"Struk contoh yang kembali terlihat di Beranda setelah data dimuat","marks":[[28.8,57.38,25.13,2.95]]}
+  ],
+  "/tutorial/pengaturan/salin-backup/": [
+    {"image":"rk-pengaturan-daftar-backup.webp","alt":"Nama file yang akan disalin atau dibagikan","marks":[[23.7,37.66,65.98,4.59]]},
+    {"image":"rk-pengaturan-daftar-backup.webp","alt":"Tombol Simpan ke Folder Lain di daftar cadangan","marks":[[19.43,73.49,32.7,2.84]]},
+    {"image":"rk-pengaturan-daftar-backup.webp","alt":"Tombol Kirim yang membuka menu berbagi perangkat","marks":[[43.84,68.46,9.24,2.84]]}
+  ],
+  "/tutorial/pengaturan/bantuan-singkat/": [
+    {"image":"rk-pengaturan-bantuan.webp","alt":"Pilihan Bantuan singkat di bagian Bantuan & Dukungan","marks":[[20.54,46.69,56.77,3.16]]},
+    {"image":"rk-pengaturan-ringkasan-bantuan.webp","alt":"Panel Bantuan Singkat yang menjelaskan scan, garansi, dan PDF","marks":[[2.91,78.76,31.99,3.49],[9.94,83.11,87.13,4.8]]}
+  ],
+  "/tutorial/pengaturan/kirim-masukan/": [
+    {"image":"rk-pengaturan-versi.webp","alt":"Versi aplikasi Receipt Keeper di bagian Aplikasi pada Pengaturan","marks":[[20.54,76.55,56.93,3.16]]},
+    {"image":"rk-pengaturan-bantuan.webp","alt":"Pilihan Kirim masukan pada bagian Bantuan & Dukungan","marks":[[20.54,56.36,56.4,3.16]]},
+    {"image":"rk-pengaturan-bantuan.webp","alt":"Tombol Kirim masukan yang membuka draf WhatsApp","marks":[[20.54,56.36,56.4,3.16]]}
+  ]
+}

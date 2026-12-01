@@ -1,0 +1,186 @@
+{
+  "/tutorial/mulai-pakai/kenali-home/": [
+    {"image":"kendaraan-onboarding.webp","alt":"Tombol Lanjut dan Lewati pada pengenalan ServisKita","marks":[[47.71,91.43,12.57,3.27],[81.16,2.89,11.47,2.95]]},
+    {"image":"kendaraan-home.webp","alt":"Nama kendaraan terpilih, pengingat terdekat, dan biaya bulan ini di Home","marks":[[24.62,9.92,30.75,3.93],[4.36,59.99,73.51,3.6],[4.36,78.57,91.27,3.6]]},
+    {"image":"kendaraan-home.webp","alt":"Menu Pengingat, Riwayat, Analisis, dan Pengaturan di bagian bawah Home","marks":[[22.29,94.76,14.46,2.62],[44.17,95.35,11.65,2.62],[59.11,94.76,11.78,2.62],[76.03,94.76,16.15,2.62]]}
+  ],
+  "/tutorial/mulai-pakai/tambah-kendaraan/": [
+    {"image":"kendaraan-home-kosong.webp","alt":"Tombol Tambah kendaraan pertama di Home","marks":[[25.39,30.42,49.2,3.27]]},
+    {"image":"kendaraan-tambah-form.webp","alt":"Pilihan Motor dan Mobil serta kolom nama, merek, dan plat nomor","marks":[[8.33,19.92,10.78,2.95],[53,19.92,10.21,2.95],[9.4,35.38,81.18,6.12],[9.4,45.25,39.96,6.12],[50.62,45.25,39.96,6.12]]},
+    {"image":"kendaraan-tambah-km.webp","alt":"Kolom angka kilometer dan tombol Simpan pada panel Odometer Saat Ini","marks":[[4.36,83.75,91.27,6.12],[65.69,93.08,14.88,3.27]]},
+    {"image":"kendaraan-tambah-opsional.webp","alt":"Kolom model, tahun, warna, dan nama panggilan setelah detail lainnya dibuka","marks":[[9.4,49.73,12.62,3.27],[50.62,49.73,12.47,3.27],[9.4,59.59,12.88,3.27],[50.62,59.59,29.98,3.27]]},
+    {"image":"kendaraan-tambah-simpan.webp","alt":"Tombol Simpan kendaraan di bagian bawah formulir","marks":[[37.12,93.46,33.75,3.27]]}
+  ],
+  "/tutorial/kendaraan-odometer/pilih-kendaraan/": [
+    {"image":"kendaraan-home.webp","alt":"Kartu Pilih kendaraan di Home","marks":[[23.27,38.34,28.24,3.27]]},
+    {"image":"kendaraan-pemilih.webp","alt":"Nama kendaraan pada daftar Pilih kendaraan","marks":[[23.27,42.08,44.56,3.27]]},
+    {"image":"kendaraan-home.webp","alt":"Tombol Detail pada kartu kendaraan terpilih","marks":[[65.48,28.75,10.22,2.95]]},
+    {"image":"kendaraan-detail.webp","alt":"Nama kendaraan, tombol Odometer, dan bagian Daftar riwayat","marks":[[27.29,10.36,33.87,4.26],[8.18,40.97,14.22,2.62],[4.36,58.04,91.27,3.6]]}
+  ],
+  "/tutorial/kendaraan-odometer/edit-kendaraan/": [
+    {"image":"kendaraan-home.webp","alt":"Tombol Detail pada kartu kendaraan terpilih","marks":[[65.48,28.75,10.22,2.95]]},
+    {"image":"kendaraan-detail.webp","alt":"Ikon pensil Edit kendaraan di kanan atas Detail Kendaraan","marks":[[86.21,0.43,11.65,5.24]]},
+    {"image":"kendaraan-edit.webp","alt":"Kolom nama kendaraan yang sedang diubah dan tombol Simpan perubahan","marks":[[9.4,35.38,81.18,6.12],[36.95,94.94,34.08,3.27]]}
+  ],
+  "/tutorial/kendaraan-odometer/perbarui-odometer/": [
+    {"image":"kendaraan-detail.webp","alt":"Tombol pintasan Odometer di Detail Kendaraan","marks":[[8.18,40.97,14.22,2.62]]},
+    {"image":"kendaraan-odometer-isi.webp","alt":"Kolom angka KM terbaru serta tombol Simpan pada panel odometer","marks":[[4.36,83.75,91.27,6.12],[65.69,93.08,14.88,3.27]]},
+    {"image":"kendaraan-odometer-simpan.webp","alt":"Kolom Catatan dan tombol Simpan update","marks":[[4.36,62.54,15.38,3.27],[40.14,93.46,27.71,3.27]]}
+  ],
+  "/tutorial/kendaraan-odometer/arsipkan-kendaraan/": [
+    {"image":"kendaraan-detail.webp","alt":"Ikon pensil Edit kendaraan di kanan atas Detail Kendaraan","marks":[[86.21,0.43,11.65,5.24]]},
+    {"image":"kendaraan-edit-aksi.webp","alt":"Tombol Arsipkan kendaraan di bagian Aksi berisiko","marks":[[9.4,62.36,81.18,6.39]]},
+    {"image":"kendaraan-arsip-konfirmasi.webp","alt":"Judul konfirmasi dan tombol Arsipkan","marks":[[14.56,40.73,70.87,3.38],[69.51,53.52,17.47,6.39]]}
+  ],
+  "/tutorial/kendaraan-odometer/pulihkan-kendaraan/": [
+    {"image":"kendaraan-home.webp","alt":"Ikon Arsip kendaraan di kanan atas Home","marks":[[86.21,0.43,11.65,5.24]]},
+    {"image":"kendaraan-arsip.webp","alt":"Nama kendaraan yang diarsipkan dan tombol Pulihkan","marks":[[23.8,43.14,29.85,3.27],[63.56,55.67,14.36,2.95]]},
+    {"image":"kendaraan-arsip-batas.webp","alt":"Peringatan batas satu kendaraan aktif pada paket Gratis","marks":[[15.7,1.8,78,7]]}
+  ],
+  "/tutorial/kendaraan-odometer/hapus-kendaraan/": [
+    {"image":"kendaraan-detail.webp","alt":"Ikon pensil Edit kendaraan di kanan atas Detail Kendaraan","marks":[[86.21,0.43,11.65,5.24]]},
+    {"image":"kendaraan-edit-aksi.webp","alt":"Tombol Hapus kendaraan di bagian Aksi berisiko","marks":[[9.4,82.95,81.18,6.39]]},
+    {"image":"kendaraan-hapus-konfirmasi.webp","alt":"Judul konfirmasi dan tombol Hapus","marks":[[14.56,40.73,70.87,3.38],[69.51,53.52,17.47,6.39]]}
+  ],
+  "/tutorial/catatan-jenis-servis/catat-servis/": [
+    {"image":"servis-home.webp","alt":"Tombol Catat Servis pada kartu Motor Harian di Home.","marks":[[19.72,28.76,19.36,2.95]]},
+    {"image":"servis-form.webp","alt":"Kolom Tanggal servis, pemilih Jenis Servis, dan kolom Odometer saat servis.","marks":[[4.36,19.56,91.28,9.26],[4.36,32.57,91.28,10.22],[4.36,43.4,91.28,9.26]]},
+    {"image":"servis-rincian.webp","alt":"Kolom nama bengkel, nama mekanik, dan tombol Tambah item servis pada formulir.","marks":[[4.36,30.31,91.28,9.26],[4.36,40.17,91.28,9.26],[35.68,70.87,34.95,3.28]]},
+    {"image":"servis-total.webp","alt":"Tombol Simpan servis di bawah formulir.","marks":[[50.63,93.6,45.01,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/isi-km-servis-lama/": [
+    {"image":"servis-form.webp","alt":"Kolom Tanggal servis yang membuka pilihan tanggal.","marks":[[4.36,19.56,91.28,9.26]]},
+    {"image":"servis-historis.webp","alt":"Odometer saat servis berisi KM lama dengan keterangan Catatan servis historis.","marks":[[4.36,43.4,91.28,9.26],[16.87,67.42,35.05,2.95]]},
+    {"image":"servis-historis.webp","alt":"Tanggal servis dan KM historis yang perlu diperiksa sebelum mengetuk Simpan servis.","marks":[[4.36,19.56,91.28,9.26],[4.36,43.4,91.28,9.26],[50.63,93.6,45.01,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/tambah-item-servis/": [
+    {"image":"servis-rincian.webp","alt":"Tombol Tambah item servis di bagian Item servis.","marks":[[35.68,70.87,34.95,3.28]]},
+    {"image":"servis-item-editor.webp","alt":"Formulir Nama item, Jumlah, Harga satuan, dan tombol Simpan item.","marks":[[4.36,35.66,91.28,9.26],[4.36,55.39,91.28,9.26],[4.36,65.26,91.28,9.26],[4.36,90.75,91.28,6.73]]},
+    {"image":"servis-total.webp","alt":"Total biaya servis yang dihitung dari item dan tombol Simpan servis.","marks":[[23.27,20.29,27.71,2.95],[50.63,93.6,45.01,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/tambah-foto-nota/": [
+    {"image":"servis-lampiran-form.webp","alt":"Tombol Tambah foto lampiran pada formulir Catat Servis.","marks":[[4.36,43.22,91.28,6.73]]},
+    {"image":"servis-lampiran-sumber.webp","alt":"Tombol Galeri dan Kamera pada lembar Tambah lampiran.","marks":[[8.87,80.98,40.5,6.4],[50.63,80.98,40.5,6.4]]},
+    {"image":"servis-lampiran-simpan.webp","alt":"Nama lampiran, pratinjau contoh nota, dan tombol Simpan lampiran.","marks":[[4.36,39.35,91.28,9.26],[4.36,90.75,91.28,6.73]]}
+  ],
+  "/tutorial/catatan-jenis-servis/edit-servis/": [
+    {"image":"servis-riwayat.webp","alt":"Baris catatan Servis Umum dalam Daftar riwayat.","marks":[[24.34,45.92,24.68,3.28]]},
+    {"image":"servis-detail.webp","alt":"Tombol Edit servis pada bagian bawah Detail Servis.","marks":[[50.63,93.71,45.01,5.74]]},
+    {"image":"servis-edit.webp","alt":"Formulir Edit Servis dan tombol Simpan perubahan.","marks":[[4.36,19.56,91.28,9.26],[4.36,43.4,91.28,9.26],[50.63,93.6,45.01,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/hapus-servis/": [
+    {"image":"servis-riwayat.webp","alt":"Baris catatan Servis Umum yang dapat dibuka dari Riwayat Servis.","marks":[[24.34,45.92,24.68,3.28]]},
+    {"image":"servis-detail.webp","alt":"Tombol Hapus servis pada bagian bawah Detail Servis.","marks":[[4.36,93.71,45.01,5.74]]},
+    {"image":"servis-hapus.webp","alt":"Konfirmasi Hapus servis dengan tombol Hapus.","marks":[[64,51.97,17.69,6.12]]}
+  ],
+  "/tutorial/catatan-jenis-servis/tambah-jenis-servis/": [
+    {"image":"servis-pengaturan.webp","alt":"Menu Jenis Servis pada bagian Preferensi di Pengaturan.","marks":[[22.21,48.23,63.59,3.28]]},
+    {"image":"servis-jenis-tambah.webp","alt":"Kolom Nama jenis servis berisi Cek Lampu dan daftar pilihan ikon.","marks":[[4.36,22.7,91.28,9.26],[4.36,51.34,91.28,13.67]]},
+    {"image":"servis-jenis-tambah.webp","alt":"Tombol Simpan jenis servis pada lembar Tambah jenis servis.","marks":[[4.36,92.72,91.28,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/interval-jenis-servis/": [
+    {"image":"servis-jenis-menu.webp","alt":"Menu tiga titik pada jenis servis Cek Lampu dengan tindakan Ubah.","marks":[[83.46,27.38,8.74,3.5],[74.23,32.41,9.87,3.06]]},
+    {"image":"servis-jenis-interval.webp","alt":"Mode Keduanya dan kolom Setiap berapa hari serta Setiap berapa km.","marks":[[69.67,61.41,16.39,2.95],[4.36,71.02,91.28,9.26],[4.36,80.64,91.28,9.26]]},
+    {"image":"servis-jenis-interval.webp","alt":"Tombol Simpan perubahan di bawah interval pengingat bawaan.","marks":[[4.36,92.72,91.28,5.74]]}
+  ],
+  "/tutorial/catatan-jenis-servis/ubah-hapus-jenis-servis/": [
+    {"image":"servis-pengaturan.webp","alt":"Menu Jenis Servis pada Pengaturan.","marks":[[22.21,48.23,63.59,3.28]]},
+    {"image":"servis-jenis-edit.webp","alt":"Lembar Ubah jenis servis dan tombol Simpan perubahan.","marks":[[4.36,22.7,91.28,9.26],[4.36,92.72,91.28,5.74]]},
+    {"image":"servis-jenis-hapus.webp","alt":"Konfirmasi Hapus jenis servis untuk pilihan Cek Lampu.","marks":[[68.45,53.73,17.48,6.12]]}
+  ],
+  "/tutorial/pengingat/buat-pengingat/": [
+    {"image":"alur-daftar-pengingat.webp","alt":"Ikon Tambah pengingat di kanan atas","marks":[[89.348,0.328,10.652,5.464]]},
+    {"image":"alur-pengingat-baru.webp","alt":"Pilihan kendaraan, kolom judul, dan jenis servis","marks":[[22.852,10.188,21.39,3.388],[4.246,19.695,25.641,3.388],[4.246,29.452,91.507,3.388]]},
+    {"image":"alur-pengingat-baru.webp","alt":"Pilihan mode dan isian target tanggal serta kilometer","marks":[[7.893,50.056,12.199,3.06],[38.56,50.056,14.315,3.06],[69.227,50.056,14.481,3.06],[4.246,58.096,23.278,3.388],[4.246,67.854,26.028,3.388]]},
+    {"image":"alur-pengingat-baru.webp","alt":"Tombol Simpan pengingat","marks":[[58.845,94.832,28.577,3.388]]}
+  ],
+  "/tutorial/pengingat/pengingat-berulang/": [
+    {"image":"alur-daftar-pengingat.webp","alt":"Ikon untuk membuat pengingat atau kartu pengingat yang dapat dibuka","marks":[[89.348,0.328,10.652,5.464],[21.382,65.964,54.925,3.388]]},
+    {"image":"alur-pengingat-berulang.webp","alt":"Sakelar pengulangan dan kedua kolom interval","marks":[[79.822,50.27,11.304,3.716],[8.873,53.878,17.063,3.06],[8.873,63.062,24.102,3.06]]},
+    {"image":"alur-pengingat-berulang.webp","alt":"Target pertama dan tombol Simpan pengingat","marks":[[4.246,26.212,23.278,3.388],[4.246,35.97,26.028,3.388],[58.845,94.832,28.577,3.388]]}
+  ],
+  "/tutorial/pengingat/ubah-pengingat/": [
+    {"image":"alur-daftar-pengingat.webp","alt":"Kartu pengingat aktif Ganti oli Motor Harian","marks":[[21.382,65.964,54.925,3.388]]},
+    {"image":"alur-edit-pengingat.webp","alt":"Tanggal target, target kilometer, dan opsi pengulangan yang dapat diubah","marks":[[4.246,58.096,23.278,3.388],[4.246,67.854,26.028,3.388],[8.873,82.482,73.123,3.06]]},
+    {"image":"alur-edit-pengingat.webp","alt":"Tombol Simpan pengingat pada formulir pengingat","marks":[[58.845,94.832,28.577,3.388]]}
+  ],
+  "/tutorial/pengingat/pengingat-dari-catatan/": [
+    {"image":"alur-servis-form.webp","alt":"Kolom Tanggal servis dan Odometer saat servis","marks":[[4.246,19.695,23.335,3.388],[4.246,43.542,33.355,3.388]]},
+    {"image":"alur-servis-berikutnya.webp","alt":"Opsi pengingat servis berikutnya dan kedua kolom interval","marks":[[8.873,52.111,65.732,3.169],[8.873,69.187,19.427,3.388],[8.873,78.945,27.594,3.388]]},
+    {"image":"alur-servis-berikutnya.webp","alt":"Tombol Simpan servis","marks":[[61.773,94.832,22.72,3.388]]}
+  ],
+  "/tutorial/pengingat/pantau-pengingat/": [
+    {"image":"alur-home.webp","alt":"Tab Pengingat dan tautan Lihat semua pada Home","marks":[[22.698,94.709,12.848,2.732],[78.471,59.864,17.283,3.06]]},
+    {"image":"alur-daftar-pengingat.webp","alt":"Ikon filter di kanan atas serta pilihan Aktif dan Selesai","marks":[[78.913,0.328,10.87,5.464],[16.272,19.092,7.151,2.295],[43.508,19.092,9.803,2.295]]},
+    {"image":"alur-daftar-pengingat.webp","alt":"Pilihan Terlambat, Jatuh tempo, Mendekat, dan Akan datang","marks":[[70.527,19.092,12.889,2.295],[12.074,24.726,15.547,2.295],[42.089,24.726,12.64,2.295],[69.246,24.726,15.451,2.295]]}
+  ],
+  "/tutorial/pengingat/selesaikan-pengingat/": [
+    {"image":"alur-daftar-pengingat.webp","alt":"Tombol Catat servis pada salah satu pengingat aktif","marks":[[66.807,56.185,14.391,2.732]]},
+    {"image":"alur-pilih-tindakan.webp","alt":"Pilihan Catat servis sekarang","marks":[[21.654,88.27,33.761,3.388]]},
+    {"image":"alur-pilih-tindakan.webp","alt":"Pilihan Tandai selesai, catat nanti","marks":[[21.872,76.731,40.225,3.388]]},
+    {"image":"alur-lengkapi-servis.webp","alt":"Tombol Lengkapi servis pada detail catatan sementara","marks":[[60.662,94.942,24.942,3.388]]}
+  ],
+  "/tutorial/riwayat-analisis-ekspor/cari-riwayat-servis/": [
+    {"image":"alur-home.webp","alt":"Tab Riwayat di tengah navigasi bawah","marks":[[44.776,95.351,10.449,2.732]]},
+    {"image":"alur-riwayat.webp","alt":"Pilihan periode dan kolom pencarian riwayat","marks":[[4.246,19.853,24.735,3.388],[4.246,29.017,91.507,6.339]]},
+    {"image":"alur-filter-riwayat.webp","alt":"Pilihan Kendaraan dan Urutan pada layar filter","marks":[[7.348,9.487,15.616,3.06],[7.348,27.402,10.552,3.06]]},
+    {"image":"alur-hasil-riwayat.webp","alt":"Hasil pencarian catatan servis Motor Harian","marks":[[23.112,63.325,50.01,2.951]]}
+  ],
+  "/tutorial/riwayat-analisis-ekspor/baca-analisis-biaya/": [
+    {"image":"alur-home.webp","alt":"Tab Analisis pada navigasi bawah","marks":[[60.946,94.709,10.559,2.732]]},
+    {"image":"alur-analisis.webp","alt":"Pilihan rentang analisis dan ikon filter kendaraan","marks":[[4.246,29.483,26.295,3.388],[89.348,0.328,10.652,5.464]]},
+    {"image":"alur-analisis.webp","alt":"Ringkasan Total biaya dan bagian Tren biaya","marks":[[8.656,9.87,15.908,3.06],[8.873,42.233,17.214,3.388]]}
+  ],
+  "/tutorial/riwayat-analisis-ekspor/ekspor-analisis-pdf/": [
+    {"image":"alur-analisis.webp","alt":"Rentang analisis serta ikon Filter kendaraan","marks":[[4.246,29.483,26.295,3.388],[89.348,0.328,10.652,5.464]]},
+    {"image":"alur-analisis.webp","alt":"Ikon Ekspor PDF pada laporan yang berisi data","marks":[[78.913,0.328,10.87,5.464]]},
+    {"image":"alur-analisis.webp","alt":"Ikon Ekspor PDF yang membuka menu berbagi perangkat","marks":[[78.913,0.328,10.87,5.464]]}
+  ],
+  "/tutorial/riwayat-analisis-ekspor/ekspor-riwayat-kendaraan/": [
+    {"image":"alur-detail.webp","alt":"Tombol Export di Detail Kendaraan","marks":[[80.181,41.226,9.039,2.732]]},
+    {"image":"alur-export.webp","alt":"Pilihan Seluruh riwayat kendaraan di Export Data","marks":[[22.362,51.586,40.671,3.388]]},
+    {"image":"alur-export.webp","alt":"Tombol Simpan dan Bagikan untuk PDF riwayat","marks":[[20.271,93.847,13.191,3.388],[69.97,93.847,13.892,3.388]]}
+  ],
+  "/tutorial/riwayat-analisis-ekspor/ekspor-satu-servis/": [
+    {"image":"alur-detail.webp","alt":"Tombol Export di Detail Kendaraan","marks":[[80.181,41.226,9.039,2.732]]},
+    {"image":"alur-export.webp","alt":"Pilihan Satu catatan servis dan tombol Pilih","marks":[[22.362,62.642,30.198,3.388],[81.958,64.146,6.774,2.732]]},
+    {"image":"alur-pilih-servis.webp","alt":"Satu catatan servis pada panel pemilihan","marks":[[21.872,88.898,30.064,2.951]]},
+    {"image":"alur-export-satu.webp","alt":"Tombol Simpan dan Bagikan setelah catatan dipilih","marks":[[20.271,93.847,13.191,3.388],[69.97,93.847,13.892,3.388]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/gratis-dan-premium/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Menu Tentang Premium di Pengaturan ServisKita.","marks":[[4.61,23.9,90.79,8.88]]},
+    {"image":"dukungan-bandingkan-paket.webp","alt":"Perbandingan batas kendaraan aktif pada Gratis dan Premium.","marks":[[25.99,54.22,17.15,2.62],[70.46,54.22,17.23,2.62]]},
+    {"image":"dukungan-harga-premium.webp","alt":"Tempat harga Premium ditampilkan di aplikasi. Harga pada gambar adalah contoh.","marks":[[9.41,51.56,40.99,3.93]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/aktifkan-premium/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Menu Tentang Premium di Pengaturan ServisKita.","marks":[[4.61,23.9,90.79,8.88]]},
+    {"image":"dukungan-harga-premium.webp","alt":"Tombol Aktifkan premium sebelum membuka Google Play.","marks":[[50.63,92.72,45.01,6.73]]},
+    {"image":"dukungan-premium-aktif.webp","alt":"Status Premium aktif pada halaman Premium ServisKita.","marks":[[9.41,51.56,48.53,3.93]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/pulihkan-pembelian/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Menu Restore Purchase di ServisKita, setelah memeriksa akun Google Play.","marks":[[4.61,32.01,90.79,8.88]]},
+    {"image":"dukungan-pulihkan-pembelian.webp","alt":"Tombol Restore pembelian sebelum memeriksa pembelian dari akun Google Play.","marks":[[50.63,92.72,45.01,6.73]]},
+    {"image":"dukungan-status-pembelian.webp","alt":"Status Premium aktif setelah pemulihan pembelian contoh.","marks":[[9.41,49.4,39.97,2.95],[50.63,49.4,39.97,2.95]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/buat-cadangan/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Menu Backup & Restore di Pengaturan ServisKita.","marks":[[4.61,61.66,90.79,8.88]]},
+    {"image":"dukungan-buat-cadangan.webp","alt":"Tombol Pilih folder backup dan Backup Sekarang di ServisKita.","marks":[[13.38,33.25,73.24,6.23],[9.41,46.39,81.19,6.23]]},
+    {"image":"dukungan-riwayat-cadangan.webp","alt":"Tombol Bagikan di samping cadangan yang telah tersimpan.","marks":[[13.38,55.11,36.26,6.12]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/pulihkan-cadangan/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Menu Backup & Restore di Pengaturan ServisKita.","marks":[[4.61,61.66,90.79,8.88]]},
+    {"image":"dukungan-pilih-cadangan.webp","alt":"Tombol Restore di riwayat dan Pilih File untuk cadangan dari folder lain.","marks":[[50.36,55.11,36.26,6.12],[72.08,75.14,18.52,6.12]]},
+    {"image":"dukungan-konfirmasi-pulihkan.webp","alt":"Dialog yang menjelaskan data saat ini akan diganti dan tombol konfirmasi Restore.","marks":[[67.58,55.02,18.35,6.12]]},
+    {"image":"dukungan-home-data-dipulihkan.webp","alt":"Kendaraan hasil pemulihan yang muncul di Home.","marks":[[24.63,9.92,30.75,3.93],[44.17,95.35,11.65,2.62]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/atur-notifikasi/": [
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Sakelar Notifikasi di Pengaturan ServisKita.","marks":[[79.53,56.23,12.14,3.5]]},
+    {"image":"dukungan-pengaturan-atas.webp","alt":"Sakelar Notifikasi di ServisKita. Periksa juga izin notifikasi di pengaturan perangkat.","marks":[[79.53,56.23,12.14,3.5]]},
+    {"image":"dukungan-target-pengingat.webp","alt":"Kolom Tanggal target pada pengingat servis.","marks":[[4.36,52.05,26.72,3.28]]}
+  ],
+  "/tutorial/premium-cadangan-bantuan/hubungi-bantuan/": [
+    {"image":"dukungan-tanya-kami.webp","alt":"Menu Tanya Kami yang membuka WhatsApp.","marks":[[4.61,59.95,90.79,8.88]]},
+    {"image":"dukungan-versi-aplikasi.webp","alt":"Versi aplikasi pada panel Tentang Aplikasi.","marks":[[8.34,84.26,83.32,3.61]]},
+    {"image":"dukungan-tanya-kami.webp","alt":"Menu Tanya Kami yang membuka percakapan. Pengiriman pesan dilakukan di WhatsApp.","marks":[[4.61,59.95,90.79,8.88]]}
+  ]
+}

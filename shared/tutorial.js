@@ -11,7 +11,6 @@ function normalize(text) {
 
 const searchAliases = [
   [/\b(?:print|ngeprint|mencetak)\b/g, 'cetak'],
-  [/\b(?:struk|bon)\b/g, 'nota'],
   [/\b(?:utang)\b/g, 'hutang'],
   [/\b(?:bayar cash|cash)\b/g, 'tunai'],
   [/\bdp\b/g, 'uang muka'],
@@ -22,7 +21,8 @@ const searchAliases = [
   [/\b(?:pelunasan|melunasi)\b/g, 'lunasi'],
 ];
 
-function translateQuery(query) {
+function translateQuery(query, receiptWord) {
+  query = query.replace(/\b(?:struk|bon|nota)\b/g, receiptWord);
   for (const [alias, replacement] of searchAliases) {
     query = query.replace(alias, replacement);
   }
@@ -45,8 +45,8 @@ export function prepareIndex(entries) {
   });
 }
 
-export function findTutorials(index, input) {
-  const normalized = translateQuery(normalize(input));
+export function findTutorials(index, input, receiptWord = 'nota') {
+  const normalized = translateQuery(normalize(input), receiptWord);
   const terms = [...new Set(normalized.split(' ').filter((term) => term && !commonWords.has(term)))];
   if (!terms.length) return [];
 
@@ -115,7 +115,7 @@ function activateSearch(search, tutorialHref) {
       if (results.hidden || id !== updateId) return;
     }
 
-    const matches = findTutorials(index, query);
+    const matches = findTutorials(index, query, search.dataset.receiptWord);
     if (!matches.length) {
       status.textContent = 'Tidak ada hasil. Coba nama fitur atau kata yang lebih pendek.';
       return;
@@ -364,8 +364,40 @@ function activateNavigation(devices, resetSearch) {
   revealActiveLink();
 }
 
+function activateScreenshotZoom() {
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a.tutorial-marked-shot');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey ||
+        event.ctrlKey || event.shiftKey || event.altKey || !window.HTMLDialogElement) return;
+    event.preventDefault();
+    const dialog = document.createElement('dialog');
+    dialog.className = 'tutorial-shot-dialog';
+    const screenshot = document.createElement('div');
+    screenshot.className = 'tutorial-marked-shot';
+    screenshot.append(...Array.from(link.children, (element) => element.cloneNode(true)));
+    const image = screenshot.querySelector('img');
+    image.loading = 'eager';
+    dialog.setAttribute('aria-label', image.alt);
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'button';
+    close.textContent = 'Tutup gambar';
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => dialog.remove(), { once: true });
+    dialog.append(close, screenshot);
+    document.body.append(dialog);
+    dialog.showModal();
+  });
+}
+
 if (typeof document !== 'undefined') {
-  const devices = activateDevices(document.querySelector('.tutorial-devices'));
+  const picker = document.querySelector('.tutorial-devices');
+  const devices = picker ? activateDevices(picker) : {
+    tutorialHref: (href) => href,
+    deviceHash: (hash) => hash,
+    sync() {},
+  };
   const resetSearch = activateSearch(document.querySelector('.tutorial-search'), devices.tutorialHref);
   activateNavigation(devices, resetSearch);
+  activateScreenshotZoom();
 }

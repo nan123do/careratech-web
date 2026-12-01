@@ -3,6 +3,9 @@ import { createServer } from 'node:http';
 import { basename, extname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildNotakitaTutorial } from './notakita-tutorial.mjs';
+import { buildNotakuTutorial } from './notaku-tutorial.mjs';
+import { buildServiskitaTutorial } from './serviskita-tutorial.mjs';
+import { buildReceiptKeeperTutorial } from './receipt-keeper-tutorial.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = resolve(root, 'dist');
@@ -89,9 +92,12 @@ async function preparePages(site, output) {
     const page = relative(output, file.parentPath).split(sep).join('/');
     const route = page.split('/').map(encodeURIComponent).join('/');
     const canonicalUrl = new URL(route ? `/${route}/` : '/', origins[site]);
-    pageUrls.push(canonicalUrl.href);
-    const canonical = production ? `<link rel="canonical" href="${canonicalUrl.href}">` : '';
     const html = await readFile(path, 'utf8');
+    const robots = html.match(/<meta name="robots" content="([^"]*)"/i)?.[1] ?? '';
+    if (html.includes('<!-- canonical -->') && !/\bnoindex\b/i.test(robots)) {
+      pageUrls.push(canonicalUrl.href);
+    }
+    const canonical = production ? `<link rel="canonical" href="${canonicalUrl.href}">` : '';
     const rendered = html
       .replace('<!-- canonical -->', canonical)
       .replace('<!-- catalog-nav -->', catalogLink)
@@ -146,6 +152,16 @@ for (const site of Object.keys(sites)) {
     await cp(resolve(catalogAssets, product.mascot), resolve(output, 'assets', product.hero));
     await cp(resolve(catalogAssets, 'google-play-id.webp'), resolve(output, 'assets/google-play-id.webp'));
   }
+  if (site === 'notakita' || site === 'notaku' || product) {
+    await mkdir(resolve(output, 'tutorial'), { recursive: true });
+    await Promise.all([
+      cp(resolve(root, 'shared/tutorial.css'), resolve(output, 'tutorial/style.css')),
+      cp(resolve(root, 'shared/tutorial.js'), resolve(output, 'tutorial/tutorial.js')),
+    ]);
+  }
+  if (site === 'serviskita') await buildServiskitaTutorial(output);
+  if (site === 'receipt_keeper') await buildReceiptKeeperTutorial(output);
+  if (site === 'notaku') await buildNotakuTutorial(output);
   if (site === 'notakita') {
     await buildNotakitaTutorial(output, { portal, stagingPortal });
     await cp(resolve(root, 'careratech/assets/notakita-full.webp'), resolve(output, 'assets/app-icon.webp'));

@@ -1,16 +1,16 @@
 # Website Carera Tech
 
-Lima situs publik statis dalam satu folder. Carera Tech memperkenalkan produk, NotaKu memuat informasi aplikasi dan dokumen legal, dan NOTAKITA memuat informasi produk serta paket. ServisKita dan Receipt Keeper memuat informasi produk dan panduan penggunaan. Portal langganan berjalan di server NOTAKITA.
+Lima situs publik statis dalam satu folder. Carera Tech memperkenalkan produk, NotaKu memuat informasi aplikasi, tutorial, dan dokumen legal, dan NOTAKITA memuat informasi produk serta paket. ServisKita dan Receipt Keeper memuat informasi produk dan panduan penggunaan. Portal langganan berjalan di server NOTAKITA.
 
 ## Struktur
 
 | Folder | Isi |
 | --- | --- |
 | `careratech/` | Beranda dan daftar produk Carera Tech |
-| `notaku/` | Beranda NotaKu, privasi, dan ketentuan |
+| `notaku/` | Beranda NotaKu, tutorial, privasi, dan ketentuan |
 | `notakita/` | Beranda, tutorial, panduan paket, kebijakan privasi, dan ketentuan pembelian NOTAKITA |
-| `serviskita/` | Beranda dan panduan ServisKita |
-| `receipt_keeper/` | Beranda dan panduan Receipt Keeper |
+| `serviskita/` | Beranda dan tutorial ServisKita |
+| `receipt_keeper/` | Beranda dan tutorial Receipt Keeper |
 | `shared/` | Tema dan halaman 404 bersama |
 | `dist/` | Hasil build yang siap diterbitkan |
 
@@ -31,6 +31,12 @@ node scripts/build.mjs --serve
 - Receipt Keeper di `http://127.0.0.1:4177/`
 
 Jalankan ulang setelah mengubah source. Gunakan `node scripts/build.mjs` jika hanya perlu build lokal. Tutorial NotaKita tersedia di `/tutorial/`. Tambahkan atau ubah artikel pada `scripts/notakita-tutorial.txt` dan simpan tangkapan layar data contoh di `notakita/assets/tutorial/`. Build membuat halaman statis untuk tiap kategori dan artikel, serta indeks pencariannya. Pemilih Ponsel dan Tablet berlaku di seluruh tutorial. Catat tangkapan layar kedua perangkat pada baris `@` di katalog. Pakai kolom langkah tablet ketika alurnya berbeda. Untuk artikel yang memerlukan gambar per langkah, gunakan `scripts/notakita-tutorial-walkthroughs.json`.
+
+Tutorial ServisKita juga tersedia di `/tutorial/` pada situsnya. Edit kategori, submenu, dan artikel di `scripts/serviskita-tutorial.txt`. Simpan tangkapan layar data contoh di `serviskita/assets/tutorial/`. Untuk setiap artikel, isi gambar dan penanda merah sesuai urutan langkah di `scripts/serviskita-tutorial-walkthroughs.json`. Setiap penanda memakai posisi kiri, posisi atas, lebar, dan tinggi dalam persen dari ukuran gambar. Untuk gambar hasil yang terpisah, gunakan baris `@` pada katalog. Tutorial menggunakan `scripts/tutorial.mjs`, `shared/tutorial.css`, dan `shared/tutorial.js`. Halaman `/panduan/` ServisKita meneruskan tautan lama ke artikel yang sesuai.
+
+Tutorial Receipt Keeper memakai format ilustrasi yang sama di `scripts/receipt-keeper-tutorial.txt` dan `scripts/receipt-keeper-tutorial-walkthroughs.json`. Simpan tangkapan layar di `receipt_keeper/assets/tutorial/`. Halaman `/panduan/` meneruskan tautan lama tentang scan struk, garansi, dan PDF ke artikel masing-masing.
+
+Tutorial NotaKu tersedia di `/tutorial/`. Katalog artikelnya ada di `scripts/notaku-tutorial.txt`, daftar gambar dan penandanya di `scripts/notaku-tutorial-walkthroughs.json`, dan tangkapan layar data contoh di `notaku/assets/tutorial/`.
 
 ## Penerbitan
 
