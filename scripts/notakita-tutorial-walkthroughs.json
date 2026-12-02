@@ -3704,8 +3704,8 @@
   },
   "/tutorial/barang-stok/ubah-stok/": {
     "start": {
-      "hp": "Stok **Teh Lemon 250 ml** tercatat **48 PCS**. Contoh ini mencatat **3 PCS** yang rusak sehingga stok tersisa **45 PCS**.",
-      "tablet": "Stok **Teh Lemon 250 ml** tercatat **48 PCS**. Contoh ini mencatat **3 PCS** yang rusak sehingga stok tersisa **45 PCS**."
+      "hp": "Stok **Teh Lemon 250 ml** tercatat **48 PCS**. Contoh ini mencatat **3 PCS** yang rusak sehingga stok tersisa **45 PCS**. Untuk menambah stok, NotaKita memakai harga pokok yang sudah tercatat. Jika harga pokok belum tersedia, isi **Stok Awal** dan harga beli di **Data Barang** selama kolomnya masih bisa diisi. Jika stok masuk dari pemasok, catat pembeliannya terlebih dahulu.",
+      "tablet": "Stok **Teh Lemon 250 ml** tercatat **48 PCS**. Contoh ini mencatat **3 PCS** yang rusak sehingga stok tersisa **45 PCS**. Untuk menambah stok, NotaKita memakai harga pokok yang sudah tercatat. Jika harga pokok belum tersedia, isi **Stok Awal** dan harga beli di **Data Barang** selama kolomnya masih bisa diisi. Jika stok masuk dari pemasok, catat pembeliannya terlebih dahulu."
     },
     "steps": [
       {
@@ -3904,10 +3904,18 @@
       {
         "path": "/tutorial/barang-stok/cek-stok-fisik/",
         "label": "Cocokkan catatan dengan hitungan barang di toko"
+      },
+      {
+        "path": "/tutorial/barang-stok/tambah-barang/",
+        "label": "Isi harga beli dan stok awal di Data Barang"
+      },
+      {
+        "path": "/tutorial/pembelian/pembelian-tunai/",
+        "label": "Catat stok masuk dari pembelian tunai"
       }
     ],
     "searchTerms": [
-      "koreksi stok penyesuaian kurangi stok stok rusak barang hilang saldo stok selisih stok"
+      "koreksi stok penyesuaian kurangi stok tambah stok stok rusak barang hilang saldo stok selisih stok stok awal harga pokok HPP"
     ]
   },
   "/tutorial/barang-stok/alasan-perubahan-stok/": {
@@ -9471,7 +9479,7 @@
       },
       {
         "title": "Simpan pembelian",
-        "text": "Pastikan akun pada **Bayar dari** sesuai sumber uang, lalu ketuk **Simpan**.",
+        "text": "Pastikan akun pada **Bayar dari** sesuai sumber uang, lalu ketuk **Simpan**. Saat membayar dari akun kas yang dipakai satu sesi kasir aktif, pengeluaran ikut dihitung di sesi itu. Jika uang dibayar dari kas penyimpanan, pilih akun kas tersebut. Bila muncul layar **Sumber dan Tujuan Uang**, pilih **Kas penyimpanan, di luar laci kasir** lalu ketuk **Lanjutkan**.",
         "hp": {
           "image": "beli-ponsel-tunai-simpan",
           "alt": "Simpan pembelian pada ponsel"
@@ -11977,7 +11985,7 @@
       },
       {
         "title": "Isi Stok Awal",
-        "text": "Jika bahan sudah tersedia, isi jumlah yang ada. Masukkan **800** di **Stok Awal (ML)** pada contoh ini.",
+        "text": "Jika bahan sudah tersedia, isi jumlah yang ada. Masukkan **800** di **Stok Awal (ML)** pada contoh ini. Isi juga biaya belinya di **Harga Beli Terakhir** atau **Harga Pokok (HPP)**, sesuai pengaturan cabang. Gunakan biaya untuk satu satuan dasar. Jika satuan dasarnya ML, isi biaya per ML.",
         "hp": {
           "image": "kafe-ponsel-bahan-stok",
           "alt": "Isi Stok Awal pada ponsel"
@@ -12305,7 +12313,7 @@
       },
       {
         "title": "Isi takaran susu",
-        "text": "Isi **120** untuk **Susu Segar**, dengan satuan **ML**.",
+        "text": "Isi **120** untuk **Susu Segar**, dengan satuan **ML**. Jika satu bahan dipakai dalam dua satuan, gunakan **Tambah Satuan** dan isi setiap takarannya. Misalnya, jika 1 ML diatur sama dengan 0,001 LITER, isian **0,1 LITER** dan **150 ML** ditampilkan sebagai total **0,25 LITER** untuk satu porsi.",
         "hp": {
           "image": "kafe-ponsel-resep-takaran-1",
           "alt": "Isi takaran susu pada ponsel"
@@ -12329,7 +12337,7 @@
       },
       {
         "title": "Simpan resep",
-        "text": "Ketuk **Selesai** setelah semua takaran diisi.",
+        "text": "Ketuk **Selesai** setelah semua takaran diisi. Jika ada takaran nol atau kosong, isi jumlah lebih dari nol atau hapus baris satuan yang tidak dipakai. Setelah berhasil, buka **Detail Menu** dan periksa takaran serta totalnya di **Bahan & Resep**.",
         "hp": {
           "image": "kafe-ponsel-resep-selesai",
           "alt": "Simpan resep pada ponsel"
@@ -12786,7 +12794,7 @@
       },
       {
         "title": "Simpan pesanan",
-        "text": "Periksa total dan ketuk **Simpan Pesanan**. Pada contoh ini pembayaran belum diterima, jadi **Jumlah Bayar** dibiarkan **Rp 0**.",
+        "text": "Periksa total dan ketuk **Simpan Pesanan**. Pada contoh ini pembayaran belum diterima, jadi **Jumlah Bayar** dibiarkan **Rp 0**. Jika muncul **Stok tidak cukup**, kembali ke keranjang untuk mengurangi jumlah porsi atau tambah stok bahan sebelum mencoba lagi.",
         "hp": {
           "image": "kafe-ponsel-simpan-takeaway",
           "alt": "Simpan pesanan pada ponsel"
@@ -12963,7 +12971,7 @@
       },
       {
         "title": "Pilih cara penagihan ongkir",
-        "text": "Untuk contoh ini, pilih **Ongkir masuk total pesanan**. Jika penerima akan membayar langsung ke kurir, pilih opsi tersebut.",
+        "text": "Untuk contoh ini, pilih **Ongkir masuk total pesanan** agar total yang ditagih toko menjadi **Rp 28.000**. Jika memilih **Ongkir dibayar langsung ke kurir**, total yang ditagih toko tetap **Rp 23.000**, dan ongkir Rp 5.000 ditampilkan terpisah pada bukti pesanan.",
         "hp": {
           "image": "kafe-ponsel-antar-ongkir",
           "alt": "Pilih cara penagihan ongkir pada ponsel"
@@ -13308,8 +13316,8 @@
   },
   "/tutorial/mode-kafe/tambah-meja/": {
     "start": {
-      "hp": "Buat **Meja Teras 01** untuk cabang Kedai Pagi. Pakai nama yang sama dengan penanda fisik agar kasir mudah menemukannya.",
-      "tablet": "Buat **Meja Teras 01** untuk cabang Kedai Pagi. Pakai nama yang sama dengan penanda fisik agar kasir mudah menemukannya."
+      "hp": "Masuk dengan akun Pemilik atau akun yang memiliki izin mengelola meja. Buat **Meja Teras 01** untuk cabang Kedai Pagi. Pakai nama yang sama dengan penanda fisik agar kasir mudah menemukannya.",
+      "tablet": "Masuk dengan akun Pemilik atau akun yang memiliki izin mengelola meja. Buat **Meja Teras 01** untuk cabang Kedai Pagi. Pakai nama yang sama dengan penanda fisik agar kasir mudah menemukannya."
     },
     "steps": [
       {
@@ -13691,7 +13699,7 @@
       },
       {
         "title": "Simpan pilihan meja",
-        "text": "Ketuk **Pilih**. Perubahan tercatat pada pesanan aktif.",
+        "text": "Ketuk **Pilih**. Periksa nama meja baru pada detail pesanan. Nomor pesanan tetap sama. Di daftar meja, meja asal berubah menjadi **Kosong** dan meja tujuan menjadi **Terisi**.",
         "hp": {
           "image": "kafe-ponsel-meja-pindah-pilih",
           "alt": "Simpan pilihan meja pada ponsel"
@@ -13840,7 +13848,7 @@
       },
       {
         "title": "Konfirmasi meja kosong",
-        "text": "Ketuk **Tandai kosong**.",
+        "text": "Setelah meja selesai dibersihkan, ketuk **Tandai kosong**. Meja akan keluar dari filter **Perlu dibersihkan**.",
         "hp": {
           "image": "kafe-ponsel-meja-bersih",
           "alt": "Konfirmasi meja kosong pada ponsel"
@@ -14533,6 +14541,14 @@
         "tablet": {
           "image": "uang-tablet-transfer-konfirmasi",
           "alt": "Konfirmasi transfer pada tablet"
+        },
+        "optional": {
+          "title": "Jika perlu membatalkan transfer di tablet",
+          "text": "Buka transfer di daftar **Transfer Kas**, ketuk **Batalkan Transfer**, isi **Alasan**, lalu ketuk **Simpan Koreksi**. Buka **Lihat Akun Asal** dan **Lihat Akun Tujuan** untuk memastikan saldo kedua akun kembali ke posisi sebelum transfer, termasuk biaya admin.",
+          "tablet": {
+            "image": "uang-tablet-transfer-dibatalkan",
+            "alt": "Detail transfer yang sudah dibatalkan di tablet"
+          }
         }
       }
     ],
@@ -16381,6 +16397,44 @@
         "tablet": {
           "image": "uang-tablet-sesi-konfirmasi-hitung",
           "alt": "Konfirmasi hasil hitung pada tablet"
+        }
+      },
+      {
+        "title": "Setor uang setelah menutup sesi",
+        "onlyOn": "hp",
+        "text": "Di **Hasil Sesi Kasir**, gulir ke **Setor Uang**. Kartu ini tersedia untuk sesi terakhir dengan uang yang bisa disetor dan pengguna yang punya izin. Pilih **Kas tujuan** dan periksa **Jumlah yang disetor** serta **Sisa uang di laci**. Pada contoh lain ini, hasil hitungnya **Rp 53.000**, setoran **Rp 23.000**, dan Rp 30.000 ditinggal di laci.",
+        "hp": {
+          "image": "uang-ponsel-sesi-setoran-form",
+          "alt": "Form setoran di ponsel dengan tujuan Kas Penyimpanan UAT dan usulan Rp 23.000"
+        },
+        "optional": {
+          "title": "Pilih Setor Nanti atau catat setoran sekarang",
+          "steps": [
+            {
+              "title": "Tunda setoran bila uang masih di laci",
+              "text": "Ketuk **Setor Nanti**, lalu **Ya, Setor Nanti**. Uang tetap di laci dan saldo kedua akun belum berubah.",
+              "hp": {
+                "image": "uang-ponsel-sesi-setor-nanti",
+                "alt": "Dialog konfirmasi Ya, Setor Nanti"
+              }
+            },
+            {
+              "title": "Buka kembali isian sebelum mulai sesi berikutnya",
+              "text": "Di hasil sesi yang sama, ketuk **Isi Setoran**. Periksa kembali tujuan dan nominal.",
+              "hp": {
+                "image": "uang-ponsel-sesi-setor-nanti-hasil",
+                "alt": "Setoran ditunda dan tombol Isi Setoran muncul"
+              }
+            },
+            {
+              "title": "Catat perpindahan uang dan periksa hasilnya",
+              "text": "Saat uang dipindahkan ke kas tujuan, ketuk **Setor Uang**. Periksa jumlah setoran dan sisa uang dari sesi. Hasil hitung penutupan tetap tersimpan.",
+              "hp": {
+                "image": "uang-ponsel-sesi-setoran-hasil",
+                "alt": "Setoran Rp 23.000 tersimpan dan Rp 30.000 tersisa dari sesi"
+              }
+            }
+          ]
         }
       }
     ],
@@ -20910,7 +20964,19 @@
           "image": "tim-tablet-pin-isi",
           "alt": "Isi PIN enam angka pada tablet"
         },
-        "text": "Di layar **Masuk dengan PIN**, masukkan PIN pribadimu. Gunakan PIN sementara jika ini pertama kali masuk."
+        "text": "Di layar **Masuk dengan PIN**, masukkan PIN pribadimu. Gunakan PIN sementara jika ini pertama kali masuk.",
+        "optional": {
+          "title": "Jika muncul kartu Paket Starter cabang ini sudah berakhir",
+          "text": "Kartu di atas kolom PIN menjelaskan bahwa pencatatan dijeda. Hubungi Pemilik dan sebutkan cabang tempat kamu bekerja. Setelah Starter cabang itu aktif lagi, sambungkan perangkat ke internet, isi PIN yang sama, lalu ketuk **Masuk**.",
+          "hp": {
+            "image": "starter-berakhir-pin-ponsel",
+            "alt": "Pesan Paket Starter cabang ini sudah berakhir pada layar Masuk PIN di ponsel"
+          },
+          "tablet": {
+            "image": "starter-berakhir-pin-tablet",
+            "alt": "Pesan Paket Starter cabang ini sudah berakhir pada layar Masuk PIN di tablet"
+          }
+        }
       },
       {
         "title": "Ketuk Masuk",
@@ -20991,9 +21057,13 @@
       }
     ],
     "searchTerms": [
-      "login masuk pin kasir pribadi sementara enam 6 angka staf sesi kasir"
+      "login masuk pin kasir pribadi sementara enam 6 angka staf sesi kasir starter habis berakhir hubungi pemilik"
     ],
     "endLinks": [
+      {
+        "path": "/tutorial/paket-pembayaran/starter-berakhir/",
+        "label": "Lihat cara melanjutkan saat Starter berakhir"
+      },
       {
         "path": "/tutorial/cabang-tim-perangkat/reset-pin-staf/",
         "label": "Minta Pemilik membuat PIN sementara jika lupa PIN"
@@ -21970,8 +22040,8 @@
   },
   "/tutorial/paket-pembayaran/starter-berakhir/": {
     "start": {
-      "hp": "Periksa cabang dan perangkat yang sedang dipakai. Contoh membandingkan kondisi **Cabang Utama** dan **Cabang Selatan** saat masa Starter berakhir.",
-      "tablet": "Periksa cabang dan perangkat yang sedang dipakai. Contoh membandingkan kondisi **Cabang Utama** dan **Cabang Selatan** saat masa Starter berakhir."
+      "hp": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** pada HP utama dengan paket **Gratis**. Pencatatan baru di Perangkat Bersama dijeda sampai Starter cabangnya aktif lagi.",
+      "tablet": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** pada perangkat utama dengan paket **Gratis**. Pencatatan baru di Perangkat Bersama dijeda sampai Starter cabangnya aktif lagi."
     },
     "steps": [
       {
@@ -22015,6 +22085,18 @@
       {
         "title": "Periksa yang masih bisa dilakukan di Cabang Utama",
         "text": "Status kembali ke **Gratis**. Pemilik bisa mencatat di HP utama. Tutup **Rincian paket** setelah membaca **Masa Starter terakhir sampai**.",
+        "optional": {
+          "title": "Jika Kasir melihat kartu Starter berakhir",
+          "text": "Cocokkan nama cabang yang dilaporkan Kasir di **Daftar Cabang**. Setelah Starter cabang itu aktif lagi, minta Kasir menyambungkan perangkat ke internet dan mencoba masuk dengan PIN yang sama.",
+          "hp": {
+            "image": "starter-berakhir-pin-ponsel",
+            "alt": "Pesan paket berakhir pada Perangkat Bersama di ponsel"
+          },
+          "tablet": {
+            "image": "starter-berakhir-pin-tablet",
+            "alt": "Pesan paket berakhir pada Perangkat Bersama di tablet"
+          }
+        },
         "hp": {
           "image": "paket-guide-ponsel-berakhir-utama",
           "alt": "Periksa yang masih bisa dilakukan di Cabang Utama di ponsel"
@@ -22050,7 +22132,7 @@
       }
     ],
     "searchTerms": [
-      "starter habis expired masa berakhir kembali gratis pencatatan lokal cabang tambahan read only histori"
+      "starter habis expired masa berakhir kembali gratis pencatatan lokal cabang tambahan read only histori pin kasir perangkat bersama"
     ],
     "endLinks": [
       {
