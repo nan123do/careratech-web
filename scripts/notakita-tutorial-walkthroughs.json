@@ -548,6 +548,20 @@
           "image": "tambah-jasa-tablet-simpan",
           "alt": "Tombol Simpan pada form Tambah Jasa ditandai kotak merah pada tablet"
         }
+      },
+      {
+        "id": "kelola-jasa",
+        "title": "Ubah harga atau nonaktifkan jasa",
+        "hp": {
+          "text": "Ketuk nama jasa untuk membuka **Detail Jasa**. Ketuk **Ubah** di kanan atas, ganti **Harga Jual**, lalu ketuk **Simpan**. Untuk menonaktifkan jasa, kembali ke daftar **Jasa**, ketuk ikon **⋮** pada kartu jasa, pilih **Nonaktifkan jasa**, lalu konfirmasi. Untuk melihat jasa itu lagi, buka **Filter Jasa**, pilih **Nonaktif** di bagian **Status**, lalu ketuk **Terapkan**.",
+          "image": "tambah-jasa-ponsel-nonaktif",
+          "alt": "Daftar Jasa di ponsel menampilkan Servis Mesin Kopi UAT dengan label Nonaktif dan harga Rp81.000"
+        },
+        "tablet": {
+          "text": "Dari daftar **Jasa**, ketuk nama jasa untuk membuka **Detail Jasa**. Untuk mengganti harga, ketuk **Ubah Jasa**, isi **Harga Jual**, lalu ketuk **Simpan**. Jika jasa sudah tidak ditawarkan, ketuk **Nonaktifkan** dan konfirmasi. Untuk menemukan jasa itu lagi, buka filter **Status** di daftar Jasa dan pilih **Nonaktif**.",
+          "image": "tambah-jasa-tablet-nonaktif",
+          "alt": "Daftar Jasa di tablet menampilkan satu jasa nonaktif setelah filter Status Nonaktif dipilih"
+        }
       }
     ],
     "receipt": {
@@ -4214,7 +4228,7 @@
       },
       {
         "title": "Tinjau pemeriksaan",
-        "text": "Jika semua barang sudah dihitung, ketuk **Tinjau & selesai**. Gunakan **Simpan & keluar** untuk melanjutkan pemeriksaan nanti.",
+        "text": "Jika semua barang sudah dihitung, ketuk **Tinjau & selesai**. Untuk melanjutkan nanti, simpan hasil hitung pada tiap barang lalu ketuk **Simpan & keluar**. Buka kembali sesi berstatus **Belum Selesai** dari daftar Cek Stok Fisik. Selama sesi belum selesai, stok barang tetap seperti sebelum pemeriksaan.",
         "hp": {
           "image": "stok-ponsel-cek-tinjau",
           "alt": "Tombol Tinjau & selesai berdampingan dengan Simpan & keluar di ponsel"
@@ -4250,7 +4264,7 @@
       },
       {
         "title": "Buka catatan penyesuaian",
-        "text": "Ketuk catatan Teh Lemon. Pada contoh ini referensinya **STK-0044**.",
+        "text": "Ketuk catatan Teh Lemon dan cocokkan nomor referensinya dengan sesi yang baru diselesaikan. Tampilan contoh lama memakai referensi **STK-0044**. Pada catatan Cek Stok Fisik yang lebih baru, referensi dapat diawali **SO-**.",
         "hp": {
           "image": "stok-ponsel-cek-rekam",
           "alt": "Catatan STK-0044 di riwayat pemeriksaan di ponsel"
@@ -4258,6 +4272,15 @@
         "tablet": {
           "image": "stok-tablet-cek-rekam",
           "alt": "Catatan STK-0044 di riwayat pemeriksaan di tablet"
+        }
+      },
+      {
+        "title": "Cocokkan saldo di Kartu Stok",
+        "text": "Di detail perubahan, pilih **Lihat Kartu Stok**. Cari baris **Cek Stok Fisik** dengan referensi sesi yang sama. Periksa jumlah masuk atau keluar dan saldo setelah perubahan.",
+        "tablet": {
+          "image": "stok-tablet-cek-kartu-uat",
+          "alt": "Kartu Stok tablet dengan satu mutasi Cek Stok Fisik berkurang 1 PCS",
+          "text": "Contoh tablet berikut memakai barang **MULTI**. Satu mutasi **Berkurang 1 PCS** mengubah stok dari **934 PCS** menjadi **933 PCS**."
         }
       }
     ],
@@ -5182,7 +5205,7 @@
       },
       {
         "title": "Isi jumlah Teh Lemon",
-        "text": "Pada **Teh Lemon 250 ml**, gunakan satuan **PCS**. Isi **Jumlah (PCS)** dengan **12**.",
+        "text": "Pada **Teh Lemon 250 ml**, gunakan satuan **PCS**. Jumlah awal terisi **1**. Ubah **Jumlah (PCS)** menjadi **12**.",
         "hp": {
           "image": "transfer-ponsel-jumlah-teh",
           "alt": "Teh Lemon dengan kolom jumlah berisi 12 PCS di ponsel"
@@ -5206,7 +5229,7 @@
       },
       {
         "title": "Simpan draf",
-        "text": "Ketuk **Simpan draf**. Kamu bisa buka draf ini lagi untuk memeriksanya atau mengirim barang.",
+        "text": "Ketuk **Simpan draf**, lalu buka kembali drafnya dari daftar. Periksa cabang tujuan, jumlah, dan waktu simpan. Waktu pada daftar dan rincian mengikuti zona waktu usaha.",
         "hp": {
           "image": "transfer-ponsel-simpan-draf",
           "alt": "Tombol Simpan draf pada form transfer di ponsel"
@@ -5518,7 +5541,7 @@
       },
       {
         "title": "Periksa sisa yang belum tiba",
-        "text": "Di bagian **Barang**, lihat rincian Teh Lemon. Jika sisa **2 PCS** tiba nanti, buka kiriman yang sama dan catat penerimaan sisanya.",
+        "text": "Di bagian **Barang**, cocokkan jumlah **Dikirim**, **Diterima**, dan **Sisa kiriman**. Jika baru sebagian yang tiba, statusnya **Diterima Sebagian**. Pada contoh ini, Teh Lemon masih tersisa **2 PCS**.",
         "hp": {
           "image": "transfer-ponsel-terima-sisa",
           "alt": "Rincian Teh Lemon menunjukkan jumlah dikirim, diterima, dan belum diterima di ponsel"
@@ -5526,6 +5549,15 @@
         "tablet": {
           "image": "transfer-tablet-terima-sisa",
           "alt": "Rincian Teh Lemon menunjukkan jumlah dikirim, diterima, dan belum diterima di tablet"
+        }
+      },
+      {
+        "title": "Catat sisa barang saat tiba",
+        "text": "Buka kiriman yang sama dan ketuk **Terima barang**. Jika seluruh sisa sudah tiba, ketuk **Isi semua sisa**, lalu **Simpan penerimaan** dan konfirmasi. Status menjadi **Selesai** ketika **Sisa kiriman** mencapai nol.",
+        "tablet": {
+          "image": "transfer-tablet-terima-selesai-uat",
+          "alt": "Rincian tablet menunjukkan 2 PCS dikirim, 2 PCS diterima, sisa 0, dan status Selesai",
+          "text": "Pada contoh tablet ini, Cabang Uji menerima **2 PCS** dalam dua kali penerimaan."
         }
       }
     ],
@@ -5679,6 +5711,120 @@
     ],
     "searchTerms": [
       "ongkir biaya pengiriman hubungkan pengeluaran catat biaya kas bank antar cabang"
+    ]
+  },
+  "/tutorial/barang-stok/catat-biaya-kirim-stok/": {
+    "start": {
+      "hp": "Contoh ini mencatat ongkos **Rp 3.000** untuk satu kiriman stok yang dibayar dari **Kas Utama** di cabang pembayar.",
+      "tablet": "Contoh ini mencatat ongkos **Rp 3.000** untuk satu kiriman stok yang dibayar dari **Kas Utama** di cabang pembayar."
+    },
+    "steps": [
+      {
+        "title": "Buka kiriman di cabang yang membayar",
+        "text": "Masuk ke cabang yang mengeluarkan uang. Buka **Transfer Stok** di **Stok & Titipan**, lalu buka rincian kiriman berdasarkan nomor kiriman.",
+        "hp": {
+          "image": "transfer-ponsel-pilih-kiriman",
+          "alt": "Contoh memilih kiriman dari daftar Transfer Stok di ponsel"
+        },
+        "tablet": {
+          "image": "transfer-tablet-pilih-kiriman",
+          "alt": "Contoh memilih kiriman dari daftar Transfer Stok di tablet"
+        }
+      },
+      {
+        "title": "Mulai catatan biaya baru",
+        "text": "Di bagian **Biaya pengiriman**, ketuk **Catat biaya**. Jika sudah ada catatan biaya untuk kiriman ini, tombol untuk biaya baru bernama **Tambah biaya**.",
+        "hp": {
+          "image": "transfer-ponsel-catat-biaya-uat",
+          "alt": "Tombol Catat biaya di bagian Biaya pengiriman pada ponsel"
+        }
+      },
+      {
+        "title": "Isi asal uang dan nominal",
+        "text": "Pilih kategori biaya yang sesuai. Cocokkan tanggal dan **Bayar dari**, lalu isi **Jumlah**. Pada contoh, biaya operasional dibayar dari **Kas Utama** sebesar **Rp 3.000**. Ketuk **Simpan biaya**.",
+        "hp": {
+          "image": "transfer-ponsel-biaya-form-uat",
+          "alt": "Form Catat Biaya Pengiriman berisi Kas Utama dan Rp 3.000 di ponsel"
+        },
+        "tablet": {
+          "image": "transfer-tablet-biaya-form-uat",
+          "alt": "Form biaya pengiriman berisi Kas Utama dan Rp 3.000 di tablet"
+        }
+      },
+      {
+        "title": "Cocokkan catatan dengan saldo",
+        "text": "Buka kembali bagian **Biaya pengiriman**. Cocokkan cabang pembayar, nominal, dan akun. Di **Kas/Bank**, periksa satu pengeluaran pada akun tersebut.",
+        "hp": {
+          "image": "transfer-ponsel-biaya-tercatat-uat",
+          "alt": "Satu biaya pengiriman Rp 3.000 dari Kas Utama tercatat untuk cabang pembayar"
+        },
+        "tablet": {
+          "image": "transfer-tablet-biaya-tercatat-uat",
+          "alt": "Biaya Rp 3.000 tercatat pada rincian kiriman di tablet"
+        },
+        "links": [
+          {
+            "path": "/tutorial/kas-keuangan/riwayat-saldo/",
+            "label": "Periksa mutasi akun di Kas/Bank"
+          }
+        ]
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/barang-stok/biaya-kirim-stok/",
+        "label": "Hubungkan biaya yang sudah tercatat"
+      }
+    ]
+  },
+  "/tutorial/barang-stok/selesaikan-selisih-transfer-stok/": {
+    "start": {
+      "hp": "Contoh ini memakai kiriman **2 PCS**. Cabang tujuan sudah menerima **1 PCS**. Setelah kedua cabang memeriksa kiriman, **1 PCS** sisanya dipastikan hilang atau rusak.",
+      "tablet": "Contoh ini memakai kiriman **2 PCS**. Cabang tujuan sudah menerima **1 PCS**. Setelah kedua cabang memeriksa kiriman, **1 PCS** sisanya dipastikan hilang atau rusak."
+    },
+    "steps": [
+      {
+        "title": "Buka kiriman yang diterima sebagian",
+        "text": "Dari **Transfer Stok**, buka rincian kiriman. Cocokkan jumlah **Dikirim**, **Diterima**, dan **Sisa kiriman**.",
+        "hp": {
+          "image": "transfer-ponsel-terima-hasil",
+          "alt": "Contoh rincian kiriman yang diterima sebagian di ponsel"
+        },
+        "tablet": {
+          "image": "transfer-tablet-terima-hasil",
+          "alt": "Contoh rincian kiriman yang diterima sebagian di tablet"
+        }
+      },
+      {
+        "title": "Catat selisih yang sudah dipastikan",
+        "text": "Di bagian **Penyelesaian selisih**, ketuk **Buka rincian**, lalu pilih **Catat hilang atau rusak**. Isi **Jumlah yang diselesaikan** dan **Alasan**. Contoh mencatat **1 PCS** dengan alasan **Rusak saat pengiriman**.",
+        "hp": {
+          "image": "transfer-ponsel-selisih-form-uat",
+          "alt": "Form Catat hilang atau rusak pada ponsel berisi jumlah 1 PCS dan alasan kerusakan"
+        },
+        "tablet": {
+          "image": "transfer-tablet-selisih-form-uat",
+          "alt": "Form untuk mencatat barang hilang atau rusak di tablet"
+        }
+      },
+      {
+        "title": "Simpan dan periksa riwayat",
+        "text": "Ketuk **Simpan penyelesaian** dan konfirmasi dengan **Catat hilang atau rusak**. Contoh berakhir **Selesai** dengan **Diterima 1**, **Hilang/rusak 1**, dan **Sisa kiriman 0**. Stok tujuan bertambah **1 PCS** sesuai barang yang tiba.",
+        "hp": {
+          "image": "transfer-ponsel-selisih-selesai-uat",
+          "alt": "Kiriman di ponsel berstatus Selesai dengan satu barang diterima dan satu hilang atau rusak"
+        },
+        "tablet": {
+          "image": "transfer-tablet-selisih-selesai-uat",
+          "alt": "Kiriman selesai dengan satu barang diterima dan satu hilang atau rusak"
+        }
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/barang-stok/terima-stok/",
+        "label": "Catat jumlah yang benar-benar tiba"
+      }
     ]
   },
   "/tutorial/barang-stok/terima-titipan/": {
@@ -7192,6 +7338,15 @@
         }
       },
       {
+        "title": "Jika transaksi tunda sudah tidak diperlukan",
+        "onlyOn": "hp",
+        "hp": {
+          "image": "jual-ponsel-tunda-hapus-uat",
+          "alt": "Dialog Hapus Data Tunda dengan tombol Batal dan Hapus pada ponsel",
+          "text": "Dari kartu yang sesuai, buka menu tiga titik lalu pilih **Hapus**. Pada dialog **Hapus Data Tunda**, ketuk **Batal** agar draf tetap ada di daftar. Jika yakin, ketuk **Hapus** untuk mengeluarkannya dari daftar aktif dan akhiri langkah di sini."
+        }
+      },
+      {
         "title": "Kembalikan isi ke keranjang",
         "text": "Ketuk **Lanjutkan Penjualan**.",
         "hp": {
@@ -8126,7 +8281,7 @@
       },
       {
         "title": "Buka Penjualan",
-        "text": "Di kelompok **Transaksi**, ketuk **Penjualan**.",
+        "text": "Sebagai Pemilik, di kelompok **Transaksi**, ketuk **Penjualan**. Sebagai Kasir di Perangkat Bersama, pilih **Riwayat Penjualan** jika tersedia.",
         "hp": {
           "image": "riwayat-ponsel-penjualan",
           "alt": "Menu Penjualan pada kelompok Transaksi pada ponsel"
@@ -8174,7 +8329,7 @@
       },
       {
         "title": "Cari nomor nota atau nama pelanggan",
-        "text": "Di kolom **Cari no nota / pelanggan**, ketik nomor nota, misalnya **PJ-20261120-000128**.",
+        "text": "Di kolom **Cari no nota / pelanggan**, ketik nomor nota, misalnya **PJ-20261120-000128**. Jika awalnya Anda mendapat nomor **PJT**, ketik nomor itu juga untuk mencari nota yang sama setelah mendapat nomor **PJ**.",
         "hp": {
           "image": "riwayat-ponsel-cari",
           "alt": "Kolom Cari no nota / pelanggan pada ponsel"
@@ -8259,8 +8414,8 @@
   },
   "/tutorial/penjualan/cetak-nota-penjualan/": {
     "start": {
-      "hp": "Contoh ini memakai nota **PJ-20261120-000128** atas nama **Bu Rina**, dengan total **Rp 35.000**. Siapkan printer thermal yang tersambung.",
-      "tablet": "Contoh ini memakai nota **PJ-20261120-000128** atas nama **Bu Rina**, dengan total **Rp 35.000**. Siapkan printer thermal yang tersambung."
+      "hp": "Contoh ini memakai nota **PJ-20261120-000128** atas nama **Bu Rina**, dengan total **Rp 35.000**. Anda bisa mencetak struk atau membuka pratinjau nota A4.",
+      "tablet": "Contoh ini memakai nota **PJ-20261120-000128** atas nama **Bu Rina**, dengan total **Rp 35.000**. Anda bisa mencetak struk atau membuka pratinjau nota A4."
     },
     "steps": [
       {
@@ -8335,8 +8490,8 @@
         }
       },
       {
-        "title": "Cetak nota",
-        "text": "Ketuk **Cetak** untuk mengirim nota ke printer.",
+        "title": "Cetak struk thermal",
+        "text": "Ketuk **Cetak** untuk mengirim struk ke printer thermal yang tersambung.",
         "optional": {
           "title": "Jika tombolnya Pilih printer",
           "steps": [
@@ -8367,6 +8522,15 @@
         "tablet": {
           "image": "jual-lanjut-tablet-cetak",
           "alt": "Cetak nota pada tablet"
+        }
+      },
+      {
+        "title": "Cetak atau simpan nota A4",
+        "text": "Untuk kertas A4, pilih **Cetak A4** di layar nota. Periksa identitas toko, tabel barang, dan total di pratinjau cetak Android. Pilih printer untuk mencetak atau **Simpan sebagai PDF** jika ingin menyimpan file. Logo tampil jika tersedia dan diaktifkan di **Pengaturan Nota**.",
+        "hp": {
+          "text": "Gambar pratinjau memakai contoh nota Teh Uji senilai Rp 2.000.",
+          "image": "jual-ponsel-a4-pratinjau-uat",
+          "alt": "Pratinjau cetak Android ISO A4 dengan opsi Simpan sebagai PDF untuk nota Teh Uji"
         }
       }
     ],
@@ -8751,6 +8915,33 @@
             "label": "Cara mencari nota di riwayat"
           }
         ],
+        "optional": {
+          "title": "Jika nota masih punya retur aktif",
+          "steps": [
+            {
+              "title": "Cari retur dari nota asal",
+              "text": "Buka **Retur Penjualan** dan cari retur berdasarkan nomor nota asal. Buka aksi retur, lalu pilih **Batalkan Retur**."
+            },
+            {
+              "title": "Konfirmasi pembatalan retur",
+              "text": "Baca **Dampak pembatalan**, isi **Alasan pembatalan**, lalu ketuk **Batalkan Retur**. Pastikan status retur berubah menjadi **Dibatalkan**."
+            },
+            {
+              "title": "Kembali ke nota asal",
+              "text": "Buka kembali nota di **Penjualan**, lalu lanjutkan ke langkah pembatalan di bawah."
+            },
+            {
+              "title": "Jika pembatalan sebelumnya perlu diperiksa",
+              "text": "Buka **Status Sinkronisasi**, cari pembatalan untuk nomor nota yang sama di **Perlu diperiksa**, lalu buka catatannya dan pilih **Tinjau pembatalan**.",
+              "links": [
+                {
+                  "path": "/tutorial/pengaturan-bantuan/tindak-lanjut-sinkronisasi/",
+                  "label": "Cara membuka perubahan yang perlu diperiksa"
+                }
+              ]
+            }
+          ]
+        },
         "hp": {
           "image": "riwayat-ponsel-hasil",
           "alt": "Buka detail transaksi yang salah pada ponsel"
@@ -8872,7 +9063,7 @@
       }
     ],
     "searchTerms": [
-      "batalkan batal void penjualan transaksi salah input dobel persetujuan ajukan pembatalan tiga titik"
+      "batalkan batal void penjualan transaksi salah input dobel persetujuan ajukan pembatalan tiga titik retur aktif"
     ]
   },
   "/tutorial/penjualan/buat-promo/": {
@@ -9479,7 +9670,11 @@
       },
       {
         "title": "Simpan pembelian",
-        "text": "Pastikan akun pada **Bayar dari** sesuai sumber uang, lalu ketuk **Simpan**. Saat membayar dari akun kas yang dipakai satu sesi kasir aktif, pengeluaran ikut dihitung di sesi itu. Jika uang dibayar dari kas penyimpanan, pilih akun kas tersebut. Bila muncul layar **Sumber dan Tujuan Uang**, pilih **Kas penyimpanan, di luar laci kasir** lalu ketuk **Lanjutkan**.",
+        "text": "Periksa **Bayar dari**. Pilih akun sesuai sumber uang, lalu ketuk **Simpan**.",
+        "optional": {
+          "title": "Jika memakai laci atau kas penyimpanan",
+          "text": "Jika uang diambil dari laci, buka **Sesi Kasir**, lalu **Riwayat Uang Laci** di perangkat kasir. Cocokkan nomor nota dan nominal pada baris **Pembayaran pembelian**. Jika uang diambil dari kas penyimpanan, pilih akun kas tersebut. Bila muncul layar **Sumber dan Tujuan Uang**, pilih **Kas penyimpanan, di luar laci kasir**, lalu ketuk **Lanjutkan**."
+        },
         "hp": {
           "image": "beli-ponsel-tunai-simpan",
           "alt": "Simpan pembelian pada ponsel"
@@ -9508,6 +9703,10 @@
       {
         "path": "/tutorial/pembelian/cari-nota-pembelian/",
         "label": "Cari kembali nota pembelian"
+      },
+      {
+        "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+        "label": "Periksa nota yang masih menunggu dikirim"
       },
       {
         "path": "/tutorial/barang-stok/transaksi-multi-satuan/",
@@ -14572,6 +14771,106 @@
       "transfer antar akun setor uang pindah kas bank biaya admin"
     ]
   },
+  "/tutorial/kas-keuangan/batalkan-transfer-kas/": {
+    "start": {
+      "hp": "Contoh ini membatalkan catatan transfer **Rp 25.000** dengan biaya admin **Rp 2.500**. Pastikan secara terpisah apakah dana benar-benar sudah dikembalikan melalui bank atau kas.",
+      "tablet": "Contoh ini membatalkan catatan transfer **Rp 25.000** dengan biaya admin **Rp 2.500**. Pastikan secara terpisah apakah dana benar-benar sudah dikembalikan melalui bank atau kas."
+    },
+    "steps": [
+      {
+        "title": "Temukan transfer yang masih aktif",
+        "hp": {
+          "image": "uang-ponsel-nav-transfer",
+          "alt": "Transfer Kas pada Menu ponsel",
+          "text": "Buka **Menu → Transfer Kas**. Pada transfer **Aktif**, buka menu tindakan dan pilih **Batalkan transfer**."
+        },
+        "tablet": {
+          "image": "uang-tablet-nav-transfer",
+          "alt": "Transfer Kas pada Semua Fitur di tablet",
+          "text": "Buka **Semua Fitur → Transfer Kas**. Pada transfer **Aktif**, buka kolom **Aksi** lalu pilih **Batalkan Transfer**."
+        }
+      },
+      {
+        "title": "Isi alasan pembatalan",
+        "text": "Cocokkan akun asal, akun tujuan, dan nominal. Isi **Alasan pembatalan**, lalu ketuk **Batalkan Transfer**.",
+        "tablet": {
+          "image": "uang-tablet-transfer-konfirmasi-batal-uat",
+          "alt": "Konfirmasi pembatalan transfer dengan kolom alasan di tablet"
+        }
+      },
+      {
+        "title": "Periksa status dan saldo",
+        "text": "Pada **Kas/Bank**, periksa pengembalian **Rp 27.500** ke akun asal dan pengurangan **Rp 25.000** dari akun tujuan.",
+        "hp": {
+          "text": "Ketuk **Filter transfer**, pilih **Dibatalkan** pada **Status Transfer**, lalu ketuk **Terapkan**."
+        },
+        "tablet": {
+          "text": "Ketuk **Filter lainnya**, pilih status **Dibatalkan**, lalu ketuk **Terapkan Filter**."
+        }
+      }
+    ],
+    "receipt": {
+      "hp": {
+        "image": "uang-ponsel-transfer-dibatalkan-uat",
+        "alt": "Ringkasan dan riwayat transfer berstatus Dibatalkan di ponsel"
+      },
+      "tablet": {
+        "image": "uang-tablet-transfer-dibatalkan-uat",
+        "alt": "Riwayat transfer berstatus Dibatalkan di tablet"
+      }
+    },
+    "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/riwayat-saldo/",
+        "label": "Cocokkan riwayat saldo kedua akun"
+      }
+    ]
+  },
+  "/tutorial/kas-keuangan/koreksi-catatan-kas/": {
+    "start": {
+      "hp": "Contoh ini membalik catatan **Tambah Modal Rp 7.000** di **Kas Utama**. Gunakan akun yang memiliki izin koreksi.",
+      "tablet": "Contoh ini membalik catatan **Tambah Modal Rp 7.000** di **Kas Utama**. Gunakan akun yang memiliki izin koreksi."
+    },
+    "steps": [
+      {
+        "title": "Temukan catatan yang keliru",
+        "hp": {
+          "image": "uang-ponsel-nav-manual",
+          "alt": "Catatan Kas Manual pada Menu ponsel",
+          "text": "Buka **Menu → Catatan Kas Manual**. Pada catatan yang keliru, buka menu tindakan dan pilih **Batalkan transaksi**."
+        },
+        "tablet": {
+          "image": "uang-tablet-nav-manual",
+          "alt": "Catatan Kas Manual pada Semua Fitur di tablet",
+          "text": "Buka **Semua Fitur → Catatan Kas Manual**. Pada baris catatan, buka kolom **Aksi** dan pilih **Koreksi Transaksi**."
+        }
+      },
+      {
+        "title": "Simpan koreksi",
+        "text": "Periksa akun, jenis transaksi, dan nominal. Isi **Alasan koreksi**, lalu ketuk **Buat Koreksi**."
+      },
+      {
+        "title": "Cocokkan status dan saldo",
+        "text": "Cari catatan lama berstatus **Dibatalkan**. Pada contoh ini, di **Kas/Bank** saldo berkurang **Rp 7.000** setelah koreksi. Jika perlu mencatat nilai pengganti, buat catatan baru setelah koreksi berhasil."
+      }
+    ],
+    "receipt": {
+      "hp": {
+        "image": "uang-ponsel-catatan-kas-koreksi-uat",
+        "alt": "Catatan lama setelah koreksi pada ponsel"
+      },
+      "tablet": {
+        "image": "uang-tablet-catatan-kas-koreksi-uat",
+        "alt": "Catatan lama setelah koreksi pada tablet"
+      }
+    },
+    "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/riwayat-saldo/",
+        "label": "Periksa mutasi akun setelah koreksi"
+      }
+    ]
+  },
   "/tutorial/kas-keuangan/catat-uang-masuk/": {
     "start": {
       "hp": "Contoh Kedai Pagi mencatat **Setoran Modal Rp 200.000** melalui **Catatan Kas Manual**.",
@@ -17693,7 +17992,7 @@
             ]
           ]
         },
-        "text": "Di bagian **Penjualan**, ketuk **Penjualan Harian**."
+        "text": "Di bagian **Penjualan**, ketuk **Penjualan Harian**. Halaman yang terbuka berjudul **Laporan Penjualan**."
       },
       {
         "title": "Buka pemilih periode",
@@ -19115,6 +19414,28 @@
           "alt": "Cocokkan saldo awal dan saldo akhir pada tablet"
         },
         "text": "Baca **Saldo Awal**, **Uang Masuk**, **Uang Keluar**, dan **Saldo Akhir**. Saat menelusuri transaksi tertentu, gunakan daftar **Mutasi Kas** di bawah ringkasan."
+      },
+      {
+        "title": "Periksa saldo dan mutasi yang diekspor",
+        "id": "periksa-ekspor-kas",
+        "text": "Buka **Aksi laporan**, lalu pilih **Export PDF** atau **Export Excel** jika tersedia. Pada file, periksa periode, cabang, dan akun terlebih dahulu. Cocokkan **Saldo Awal** dan **Saldo Akhir** dengan layar. Di Excel, cek tab **Saldo Akun** untuk saldo masing-masing akun dan **Mutasi** untuk baris pergerakan kas.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/ekspor-laporan/",
+            "label": "Cara menyimpan dan membuka file PDF atau Excel"
+          }
+        ],
+        "optional": {
+          "title": "Jika kamu membuka Laporan Kas dari Arus Kas",
+          "text": "Ketuk **Lihat Semua** pada **Mutasi terbaru** di **Arus Kas**. **Laporan Kas** terbuka dengan cabang, akun, dan rentang tanggal yang sama. Periksa tanggal mulai dan akhir di bagian atas sebelum membandingkan atau mengekspor.",
+          "links": [
+            {
+              "path": "/tutorial/laporan/arus-kas/",
+              "step": "cocokkan-saldo",
+              "label": "Cocokkan saldo dan buka rincian dari Arus Kas"
+            }
+          ]
+        }
       }
     ],
     "receipt": {
@@ -19198,7 +19519,7 @@
           "image": "report-tablet-arus-rentang",
           "alt": "Pilih rentang waktu pada tablet"
         },
-        "text": "Pilih **Bulan ini**."
+        "text": "Pilih **Bulan ini** untuk mengikuti contoh. Untuk mencocokkan transaksi dari tanggal tertentu, pilih periode yang mencakup tanggal uang benar-benar masuk atau keluar."
       },
       {
         "title": "Gunakan periode pilihan",
@@ -19227,14 +19548,22 @@
       {
         "title": "Periksa cabang dan akun",
         "hp": {
-          "image": "report-ponsel-arus-cabang",
-          "alt": "Periksa cabang dan akun pada ponsel"
+          "image": "report-ponsel-arus-filter-akun-uat",
+          "alt": "Filter Arus Kas pada ponsel menampilkan Cabang Utama, BRI, dan Kas Utama.",
+          "marks": [
+            [
+              3,
+              60,
+              94,
+              27
+            ]
+          ]
         },
         "tablet": {
           "image": "report-tablet-arus-cabang",
           "alt": "Periksa cabang dan akun pada tablet"
         },
-        "text": "Di **Cabang**, pilih cakupan laporan. Gunakan **Akun Kas/Bank** jika ingin melihat aliran uang pada akun tertentu."
+        "text": "Pilih cakupan di **Cabang**, lalu gunakan **Akun Kas/Bank** untuk memeriksa akun tertentu. Jika memilih satu akun, transfer internal dapat menambah atau mengurangi saldo akun itu. Jika kedua akun tercakup, uang yang keluar dari akun asal berimbang dengan uang yang masuk ke akun tujuan."
       },
       {
         "title": "Terapkan pilihan filter",
@@ -19259,7 +19588,51 @@
           "image": "report-tablet-arus-ringkasan",
           "alt": "Bandingkan uang masuk dan keluar pada tablet"
         },
-        "text": "Periksa **Uang Masuk**, **Uang Keluar**, dan **Arus Kas Bersih**. Gulir ke **Komposisi arus kas** untuk melihat kelompok sumber penerimaan dan pengeluaran."
+        "text": "Kurangi **Uang Masuk** dengan **Uang Keluar** untuk mendapatkan **Arus Kas Bersih**. Pada contoh, Rp 390.000 dikurangi Rp 150.000 menghasilkan Rp 240.000. Gulir ke **Komposisi arus kas** untuk melihat kelompok yang membentuk kedua angka itu."
+      },
+      {
+        "title": "Cocokkan saldo dan buka rincian",
+        "id": "cocokkan-saldo",
+        "text": "Saldo akhir mengikuti saldo awal, arus kas bersih, transfer antar akun bersih, dan penyesuaian saldo bersih. Pada contoh, saldo awal Rp 500.000 ditambah arus kas bersih Rp 240.000 menjadi saldo akhir Rp 740.000. Bagian **Mutasi terbaru** menampilkan catatan terkini. Ketuk **Lihat Semua** di bagian itu untuk membuka **Laporan Kas** dengan pilihan periode, cabang, dan akun yang sama.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/laporan-kas/",
+            "label": "Cara membaca mutasi akun dan saldo"
+          }
+        ]
+      },
+      {
+        "title": "Simpan dan periksa hasil ekspor",
+        "id": "periksa-ekspor",
+        "text": "Cek lagi periode, cabang, dan akun di layar. Di **Aksi laporan**, pilih **Export PDF** atau **Export Excel** sesuai kebutuhan. Buka file dari menu berbagi perangkat. Cocokkan **Arus kas bersih** dan **Saldo akhir**. Di Excel, gunakan tab **Arus Kas**, **Saldo Akun**, dan **Mutasi** untuk memeriksa ringkasan, saldo tiap akun, serta seluruh mutasi dalam filter.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/ekspor-laporan/",
+            "label": "Simpan atau buka file hasil ekspor"
+          }
+        ],
+        "optional": {
+          "title": "Jika angka atau pilihan ekspor belum tersedia",
+          "text": "Pastikan kamu memakai cabang dan akun yang benar. Jika ada transaksi dari perangkat lain, periksa **Status Sinkronisasi** lalu muat ulang laporan setelah datanya diterima. Apabila menu ekspor belum bisa dipilih, periksa akses ekspor untuk akunmu.",
+          "links": [
+            {
+              "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+              "label": "Periksa pengiriman data laporan"
+            }
+          ]
+        },
+        "hp": {
+          "image": "report-ponsel-arus-aksi-ekspor-uat",
+          "alt": "Menu Aksi laporan pada halaman Arus Kas dengan Export PDF dan Export Excel.",
+          "marks": [
+            [
+              31,
+              19,
+              65,
+              46
+            ]
+          ]
+        }
       }
     ],
     "receipt": {
@@ -19287,7 +19660,8 @@
       }
     ],
     "searchTerms": [
-      "arus kas cashflow uang keluar masuk arus kas bersih komposisi transfer antar akun"
+      "arus kas cashflow uang keluar masuk arus kas bersih komposisi transfer antar akun",
+      "arus kas bersih saldo awal saldo akhir transfer antar akun penyesuaian saldo komposisi mutasi filter cabang akun ekspor pdf excel"
     ]
   },
   "/tutorial/laporan/piutang-pelanggan/": {
@@ -19609,7 +19983,7 @@
           "image": "report-tablet-laba-rentang",
           "alt": "Pilih rentang waktu pada tablet"
         },
-        "text": "Pilih **Bulan ini**."
+        "text": "Pilih **Bulan ini** untuk mengikuti contoh. Untuk membandingkan dengan nota atau laporan lain, gunakan periode dan cabang yang sama."
       },
       {
         "title": "Gunakan periode pilihan",
@@ -19662,6 +20036,16 @@
       },
       {
         "title": "Baca laba kotor dan laba bersih",
+        "optional": {
+          "title": "Periksa dampak pembatalan nota",
+          "text": "Pilih tanggal saat nota dibatalkan. **Penjualan Bersih** dan **HPP** pada hari itu dapat bernilai negatif karena laporan membalik angka nota asal. Retur uang untuk menu yang telah dibuat tidak mengembalikan bahan, sehingga retur uang sendiri tidak mengurangi HPP.",
+          "links": [
+            {
+              "path": "/tutorial/penjualan/batalkan-penjualan/",
+              "label": "Cara membatalkan nota penjualan"
+            }
+          ]
+        },
         "hp": {
           "image": "report-ponsel-laba-ringkasan",
           "alt": "Baca laba kotor dan laba bersih pada ponsel"
@@ -19670,7 +20054,51 @@
           "image": "report-tablet-laba-ringkasan",
           "alt": "Baca laba kotor dan laba bersih pada tablet"
         },
-        "text": "**Laba Kotor** berasal dari penjualan bersih setelah HPP dan hak pemilik konsinyasi jika ada. **Laba Bersih** juga memperhitungkan pendapatan lain dan beban usaha."
+        "text": "Mulai dari **Penjualan Bersih**, lalu kurangi **HPP** dan hak pemilik konsinyasi jika ada. Pada contoh, Rp 382.500 dikurangi Rp 135.000 dan Rp 13.500 menjadi **Laba Kotor** Rp 234.000. Tambahkan pendapatan lain Rp 35.000 dan kurangi beban Rp 80.000 untuk mendapatkan **Laba Bersih** Rp 189.000."
+      },
+      {
+        "title": "Telusuri kelompok biaya",
+        "id": "telusuri-biaya",
+        "text": "Gulir ke **Komposisi beban** untuk melihat kategori biaya, misalnya listrik. Pembayaran piutang, saldo awal kas, dan pokok transfer antar akun tidak menambah penjualan lagi. Jika ingin melihat uang yang benar-benar masuk atau keluar, buka **Arus Kas**.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/arus-kas/",
+            "label": "Lihat pergerakan uang di Arus Kas"
+          }
+        ]
+      },
+      {
+        "title": "Simpan dan periksa hasil ekspor",
+        "id": "periksa-ekspor",
+        "text": "Buka **Aksi laporan**, lalu pilih **Export PDF** atau **Export Excel** jika tersedia. Pada file, cocokkan periode, cabang, **Penjualan Bersih**, **HPP**, dan **Laba Bersih**. Gunakan tab **Efek Penjualan** di Excel untuk menelusuri catatan penjualan yang membentuk total. Ringkasan contoh menunjukkan laba bersih Rp 189.000.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/ekspor-laporan/",
+            "label": "Simpan atau buka file hasil ekspor"
+          }
+        ],
+        "optional": {
+          "title": "Jika laporan menampilkan Belum tersedia",
+          "text": "Periksa apakah biaya barang atau data dari perangkat lain sudah diterima. Gunakan **Status Sinkronisasi** bila ada catatan yang masih menunggu, kemudian muat ulang laporan. Bagian yang datanya belum lengkap dapat menampilkan **Belum tersedia** sampai sumbernya bisa dibaca. Jika saat mengekspor muncul **Akses ekspor berubah**, buka **Aksi laporan → Muat ulang laporan**. Periksa kembali periode dan cabang, lalu coba ekspor lagi.",
+          "links": [
+            {
+              "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+              "label": "Periksa pengiriman data laporan"
+            }
+          ]
+        },
+        "hp": {
+          "image": "report-ponsel-laba-aksi-ekspor-uat",
+          "alt": "Menu Aksi laporan pada halaman Laba Rugi dengan Export PDF dan Export Excel.",
+          "marks": [
+            [
+              31,
+              19,
+              65,
+              46
+            ]
+          ]
+        }
       }
     ],
     "receipt": {
@@ -19698,7 +20126,8 @@
       }
     ],
     "searchTerms": [
-      "laba rugi margin laba kotor laba bersih hpp biaya usaha beban pendapatan laba operasional"
+      "laba rugi margin laba kotor laba bersih hpp biaya usaha beban pendapatan laba operasional",
+      "laba rugi laba kotor laba bersih HPP biaya penjualan konsinyasi filter cabang ekspor pdf excel efek penjualan"
     ]
   },
   "/tutorial/cabang-tim-perangkat/tambah-cabang/": {
@@ -19897,6 +20326,10 @@
           "image": "tim-tablet-pengaturan",
           "alt": "Buka Pengaturan pada tablet",
           "text": "Ketuk **Pengaturan** di sidebar."
+        },
+        "optional": {
+          "title": "Cara cepat dari judul cabang di tablet",
+          "text": "Jika nama usaha dan cabang muncul di kanan atas, ketuk bagian itu untuk membuka **Ganti Cabang**. Lanjutkan dengan memilih cabang tujuan."
         }
       },
       {
@@ -19946,6 +20379,10 @@
           "alt": "Konfirmasi pilihan pada tablet"
         },
         "text": "Periksa nama cabang tujuan, lalu ketuk **Ganti Cabang** pada konfirmasi."
+      },
+      {
+        "title": "Cocokkan cabang sebelum bekerja",
+        "text": "Periksa nama cabang yang aktif. Saat membuka laporan, periksa lagi **Filter cabang**, terutama jika laporan sebelumnya menampilkan **Semua cabang**. Jika cabang belum berhasil diganti, cabang lama tetap dipakai. Ketuk **Muat ulang** jika tersedia, lalu pilih kembali cabang tujuan."
       }
     ],
     "searchTerms": [
@@ -20921,7 +21358,11 @@
           "image": "tim-tablet-setujui-simpan",
           "alt": "Setujui perangkat pada tablet"
         },
-        "text": "Periksa nama, jenis penggunaan, dan cabangnya. Ketuk **Setujui Perangkat**, lalu minta staf kembali ke layar perangkat barunya."
+        "text": "Periksa nama dan jenis penggunaan. Untuk **Perangkat Bersama**, pastikan cabangnya sesuai. Ketuk **Setujui Perangkat**. Setelah berhasil, lanjutkan di perangkat baru.",
+        "optional": {
+          "title": "Jika diminta verifikasi akun Pemilik",
+          "text": "Selesaikan verifikasi di perangkat Pemilik. Ketuk **Kirim kode**, lalu buka email akun Pemilik. Masukkan kode enam digit yang terbaru dan ketuk **Verifikasi**. Kode dari email berbeda dengan kode sambungan yang tampil di perangkat baru. Jika kode sambungan sudah kedaluwarsa, ketuk **Buat kode baru** di perangkat baru, lalu periksa dan setujui kode yang baru."
+        }
       }
     ],
     "searchTerms": [
@@ -20967,7 +21408,7 @@
         "text": "Di layar **Masuk dengan PIN**, masukkan PIN pribadimu. Gunakan PIN sementara jika ini pertama kali masuk.",
         "optional": {
           "title": "Jika muncul kartu Paket Starter cabang ini sudah berakhir",
-          "text": "Kartu di atas kolom PIN menjelaskan bahwa pencatatan dijeda. Hubungi Pemilik dan sebutkan cabang tempat kamu bekerja. Setelah Starter cabang itu aktif lagi, sambungkan perangkat ke internet, isi PIN yang sama, lalu ketuk **Masuk**.",
+          "text": "Kartu di atas kolom PIN tampil saat pencatatan dijeda. Hubungi Pemilik dan sebutkan cabang tempat kamu bekerja. Setelah Starter cabang itu aktif lagi, sambungkan perangkat ke internet dan buka kembali aplikasi agar status paket diperbarui. Isi PIN yang sama, lalu ketuk **Masuk**.",
           "hp": {
             "image": "starter-berakhir-pin-ponsel",
             "alt": "Pesan Paket Starter cabang ini sudah berakhir pada layar Masuk PIN di ponsel"
@@ -21932,6 +22373,10 @@
       {
         "path": "/tutorial/paket-pembayaran/riwayat-paket/",
         "label": "Lihat entri kupon di Riwayat Paket"
+      },
+      {
+        "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
+        "label": "Lanjutkan jika aktivasi kupon terhenti"
       }
     ]
   },
@@ -22035,6 +22480,74 @@
       {
         "path": "/tutorial/paket-pembayaran/riwayat-paket/",
         "label": "Lihat bonus di Riwayat Paket"
+      },
+      {
+        "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
+        "label": "Lanjutkan jika aktivasi bonus terhenti"
+      }
+    ]
+  },
+  "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/": {
+    "start": {
+      "hp": "Gunakan perangkat utama Pemilik dan sambungkan ke internet. Panduan ini berlaku saat aktivasi bonus atau kupon terhenti, atau saat Starter masih aktif dan cabang perlu menyiapkan sinkronisasi.",
+      "tablet": "Gunakan perangkat utama Pemilik dan sambungkan ke internet. Panduan ini berlaku saat aktivasi bonus atau kupon terhenti, atau saat Starter masih aktif dan cabang perlu menyiapkan sinkronisasi."
+    },
+    "steps": [
+      {
+        "title": "Lanjutkan dari layar yang masih terbuka",
+        "text": "Jika muncul **Aktivasi belum selesai**, ketuk **Lanjutkan Aktivasi**. Aplikasi memakai penyiapan yang sudah tersimpan untuk cabang tersebut.",
+        "hp": {
+          "image": "paket-ponsel-lanjutkan-aktivasi-uat",
+          "alt": "Tombol Lanjutkan Aktivasi setelah penyiapan sempat berhenti"
+        },
+        "tablet": {
+          "image": "paket-tablet-lanjutkan-aktivasi-uat",
+          "alt": "Tombol Lanjutkan Aktivasi di panel penyiapan sinkronisasi tablet"
+        }
+      },
+      {
+        "title": "Buka kembali dari Kelola Paket",
+        "text": "Jika sudah keluar dari layar, buka **Pengaturan → Kelola Paket**. Di **Daftar Cabang**, pilih cabang yang sama. Ketuk **Lanjutkan aktivasi** atau **Siapkan sinkronisasi**, sesuai yang tampil. Periksa nama cabang sebelum mengonfirmasi.",
+        "hp": {
+          "image": "paket-ponsel-siapkan-sinkronisasi-uat",
+          "alt": "Rincian Cabang Utama dengan Starter aktif dan tombol Siapkan sinkronisasi"
+        },
+        "tablet": {
+          "image": "paket-tablet-siapkan-sinkronisasi-uat",
+          "alt": "Rincian Cabang Utama di tablet dengan tombol Siapkan sinkronisasi",
+          "text": "Jika sudah keluar, buka **Pengaturan** dari sidebar, lalu pilih **Kelola Paket**. Di tabel **Daftar Cabang**, ketuk baris cabang yang sama. Pilih **Lanjutkan aktivasi** atau **Siapkan sinkronisasi**, sesuai yang tampil. Periksa nama cabang sebelum mengonfirmasi."
+        }
+      },
+      {
+        "title": "Periksa hasil dan masa aktif",
+        "text": "Tunggu pesan **Starter sudah aktif** atau **Sinkronisasi sudah siap**, lalu ketuk **Selesai**. Cek tanggal **Aktif sampai** pada cabang. Masa bonus dimulai ketika aktivasi selesai. Jika hanya menyiapkan ulang sinkronisasi Starter yang masih aktif, tanggal berakhirnya tetap sama.",
+        "hp": {
+          "image": "paket-ponsel-sinkronisasi-siap-uat",
+          "alt": "Sinkronisasi sudah siap dan tanggal berakhir Starter tampil"
+        },
+        "tablet": {
+          "image": "paket-tablet-sinkronisasi-siap-uat",
+          "alt": "Panel tablet menampilkan Sinkronisasi sudah siap dan tanggal berakhir Starter"
+        }
+      },
+      {
+        "title": "Laporkan jika proses tetap terhenti",
+        "text": "Dari **Pengaturan**, buka **Bantuan → Laporkan masalah**. Tulis nama cabang, tahap yang tampil, dan apakah sebelumnya memakai bonus, kupon, atau **Siapkan sinkronisasi**. Simpan nomor laporan jika tampil.",
+        "links": [
+          {
+            "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+            "label": "Ikuti langkah Laporkan masalah"
+          }
+        ]
+      }
+    ],
+    "searchTerms": [
+      "aktivasi belum selesai gagal lanjutkan aktivasi siapkan sinkronisasi paket cabang starter bonus kupon"
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/paket-pembayaran/masa-aktif/",
+        "label": "Periksa masa aktif cabang"
       }
     ]
   },
@@ -23880,8 +24393,8 @@
   },
   "/tutorial/pengaturan-bantuan/status-sinkronisasi/": {
     "start": {
-      "hp": "Contoh memakai cabang yang tersinkron. Pada daftar, nota penjualan dan penyesuaian stok masih menunggu dikirim, sementara satu perubahan barang perlu diperiksa.",
-      "tablet": "Contoh memakai cabang yang tersinkron. Pada daftar, nota penjualan dan penyesuaian stok masih menunggu dikirim, sementara satu perubahan barang perlu diperiksa."
+      "hp": "Buka Status Sinkronisasi dari perangkat tempat kamu menyimpan transaksi. Siapkan nomor nota agar mudah ditemukan.",
+      "tablet": "Contoh memakai nota pembelian **Rp 2.000** yang tersimpan saat internet terputus. Gunakan nomor nota milikmu untuk menemukan transaksi yang sama."
     },
     "steps": [
       {
@@ -23891,63 +24404,81 @@
           "alt": "Buka Pengaturan pada ponsel",
           "text": "Ketuk **Pengaturan** di navigasi bawah."
         },
-        "tablet": {
-          "image": "tim-tablet-pengaturan",
-          "alt": "Buka Pengaturan pada tablet",
-          "text": "Ketuk **Pengaturan** di sidebar."
-        }
+        "onlyOn": "hp"
       },
       {
         "title": "Buka Status Sinkronisasi",
         "hp": {
           "image": "set-guide-ponsel-sync-buka",
-          "alt": "Buka Status Sinkronisasi pada ponsel"
+          "alt": "Buka Status Sinkronisasi pada ponsel",
+          "text": "Ketuk **Status Sinkronisasi** di daftar Pengaturan."
         },
         "tablet": {
-          "image": "set-guide-tablet-sync-buka",
-          "alt": "Buka Status Sinkronisasi pada tablet"
-        },
-        "text": "Ketuk **Status Sinkronisasi**."
+          "text": "Ketuk ikon dua panah melingkar **Status Sinkronisasi** di sidebar."
+        }
       },
       {
         "title": "Baca ringkasan status",
         "hp": {
-          "image": "set-guide-ponsel-sync-ringkasan",
-          "alt": "Baca ringkasan status pada ponsel"
+          "image": "status-sync-ponsel-ringkasan",
+          "alt": "Ringkasan sinkronisasi pada ponsel dengan nol perubahan menunggu"
         },
         "tablet": {
-          "image": "set-guide-tablet-sync-ringkasan",
-          "alt": "Baca ringkasan status pada tablet"
+          "text": "Dalam contoh, ringkasan menunjukkan satu perubahan menunggu."
         },
-        "text": "Periksa pesan pada bagian atas. **Perlu diperiksa** berarti ada perubahan yang perlu ditinjau."
+        "text": "Periksa pesan di bagian atas. **Menunggu sinkronisasi** berisi catatan yang proses sinkronisasinya belum selesai. **Perlu diperiksa** berisi perubahan yang perlu kamu tinjau."
       },
       {
-        "title": "Lihat perubahan yang menunggu dikirim",
-        "hp": {
-          "image": "set-guide-ponsel-sync-menunggu",
-          "alt": "Lihat perubahan yang menunggu dikirim pada ponsel"
-        },
+        "title": "Temukan nota yang menunggu",
         "tablet": {
-          "image": "set-guide-tablet-sync-menunggu",
-          "alt": "Lihat perubahan yang menunggu dikirim pada tablet"
+          "image": "status-sync-tablet-nunggu",
+          "alt": "Nota pembelian Rp 2.000 berlabel Dicoba kembali di Menunggu sinkronisasi"
         },
-        "text": "Buka bagian **Menunggu dikirim** untuk melihat catatan yang masih tersimpan di perangkat."
+        "text": "Ketik nomor nota di kolom pencarian, lalu buka **Menunggu sinkronisasi**. Cocokkan nomor, cabang, dan nominal. Untuk Data Tunda, kamu juga bisa mencocokkan nama, cabang, dan waktu catat. Jika transaksi sudah terlihat di daftar Pembelian atau Penjualan, lanjutkan pengiriman catatan itu agar transaksi tidak tercatat dua kali.",
+        "id": "temukan-nota"
       },
       {
         "title": "Coba sinkronkan saat internet tersedia",
+        "text": "Saat koneksi tersedia, NotaKita mencoba melanjutkan pengiriman. Jika catatan masih menunggu, ketuk **Sinkronkan sekarang**. Tunggu sampai pemeriksaan selesai, lalu lihat apakah catatan berpindah ke **Riwayat** atau **Perlu diperiksa**."
+      },
+      {
+        "title": "Periksa hasil di Riwayat",
         "hp": {
-          "image": "set-guide-ponsel-sync-kirim",
-          "alt": "Coba sinkronkan saat internet tersedia pada ponsel"
+          "image": "status-sync-ponsel-data-tunda",
+          "alt": "Riwayat pada ponsel memperlihatkan Data Tunda berlabel Terkirim",
+          "text": "Contoh ponsel menunjukkan **Data Tunda** dengan status **Terkirim**. Untuk Data Tunda, cocokkan jenis data, cabang, dan waktu catat."
         },
         "tablet": {
-          "image": "set-guide-tablet-sync-kirim",
-          "alt": "Coba sinkronkan saat internet tersedia pada tablet"
+          "image": "status-sync-tablet-nota",
+          "alt": "Riwayat tablet menunjukkan satu nota pembelian Rp 2.000 berlabel Terkirim"
         },
-        "text": "Ketuk **Sinkronkan sekarang**. Tunggu dan lihat apakah jumlah yang menunggu berkurang."
+        "text": "Buka **Riwayat** dan cari catatan yang sama. **Terkirim** berarti perubahan dari perangkat ini sudah terkirim. Pada perangkat lain yang menerima perubahan itu, statusnya bisa tampil sebagai **Diterima**."
+      },
+      {
+        "title": "Laporkan catatan yang masih tertunda",
+        "id": "laporkan-catatan",
+        "text": "Gunakan **Laporkan masalah** pada baris nota atau catatan yang bersangkutan. Cara ini menyertakan referensi catatan agar tim NotaKita dapat menelusuri pengirimannya. Jika muncul **Data yang ikut dikirim**, biarkan **Data terkait** terpilih untuk laporan pertama.",
+        "tablet": {
+          "image": "status-sync-tablet-nunggu",
+          "alt": "Tombol Laporkan masalah pada catatan pembelian yang masih menunggu di tablet"
+        },
+        "links": [
+          {
+            "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+            "step": "pilih-data-laporan",
+            "label": "Pilih data yang ikut dikirim"
+          },
+          {
+            "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+            "step": "nomor-laporan",
+            "label": "Periksa apakah laporan dan lampiran sudah terkirim"
+          }
+        ]
       }
     ],
     "searchTerms": [
-      "status sinkronisasi sync belum terkirim antrean retry offline menunggu periksa data"
+      "status sinkronisasi sync belum terkirim antrean retry offline menunggu periksa data",
+      "nota pembelian lama masih tertunda laporkan masalah data terkait data lengkap transaksi tertahan"
     ],
     "endLinks": [
       {
@@ -25138,12 +25669,12 @@
   },
   "/tutorial/pengaturan-bantuan/laporkan-masalah/": {
     "start": {
-      "hp": "Kalau ada kendala, kirim laporan dari **Bantuan**. Catat tindakan terakhir sebelum masalah muncul agar tim NotaKita bisa memeriksanya.",
-      "tablet": "Kalau ada kendala, kirim laporan dari **Bantuan**. Catat tindakan terakhir sebelum masalah muncul agar tim NotaKita bisa memeriksanya."
+      "hp": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, atau pengajuan tertentu, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama.",
+      "tablet": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, atau pengajuan tertentu, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama."
     },
     "steps": [
       {
-        "title": "Buka Pengaturan",
+        "title": "Pilih cara membuka laporan",
         "hp": {
           "image": "tim-ponsel-pengaturan",
           "alt": "Buka Pengaturan pada ponsel",
@@ -25153,11 +25684,47 @@
           "image": "tim-tablet-pengaturan",
           "alt": "Buka Pengaturan pada tablet",
           "text": "Ketuk **Pengaturan** di sidebar."
+        },
+        "text": "Mulai dari **Pengaturan** untuk kendala umum, misalnya printer tidak merespons atau halaman gagal dimuat. Jika layar tempat kendala terjadi sudah menampilkan **Laporkan masalah**, kamu bisa membuka formulir dari sana.",
+        "optional": {
+          "title": "Jika kamu tahu catatan yang bermasalah",
+          "text": "Gunakan tombol laporan pada catatan agar laporan membawa referensi yang tepat. Setelah formulir terbuka, lanjutkan ke langkah **Pilih data yang ikut dikirim**.",
+          "steps": [
+            {
+              "title": "Nota atau Data Tunda yang masih menunggu",
+              "text": "Buka **Status Sinkronisasi**. Cari nomor nota, atau cocokkan nama catatan, cabang, dan waktu. Di **Menunggu sinkronisasi** atau **Perlu diperiksa**, ketuk **Laporkan masalah** pada catatan yang benar.",
+              "hp": {
+                "text": "Dari ponsel, buka **Pengaturan → Status Sinkronisasi**. Jika ada pesan **Data tersimpan di perangkat ini** pada halaman transaksi, kamu juga bisa mengetuk **Lihat detail**."
+              },
+              "tablet": {
+                "text": "Di tablet, buka ikon **Status Sinkronisasi** di sidebar.",
+                "image": "status-sync-tablet-nunggu",
+                "alt": "Catatan pembelian yang menunggu dengan tombol Laporkan masalah pada tablet"
+              },
+              "links": [
+                {
+                  "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+                  "step": "temukan-nota",
+                  "label": "Temukan catatan yang menunggu sinkronisasi"
+                }
+              ]
+            },
+            {
+              "title": "Pengajuan perubahan harga yang statusnya tertahan",
+              "text": "Buka **Persetujuan → Pengajuan saya** dan pilih pengajuan yang bermasalah. Di **Detail Persetujuan**, ketuk ikon **Laporkan masalah** jika tersedia. Jika drafnya sudah dibuang, cari pengajuan itu di **Riwayat** dengan status **Draf sudah dibuang**.",
+              "links": [
+                {
+                  "path": "/tutorial/pengaturan-bantuan/tinjau-persetujuan/",
+                  "label": "Lihat cara membuka dan membaca detail pengajuan"
+                }
+              ]
+            }
+          ]
         }
       },
       {
         "title": "Buka Bantuan",
-        "text": "Di **Pengaturan**, ketuk ikon tanda tanya di kanan atas. Kamu juga bisa memilih baris **Bantuan**.",
+        "text": "Untuk kendala umum, ketuk ikon tanda tanya di kanan atas halaman **Pengaturan** atau pilih baris **Bantuan**.",
         "hp": {
           "image": "bantuan-ponsel-buka",
           "alt": "Ikon Bantuan di halaman Pengaturan pada ponsel",
@@ -25185,7 +25752,7 @@
       },
       {
         "title": "Pilih Laporkan masalah",
-        "text": "Pada menu **Bantuan**, ketuk **Laporkan masalah** untuk membuka formulir.",
+        "text": "Pada menu **Bantuan**, ketuk **Laporkan masalah**. Formulir untuk laporan umum biasanya langsung menampilkan bagian **Keterangan (opsional)**.",
         "hp": {
           "image": "bantuan-ponsel-menu",
           "alt": "Pilihan Laporkan masalah di menu Bantuan pada ponsel",
@@ -25212,8 +25779,41 @@
         }
       },
       {
+        "title": "Pilih data yang ikut dikirim",
+        "id": "pilih-data-laporan",
+        "text": "Jika bagian **Data yang ikut dikirim** muncul, **Data terkait** sudah dipilih. Lampiran berisi data yang tersedia untuk catatan ini dan riwayat percobaan pengirimannya. Mulai dari pilihan ini. Kadang datanya belum cukup untuk menemukan penyebab. Jika pilihan lampiran tidak muncul, lanjutkan ke keterangan.",
+        "tablet": {
+          "image": "laporan-tablet-pilihan-data-terkait",
+          "alt": "Formulir laporan pada tablet dengan tanda centang di kartu Data terkait",
+          "marks": [
+            [
+              3.2,
+              19.5,
+              93.5,
+              33.2
+            ]
+          ]
+        },
+        "optional": {
+          "title": "Jika tim dukungan memerlukan Data lengkap",
+          "text": "Pemilik di perangkat pribadi dengan akses data biaya dapat memilih **Data lengkap** jika kartunya tersedia. Pilihan ini menyertakan salinan data usaha yang tersimpan di perangkat itu, termasuk transaksi lain. Kedua jenis lampiran dienkripsi sebelum dikirim. Laporan tersedia untuk tim NotaKita yang berwenang selama 30 hari. Jika aplikasi menyatakan data lengkap terlalu besar, pilih **Data terkait** dan kirim lagi.",
+          "tablet": {
+            "image": "laporan-tablet-pilihan-data-lengkap",
+            "alt": "Formulir laporan pada tablet dengan tanda centang di kartu Data lengkap",
+            "marks": [
+              [
+                3.2,
+                56.2,
+                93.5,
+                28.3
+              ]
+            ]
+          }
+        }
+      },
+      {
         "title": "Isi keterangan dan buka rincian",
-        "text": "Di **Keterangan (opsional)**, tulis apa yang kamu lakukan dan apa yang terjadi. Contoh **Tombol cetak tidak merespons setelah saya membuka nota.** Hindari menyertakan PIN atau data pelanggan. Ketuk **Buka rincian** untuk melihat informasi yang akan dikirim.",
+        "text": "Isi **Keterangan (opsional)** dengan hal yang kamu lakukan, waktu kejadian, dan pesan yang muncul. Contoh **Nota pembelian masih menunggu setelah saya menekan Sinkronkan sekarang.** Untuk laporan umum, contoh **Tombol cetak tidak merespons setelah saya membuka nota.** Hindari menulis PIN, kata sandi, atau data pelanggan. Ketuk **Buka rincian** untuk memeriksa informasi laporan.",
         "hp": {
           "image": "bantuan-ponsel-form",
           "alt": "Keterangan dan tombol Buka rincian pada formulir laporan pada ponsel",
@@ -25253,7 +25853,7 @@
       },
       {
         "title": "Periksa rincian yang akan dikirim",
-        "text": "Periksa info perangkat, versi aplikasi, waktu, dan tindakan terakhir. Jika kendala baru saja terjadi, informasi terkait bisa ikut muncul di sini.",
+        "text": "Periksa perangkat, versi aplikasi, waktu, tindakan terakhir, dan status simpan atau kirim jika tersedia. Pada laporan dari catatan tertentu, informasi yang sudah diketahui aplikasi ikut disertakan.",
         "hp": {
           "image": "bantuan-ponsel-rincian",
           "alt": "Rincian perangkat, versi aplikasi, waktu, dan tindakan terakhir pada ponsel",
@@ -25281,7 +25881,7 @@
       },
       {
         "title": "Kirim laporan",
-        "text": "Setelah memeriksa rincian, ketuk **Kirim laporan** di bagian bawah.",
+        "text": "Ketuk **Kirim laporan** sekali. Setelah kembali ke layar sebelumnya, baca pesan di bagian bawah untuk mengetahui status laporan. Lampiran bisa menyusul setelah laporan utama diterima.",
         "hp": {
           "image": "bantuan-ponsel-kirim",
           "alt": "Tombol Kirim laporan pada bagian bawah formulir pada ponsel",
@@ -25308,11 +25908,11 @@
         }
       },
       {
-        "title": "Simpan nomor laporan",
-        "text": "Pesan **Laporan terkirim** menampilkan nomor laporan. Catat nomor ini jika kamu perlu menanyakan tindak lanjut ke tim NotaKita.",
+        "title": "Periksa status pengiriman dan catat nomor laporan",
+        "text": "Pesan **Laporan terkirim** berarti laporan utama sudah diterima. Jika pilihannya memakai lampiran, aplikasi dapat menampilkan **Lampiran dikirim di latar belakang**. Pesan **Laporan dan lampiran sudah terkirim** mengonfirmasi keduanya diterima. Jika nomor laporan tampil, simpan nomor itu untuk tindak lanjut. Untuk memeriksa apakah nota sudah terkirim, kembali ke **Status Sinkronisasi** dan lihat **Riwayat**.",
         "hp": {
           "image": "bantuan-ponsel-terkirim",
-          "alt": "Pesan Laporan terkirim dan nomor laporan contoh pada ponsel",
+          "alt": "Contoh pesan Laporan terkirim dan nomor laporan untuk laporan umum pada ponsel",
           "marks": [
             [
               17.44,
@@ -25324,7 +25924,7 @@
         },
         "tablet": {
           "image": "bantuan-tablet-terkirim",
-          "alt": "Pesan Laporan terkirim dan nomor laporan contoh pada tablet",
+          "alt": "Contoh pesan Laporan terkirim dan nomor laporan untuk laporan umum pada tablet",
           "marks": [
             [
               13.27,
@@ -25335,8 +25935,8 @@
           ]
         },
         "optional": {
-          "title": "Jika muncul Menunggu dikirim",
-          "text": "Laporan sudah disimpan di perangkat. Sambungkan perangkat ke internet agar NotaKita dapat mencoba mengirimnya lagi. Catat nomor laporan yang tampil.",
+          "title": "Jika laporan masih tersimpan di perangkat",
+          "text": "Pesan **Menunggu dikirim** atau **Laporan tersimpan di perangkat** berarti pengiriman masih tertunda. Sambungkan perangkat ke internet dan buka kembali NotaKita. Aplikasi akan mencoba melanjutkan pengiriman. Jika kamu perlu menanyakan tindak lanjut, gunakan **Pengaturan → Bantuan → Hubungi via WhatsApp** jika tersedia. Nomor laporan terakhir yang sudah diterima dapat terisi otomatis.",
           "hp": {
             "image": "bantuan-ponsel-antre",
             "alt": "Pesan Menunggu dikirim dan nomor laporan contoh pada ponsel",
@@ -25374,6 +25974,10 @@
         "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
         "label": "Cara memeriksa pengiriman perubahan data"
       }
+    ],
+    "searchTerms": [
+      "laporkan masalah lapor gangguan lampiran data terkait data lengkap terenkripsi nomor laporan",
+      "transaksi belum terkirim pengajuan harga data tunda kasir status sinkronisasi bantuan nota tidak terkirim"
     ]
   },
   "/tutorial/barang-stok/transaksi-multi-satuan/": {
