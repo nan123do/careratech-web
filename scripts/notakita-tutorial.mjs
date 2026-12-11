@@ -102,6 +102,15 @@ function renderWalkthrough(article, guide, { portal, sandbox = false }) {
     : sandbox
       ? '<p class="tutorial-start">Portal Sandbox belum tersedia.</p>'
       : '<p class="tutorial-start">Portal Pemilik tersedia saat layanan pembayaran dibuka.</p>';
+  const sandboxVideo = sandbox ? `<section class="tutorial-sandbox-video" aria-labelledby="video-checkout">
+      <h2 id="video-checkout">Video uji checkout Starter</h2>
+      <p>Lihat cara membuka Midtrans Snap, membayar di QRIS Simulator, dan memastikan tagihan Lunas. Durasi 1 menit 10 detik.</p>
+      <video controls playsinline preload="none" width="1440" height="900"
+        poster="/assets/tutorial/starter-sandbox-checkout.webp" aria-labelledby="video-checkout">
+        <source src="/assets/tutorial/starter-sandbox-checkout.mp4" type="video/mp4">
+        <a href="/assets/tutorial/starter-sandbox-checkout.mp4">Buka video uji checkout Starter</a>
+      </video>
+    </section>` : '';
   const starterPrices = !sandbox && [starterComparisonPath, starterPurchasePath].includes(article.path)
     ? `<section class="tutorial-group" aria-labelledby="harga-starter">
         <h2 id="harga-starter">Harga promo Starter per cabang</h2>
@@ -116,6 +125,7 @@ function renderWalkthrough(article, guide, { portal, sandbox = false }) {
     <p class="tutorial-lead">${format(article.summary)}</p>
     ${starterPrices}
     ${portalAction}
+    ${sandboxVideo}
     ${Object.entries(devices).map(([key, label]) => `<div class="tutorial-device-panel" data-device="${key}">
       <h2 class="tutorial-device-heading">Langkah di ${label}</h2>
       <p class="tutorial-start">${format(guide.start[key])}</p>
