@@ -286,7 +286,7 @@
         },
         "optional": {
           "title": "Pindai dengan kamera",
-          "text": "Ketuk ikon pindai ②. Jika diminta, beri izin kamera. Di layar **Pindai Barcode Item**, arahkan kamera sampai garis merah melintasi barcode pada label. Jika kamera tidak bisa dipakai atau belum membaca kode, kembali ke form lalu isi kolom **Barcode** secara manual.",
+          "text": "Ketuk ikon pindai ②. Jika diminta, beri izin kamera. Pada layar **Pindai Barcode Item**, posisikan seluruh barcode di dalam bingkai hingga garis merah melintasi label. Jika kamera belum membaca kode, jauhkan sedikit agar kedua ujung barcode terlihat. Anda juga bisa mengetuk **Batal** dan mengisi kolom **Barcode** secara manual.",
           "hp": {
             "image": "barcode-ponsel-pindai",
             "alt": "Layar Pindai Barcode Item di NotaKita dengan label barcode contoh pada ponsel"
@@ -309,7 +309,7 @@
         "text": "Ketik kode persis seperti pada label, termasuk angka nol di depan. Saat pemindaian berhasil, NotaKita mengisi kode otomatis. Cocokkan hasilnya dengan label. Kode pada contoh ini **2000000000510**.",
         "optional": {
           "title": "Jika label satuan dan kemasan berbeda",
-          "text": "Buka **Atur Multi Satuan** dan isi barcode pada satuan yang sesuai dengan labelnya. Contohnya, masukkan barcode botol pada **PCS** dan barcode karton pada **DUS**. Saat memindai dari **Cari Barang** di Penjualan, kode akan mengisi kolom pencarian. Pilih satuan yang ingin dijual dan periksa harganya di keranjang.",
+          "text": "Buka **Atur Multi Satuan** dan isi barcode pada satuan yang sesuai dengan labelnya. Contohnya, masukkan barcode botol pada **PCS** dan barcode karton pada **DUS**. Di **Cari Barang** pada Penjualan, kode hasil pindai langsung menyaring daftar. Jika kamera belum membaca label, ketuk **Batal**, lalu ketik kode lengkap di kolom pencarian. Buka **Multi Satuan** pada barang yang muncul, pilih satuannya, lalu periksa harga di keranjang.",
           "links": [
             {
               "path": "/tutorial/barang-stok/multi-satuan/",
@@ -700,7 +700,7 @@
       },
       {
         "title": "Atur satuan dasar, satuan utama, dan Multi Harga",
-        "text": "Masih di sheet **Item**, isi **PCS** pada **kode_satuan_dasar** dan **kode_satuan_utama**. **PCS** menjadi acuan stok dan satuan awal saat transaksi. Isi **multi_harga_aktif** dengan **Ya** untuk Teh Lemon. Pada contoh ini, isi **kelola_stok** dan **aktif** dengan **Ya**, serta **bahan_baku** dengan **Tidak**. Isi **langkah_jumlah** dengan **1** untuk item yang dijual satuan utuh atau **0.5** bila boleh dijual per setengah satuan. Jika diisi, tanggal kedaluwarsa menggunakan format **YYYY-MM-DD**, misalnya **2027-01-31**.",
+        "text": "Masih di sheet **Item**, isi **PCS** pada **kode_satuan_dasar** dan **kode_satuan_utama**. **PCS** menjadi acuan stok dan satuan awal saat transaksi. Isi **multi_harga_aktif** dengan **Ya** untuk Teh Lemon. Pada contoh ini, isi **kelola_stok** dan **aktif** dengan **Ya**, serta **bahan_baku** dengan **Tidak**. Pertahankan nilai **langkah_jumlah** dari template. Kolom ini tidak membatasi jumlah saat transaksi. Jika diisi, tanggal kedaluwarsa menggunakan format **YYYY-MM-DD**, misalnya **2027-01-31**.",
         "hp": {
           "image": "impor-excel-dasar",
           "alt": "Kolom satuan dasar, satuan utama, langkah jumlah, dan pengaturan Multi Harga pada sheet Item"
@@ -850,7 +850,7 @@
       {
         "title": "Simpan dan pilih file yang sudah diisi",
         "id": "pilih-file-impor-barang",
-        "text": "Simpan sebagai **.xlsx**. Di NotaKita, ketuk **Pilih File Import** dan pilih file tersebut. Jika file ditolak saat pemeriksaan awal, perubahan dari file itu belum disimpan. Baca nama sheet, nomor baris, atau nama kolom yang disebutkan di **Progress Import**, perbaiki file, lalu ketuk **Pilih File Lagi**.",
+        "text": "Simpan sebagai **.xlsx**. Di NotaKita, ketuk **Pilih File Import** dan pilih file tersebut. Jika file ditolak saat pemeriksaan awal, perubahan dari file itu belum disimpan. Baca nama sheet, nomor baris, atau nama kolom di **Progress Import**. Jika pesannya menyebut formula, ganti rumus di sel tersebut dengan hasilnya sebagai nilai, simpan, lalu pilih file perbaikan lewat **Pilih File Lagi**.",
         "hp": {
           "image": "impor-barang-ponsel-pilih",
           "alt": "Tombol Pilih File Import ditandai kotak merah pada ponsel"
@@ -1118,6 +1118,24 @@
           "alt": "Pindahkan data pada tablet"
         },
         "text": "Ketuk **Pindahkan data**. Biarkan aplikasi menyelesaikan proses dengan internet."
+      },
+      {
+        "title": "Jika pemindahan terputus",
+        "text": "Jika aplikasi tertutup atau koneksi terputus, sambungkan internet dan buka kembali NotaKita dengan akun yang sama. Jika diminta memilih cadangan lagi, pilih file yang sama untuk melanjutkan."
+      },
+      {
+        "title": "Cocokkan data di NotaKita",
+        "text": "Setelah Beranda terbuka, cocokkan contoh barang dan satu nota lama dengan catatan NotaKu. Buka **Kartu Stok** untuk mencocokkan perubahan dan sisa stok, lalu **Laporan Kas** untuk mencocokkan uang masuk, uang keluar, dan saldo akhir pada periode yang sama. Setelah Starter berakhir, Pemilik tetap bisa melihat riwayat yang sudah tersimpan di perangkat utamanya meski sedang offline. Simpan file cadangan asli sampai pemeriksaan selesai.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/kartu-stok/",
+            "label": "Periksa perubahan stok"
+          },
+          {
+            "path": "/tutorial/laporan/laporan-kas/",
+            "label": "Periksa saldo di Laporan Kas"
+          }
+        ]
       }
     ],
     "searchTerms": [
@@ -1252,7 +1270,7 @@
       },
       {
         "title": "Periksa kembalian",
-        "text": "Pastikan **Kembalian** menunjukkan **Rp 3.000**.",
+        "text": "Pastikan **Kembalian** menunjukkan **Rp 3.000**. Jika perlu mengubah jumlah barang, kembali ke keranjang sebelum mengetuk **Simpan**.",
         "hp": {
           "image": "jual-ponsel-tunai-ringkasan",
           "alt": "Periksa kembalian pada ponsel"
@@ -1264,7 +1282,7 @@
       },
       {
         "title": "Simpan penjualan",
-        "text": "Ketuk **Simpan**.",
+        "text": "Ketuk **Simpan** sekali dan tunggu nota terbuka. Jika aplikasi tertutup sebelum nota tampil, buka **Riwayat Penjualan** dan cocokkan waktu, barang, dan total. Jika penjualan sudah ada, buka nota dari riwayat.",
         "hp": {
           "image": "jual-ponsel-tunai-simpan",
           "alt": "Simpan penjualan pada ponsel"
@@ -1290,6 +1308,10 @@
       }
     },
     "endLinks": [
+      {
+        "path": "/tutorial/penjualan/cari-nota-penjualan/",
+        "label": "Cari nota di riwayat setelah aplikasi dibuka ulang"
+      },
       {
         "path": "/tutorial/penjualan/cetak-nota-penjualan/",
         "label": "Cara mencetak nota"
@@ -5522,7 +5544,7 @@
         },
         "optional": {
           "title": "Jika pemeriksaan kiriman belum selesai",
-          "text": "Di HP utama Pemilik, buka **Pengaturan** dan ketuk kartu **Paket cabang**. Periksa paket cabang asal dan tujuan. Jika paket Starter aktif dan rincian cabang menampilkan **Siapkan sinkronisasi**, selesaikan langkah itu sampai muncul **Sinkronisasi sudah siap**. Kembali ke draf yang sama, lalu ketuk **Lanjutkan pemeriksaan**.",
+          "text": "Di HP utama Pemilik, buka NotaKita dengan internet dan selesaikan transaksi yang sedang dicatat. Di **Pengaturan → Kelola Paket**, periksa status cabang asal dan tujuan. Setelah sinkronisasi siap, kembali ke draf yang sama, lalu ketuk **Lanjutkan pemeriksaan**.",
           "links": [
             {
               "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
@@ -6095,6 +6117,10 @@
       {
         "title": "Buka pilihan barang",
         "text": "Ketuk **Tambah Barang**.",
+        "optional": {
+          "title": "Jika barang belum ada",
+          "text": "Ketuk **Buat Barang Baru**, isi nama, satuan, dan harga jual, lalu ketuk **Lanjut ke Penerimaan**. Barang baru langsung masuk ke formulir untuk penitip yang sudah dipilih. Stok bertambah setelah penerimaan disimpan."
+        },
         "hp": {
           "image": "titipan-ponsel-terima-tambah",
           "alt": "Tombol Tambah Barang di ponsel"
@@ -6461,7 +6487,7 @@
       },
       {
         "title": "Periksa ringkasan",
-        "text": "Ketuk **Periksa Pengembalian**. Cocokkan nama Bu Sari dan jumlah **4 bungkus**.",
+        "text": "Ketuk **Periksa Pengembalian**. Cocokkan nama Bu Sari dan jumlah **4 bungkus**. Bagian **Dari penerimaan** menunjukkan nomor bukti asal dan jumlah yang diambil dari setiap penerimaan. Aplikasi memakai penerimaan paling awal yang masih memiliki stok.",
         "hp": {
           "image": "titipan-ponsel-kembali-periksa",
           "alt": "Tombol Periksa Pengembalian di form di ponsel"
@@ -6475,6 +6501,10 @@
         "title": "Simpan pengembalian",
         "id": "simpan-pengembalian-titipan",
         "text": "Jika sudah sesuai, ketuk **Simpan Pengembalian**. Pada contoh, empat bungkus keluar dari stok dan sisanya menjadi 12 bungkus. Pengembalian barang yang belum terjual tidak menimbulkan pembayaran atau pengembalian uang.",
+        "optional": {
+          "title": "Jika pengembalian salah dicatat",
+          "text": "Dari **Riwayat** pada **Detail Titipan**, buka menu tiga titik pada bukti pengembalian, lalu pilih **Lihat Detail**. Pilih **Batalkan Pengembalian**, isi alasan, dan ketuk **Batalkan Pencatatan**. Barang kembali ke stok titipan dari penerimaan asal dan bukti tetap terlihat dengan status **Dibatalkan**."
+        },
         "hp": {
           "image": "titipan-ponsel-kembali-simpan",
           "alt": "Ringkasan pengembalian dan tombol Simpan Pengembalian di ponsel"
@@ -6619,7 +6649,7 @@
       },
       {
         "title": "Simpan pembayaran",
-        "text": "Cocokkan jumlah dan sumber dana dengan pembayaran yang dilakukan, lalu ketuk **Simpan Pembayaran**.",
+        "text": "Cocokkan jumlah dan sumber dana dengan pembayaran yang dilakukan. Pada **Pembagian otomatis**, periksa nomor nota penjualan, nominal yang dibayar, dan sisa tiap tagihan. Lalu ketuk **Simpan Pembayaran**.",
         "hp": {
           "image": "titipan-ponsel-bayar-simpan",
           "alt": "Total pembayaran dan tombol Simpan Pembayaran di ponsel"
@@ -7192,7 +7222,7 @@
             },
             {
               "title": "Periksa Pengajuan Saya",
-              "text": "Buka **Pengajuan Saya**. **Menunggu sinkronisasi** berarti pengajuan masih tersimpan di perangkat. **Menunggu persetujuan** berarti pengajuan sudah tersedia untuk diperiksa oleh Pemilik atau Manajer yang berwenang. Saat statusnya **Disetujui**, buka keranjang yang sama dari **Data Tunda** untuk melanjutkan pembayaran."
+              "text": "Buka **Pengajuan Saya**. **Menunggu sinkronisasi** berarti pengajuan masih tersimpan di perangkat. **Menunggu persetujuan** berarti pengajuan sudah tersedia untuk diperiksa oleh Pemilik atau Manajer yang berwenang. Saat statusnya **Disetujui**, buka keranjang yang sama lewat **Data Tunda → Lanjutkan Penjualan**. Periksa harga yang disetujui dan jumlah barang, lalu simpan pembayaran. Setelah itu, cocokkan nota di **Riwayat Penjualan** dengan tanggal yang dipilih saat membayar."
             }
           ],
           "links": [
@@ -8801,7 +8831,7 @@
       },
       {
         "title": "Cetak atau simpan nota A4",
-        "text": "Untuk kertas A4, pilih **Cetak A4** di layar nota. Periksa identitas toko, tabel barang, dan total di pratinjau cetak Android. Pilih printer untuk mencetak atau **Simpan sebagai PDF** jika ingin menyimpan file. Logo tampil jika tersedia dan diaktifkan di **Pengaturan Nota**.",
+        "text": "Untuk kertas A4, pilih **Cetak A4** di layar nota. Di pratinjau Android, cocokkan nama toko dan pelanggan, daftar barang, serta total. Jika nota panjang, cek halaman terakhir untuk memastikan semua barang dan catatan sudah tercantum. Pilih printer untuk mencetak atau **Simpan sebagai PDF** untuk menyimpan file. Logo tampil jika tersedia dan diaktifkan di **Pengaturan Nota**.",
         "hp": {
           "text": "Gambar pratinjau memakai contoh nota Teh Uji senilai Rp 2.000.",
           "image": "jual-ponsel-a4-pratinjau-uat",
@@ -9124,7 +9154,7 @@
         "text": "Pada contoh tunai, periksa **Bayar dari** dan pilih **Kas Utama** jika uang dikembalikan dari akun tersebut. Pilih akun lain jika dana berasal dari sana.",
         "optional": {
           "title": "Jika nota masih punya piutang",
-          "text": "Saat **Kurangi Sisa Piutang** aktif, nilai retur dipakai untuk mengurangi piutang terlebih dahulu. Contohnya, dari retur Rp 8.000 dengan sisa piutang Rp 5.000, **Potong Piutang** menjadi Rp 5.000 dan **Refund Kas/Bank** menjadi Rp 3.000. Pilih akun untuk dana yang benar-benar dikembalikan. Jika seluruh nilai retur mengurangi piutang, tidak ada dana yang keluar."
+          "text": "Aktifkan **Kurangi Sisa Piutang** untuk mengurangi tagihan terlebih dahulu. Jika retur Rp 7.000 dan sisa tagihan Rp 10.000, pelanggan masih punya tagihan Rp 3.000. Di **Detail Piutang**, Rp 7.000 tampil sebagai **Potongan Retur** dan **Terbayar** menunjukkan pembayaran yang diterima untuk tagihan itu. Jika retur Rp 8.000 dan sisa tagihan Rp 5.000, **Potong Piutang** menjadi Rp 5.000 dan **Refund Kas/Bank** menjadi Rp 3.000. Periksa kedua nominal di **Rincian Penyelesaian**, lalu pilih akun untuk pengembalian dana."
         },
         "hp": {
           "image": "jual-lanjut-ponsel-retur-akun",
@@ -9137,7 +9167,7 @@
       },
       {
         "title": "Tinjau retur",
-        "text": "Ketuk **Tinjau & Simpan** untuk membuka ringkasan retur.",
+        "text": "Jika tombol **Tinjau & Simpan** tampil, ketuk untuk membuka ringkasan retur. Jika formulir sudah menampilkan **Simpan Retur**, periksa isian di formulir dan lanjutkan ke langkah berikutnya.",
         "onlyOn": "tablet",
         "tablet": {
           "image": "jual-lanjut-tablet-retur-tinjau",
@@ -9162,7 +9192,7 @@
         "text": "Di bukti retur, periksa **Nota Asal** dan **Rincian Penyelesaian**. Cocokkan uang yang dikembalikan di **Laporan Kas** atau sisa tagihan di **Piutang Pelanggan**, sesuai penyelesaiannya. Jika retur masih menunggu sinkronisasi, cek **Status Sinkronisasi** sebelum membuat retur lagi.",
         "optional": {
           "title": "Jika retur salah dicatat",
-          "text": "Buka detail retur tersebut. Jika tombol **Batalkan Retur** tersedia, ketuk tombol itu, baca **Dampak pembatalan**, lalu isi **Alasan pembatalan**. Setelah dikonfirmasi, dokumen tetap bisa dilihat dengan status **Dibatalkan**. Aplikasi membalik perubahan stok, kas, atau piutang yang dicatat oleh retur."
+          "text": "Buka detail retur yang ingin dibatalkan. Ketuk **Batalkan Transaksi** jika tombolnya tersedia. Baca **Dampak pembatalan**, isi **Alasan pembatalan**, lalu ketuk **Batalkan Retur**. Dokumen tetap bisa dilihat dengan status **Dibatalkan**. Aplikasi membalik perubahan stok, kas, atau piutang yang dicatat oleh retur. Jika retur tadi memotong piutang, periksa sisa tagihan yang kembali muncul di **Piutang**. Barang dari retur yang dibatalkan kembali bisa dipilih sampai batas pada nota asal."
         },
         "links": [
           {
@@ -9310,7 +9340,7 @@
       },
       {
         "title": "Simpan pembatalan",
-        "text": "Jika punya izin membatalkan langsung, ketuk **Batalkan Penjualan**.",
+        "text": "Jika punya izin membatalkan langsung, ketuk **Batalkan Penjualan**. Jika detail menampilkan **Pembatalan belum diterapkan**, cek **Status Sinkronisasi**. Setelah perubahan diterima, buka kembali detail dan pastikan statusnya **Dibatalkan**.",
         "optional": {
           "title": "Jika perlu persetujuan",
           "steps": [
@@ -9548,7 +9578,7 @@
       },
       {
         "title": "Konfirmasi promo",
-        "text": "Periksa ringkasan, lalu ketuk **Simpan Diskon**.",
+        "text": "Jika ringkasan konfirmasi tampil, periksa isinya lalu ketuk **Simpan Diskon**. Jika aplikasi langsung kembali ke daftar, lanjutkan ke langkah berikutnya.",
         "onlyOn": "tablet",
         "tablet": {
           "image": "jual-lanjut-tablet-promo-konfirmasi",
@@ -9575,10 +9605,10 @@
       {
         "title": "Cocokkan diskon di keranjang",
         "id": "cek-diskon-di-keranjang",
-        "text": "Saat promo aktif, masukkan barang yang sesuai ke keranjang **Penjualan** dan periksa potongan sebelum membayar. Untuk satu barang dengan harga reguler Rp 8.000, diskon 10% mengurangi Rp 800. Jika dua promo otomatis berlaku untuk baris barang yang sama, aplikasi memakai potongan terbesar.",
+        "text": "Saat promo aktif, masukkan barang yang sesuai ke keranjang **Penjualan** dan periksa potongan sebelum membayar. Untuk 1 barang dengan harga reguler Rp 8.000, promo 10% memberi potongan Rp 800. Jika promo Rp 2.000 per satuan juga berlaku, aplikasi memilih Rp 2.000 dan totalnya menjadi Rp 6.000. Jika promo Rp 2.000 dinonaktifkan, transaksi baru yang masih memenuhi syarat promo 10% mendapat potongan Rp 800.",
         "optional": {
           "title": "Jika diskon atau total berubah",
-          "text": "Periksa cabang, tanggal, barang, dan satuan. Untuk harga grosir atau member, periksa **Sertakan harga grosir/member** pada promo. Saat membuka kembali **Data Tunda**, promo yang sudah berakhir dapat terlepas. Jika aplikasi meminta peninjauan, periksa total baru sebelum membayar. Nota yang sudah tersimpan tetap memakai diskon yang tercatat saat penjualan.",
+          "text": "Periksa cabang, tanggal, barang, dan satuan. Untuk harga grosir atau member, periksa **Sertakan harga grosir/member** pada promo. Saat membuka kembali **Data Tunda**, promo yang sudah berakhir dapat terlepas. Jika aplikasi meminta peninjauan, periksa total baru sebelum membayar. Nota yang sudah dibayar dan tersimpan saat offline tetap memakai diskon saat penjualan, meskipun promo berubah sebelum nota terkirim.",
           "links": [
             {
               "path": "/tutorial/penjualan/lanjutkan-penjualan-tunda/",
@@ -11809,7 +11839,7 @@
       },
       {
         "title": "Cari nomor nota",
-        "text": "Di kolom **Cari no nota / supplier**, ketik nomor nota.",
+        "text": "Di kolom **Cari no nota / supplier**, ketik nomor final **PB**. Jika nota pertama kali dibuat tanpa nomor final, Anda juga bisa mencari dengan referensi **PBT** yang tertera pada cetakannya. Kedua nomor menemukan pembelian yang sama.",
         "optional": {
           "title": "Jika lupa nomor nota",
           "steps": [
@@ -11850,7 +11880,7 @@
       },
       {
         "title": "Periksa detail pembelian",
-        "text": "Cocokkan nomor nota (1), total (2), supplier, dan tanggal transaksi.",
+        "text": "Cocokkan nomor nota (1), total (2), supplier, dan tanggal transaksi. Pada pembelian yang awalnya memakai nomor sementara, detail menampilkan nomor final **PB** setelah sinkronisasi. Cetak ulang memakai referensi **PBT** dari nota pertama.",
         "hp": {
           "image": "beli-ponsel-riwayat-detail",
           "alt": "Periksa detail pembelian pada ponsel"
@@ -12188,7 +12218,7 @@
         "text": "Pada **Terima di**, pilih akun tempat uang dari supplier diterima. Pada contoh tunai, pilih **Kas Utama**.",
         "optional": {
           "title": "Jika nota masih punya hutang",
-          "text": "Saat **Kurangi Sisa Hutang** aktif, nilai retur dipakai untuk mengurangi hutang terlebih dahulu. Contohnya, retur Rp 6.000 dengan sisa hutang Rp 4.000 menghasilkan **Potong Hutang** Rp 4.000 dan **Terima Kas/Bank** Rp 2.000. Pilih akun penerima untuk bagian yang dikembalikan sebagai uang. Jika seluruh retur mengurangi hutang, tidak ada uang masuk."
+          "text": "Saat **Kurangi Sisa Hutang** aktif, nilai retur dipakai untuk mengurangi hutang terlebih dahulu. Contohnya, retur Rp 6.000 dengan sisa hutang Rp 4.000 menghasilkan **Potong Hutang** Rp 4.000 dan **Terima Kas/Bank** Rp 2.000. Pilih akun penerima untuk bagian yang dikembalikan sebagai uang. Jika seluruh retur mengurangi hutang, tidak ada uang masuk. Gunakan **Lihat Tagihan** pada detail retur untuk mencocokkan **Potongan Retur** dan sisa hutang. **Terbayar** menunjukkan pembayaran untuk tagihan tersebut."
         },
         "hp": {
           "image": "beli-ponsel-retur-akun",
@@ -12201,7 +12231,7 @@
       },
       {
         "title": "Tinjau retur",
-        "text": "Ketuk **Tinjau & Simpan** untuk membuka ringkasan.",
+        "text": "Jika tombol **Tinjau & Simpan** tampil, ketuk untuk membuka ringkasan. Pada tampilan tablet yang lebih sempit, tombol **Simpan Retur** bisa langsung tampil.",
         "onlyOn": "tablet",
         "tablet": {
           "image": "beli-tablet-retur-tinjau",
@@ -12223,10 +12253,10 @@
       {
         "title": "Cocokkan bukti dan dampak retur",
         "id": "cek-bukti-retur-pembelian",
-        "text": "Periksa **Nota Asal** dan **Rincian Penyelesaian** pada bukti retur. Cocokkan keluarnya barang di **Kartu Stok** untuk barang yang stoknya dicatat. Periksa **Laporan Kas** jika ada uang masuk, atau **Hutang Supplier** untuk saldo tagihan. Jika masih menunggu, cek **Status Sinkronisasi** sebelum mencatat retur lagi.",
+        "text": "Periksa **Nota Asal** dan **Rincian Penyelesaian** pada bukti retur. Cocokkan keluarnya barang di **Kartu Stok** untuk barang yang stoknya dicatat. Periksa **Laporan Kas** jika ada uang masuk, atau **Hutang Supplier** untuk saldo tagihan. Jika retur dicatat tanpa internet, tunggu sinkronisasi sebelum mencatat lagi. Retur yang sama tetap bisa dicari dengan nomor sementara saat nomor final sudah tampil.",
         "optional": {
           "title": "Jika retur salah dicatat",
-          "text": "Buka detail retur yang salah. Jika tersedia, ketuk **Batalkan Retur**, baca **Dampak pembatalan**, lalu isi **Alasan pembatalan** dan konfirmasi. Dokumen tetap bisa dilihat dengan status **Dibatalkan**. Aplikasi membalik perubahan stok, kas, atau hutang yang dicatat oleh retur."
+          "text": "Buka detail retur yang salah. Jika tersedia, ketuk **Batalkan Transaksi**, baca **Dampak pembatalan**, lalu isi **Alasan pembatalan** dan ketuk **Batalkan Retur**. Dokumen tetap bisa dilihat dengan status **Dibatalkan**. Aplikasi membalik perubahan stok, kas, atau hutang yang dicatat oleh retur. Buka **Lihat Tagihan** untuk mencocokkan kembali sisa hutang."
         },
         "links": [
           {
@@ -16421,7 +16451,7 @@
       },
       {
         "title": "Buka pratinjau A4",
-        "text": "Periksa nomor pembayaran dan akun Kas/Bank. Bukti Hutang menampilkan **Total Dibayar**. Pada bukti Piutang, periksa **Total Diterima**. Jika satu pembayaran meliputi beberapa nota, periksa nominal dan sisa tagihan pada setiap baris.",
+        "text": "Cocokkan nama pelanggan atau pemasok, nomor pembayaran, dan akun Kas/Bank. Bukti Hutang menampilkan **Total Dibayar**. Bukti Piutang menampilkan **Total Diterima**. Jika satu pembayaran meliputi beberapa nota, periksa nominal dan sisa tagihan pada setiap baris.",
         "hp": {
           "image": "uang-ponsel-bukti-hutang-a4-uat",
           "alt": "Pratinjau bukti pembayaran hutang A4 di ponsel",
@@ -17588,7 +17618,7 @@
       {
         "id": "periksa-kesiapan-sinkronisasi-sesi",
         "title": "Periksa penyiapan cabang jika daftar gagal dimuat",
-        "text": "Sebagai Pemilik, buka **Pengaturan → Kelola Paket**, lalu pilih cabang pengajuan. Jika cabang Starter menampilkan **Siapkan sinkronisasi**, jalankan dari perangkat utama sampai tampil **Sinkronisasi sudah siap**. Ketuk **Selesai**, lalu buka kembali **Permintaan Persetujuan**.",
+        "text": "Sebagai Pemilik, buka NotaKita dengan internet. Buka **Pengaturan → Kelola Paket** untuk memeriksa status cabang pengajuan. Jika sinkronisasi sedang disiapkan, tunggu hingga siap, lalu buka kembali **Permintaan Persetujuan**.",
         "links": [
           {
             "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
@@ -20955,7 +20985,7 @@
       },
       {
         "title": "Pastikan tagihan sudah lunas",
-        "text": "Setelah portal menampilkan **Lunas**, cabang siap diaktifkan. Lanjutkan di **HP utama Pemilik**.",
+        "text": "Setelah portal menampilkan **Lunas**, buka NotaKita di **HP utama Pemilik** dengan internet agar aplikasi menyiapkan cabang.",
         "hp": {
           "image": "cabang-portal-ponsel-lunas",
           "alt": "Tagihan Lunas dan petunjuk aktivasi Cabang Sudirman di browser ponsel"
@@ -20979,28 +21009,8 @@
         "id": "aktivasi-hp-utama"
       },
       {
-        "title": "Aktifkan Starter untuk cabang baru",
-        "text": "Pada **Aktivasi Starter**, temukan **Cabang Sudirman** dan ketuk **Aktifkan Starter**.",
-        "hp": {
-          "image": "cabang-paket-390-aktifkan",
-          "alt": "Tombol Aktifkan Starter untuk Cabang Sudirman di HP utama Pemilik"
-        },
-        "tablet": {
-          "image": "cabang-paket-390-aktifkan",
-          "alt": "Tombol Aktifkan Starter untuk Cabang Sudirman di HP utama Pemilik"
-        }
-      },
-      {
-        "title": "Konfirmasi dan tunggu penyiapan selesai",
-        "text": "Periksa nama cabang dan durasi, lalu ketuk **Aktifkan Starter** pada konfirmasi. Tunggu sampai muncul **Starter sudah aktif**. Masa aktif mulai dihitung setelah data cabang siap.",
-        "hp": {
-          "image": "cabang-paket-390-konfirmasi",
-          "alt": "Konfirmasi Aktivasi Starter untuk Cabang Sudirman di HP utama Pemilik"
-        },
-        "tablet": {
-          "image": "cabang-paket-390-konfirmasi",
-          "alt": "Konfirmasi Aktivasi Starter untuk Cabang Sudirman di HP utama Pemilik"
-        }
+        "title": "Periksa status cabang",
+        "text": "Buka **Pengaturan → Kelola Paket**. Setelah Starter dan sinkronisasi siap, rincian cabang menampilkan tanggal **Aktif sampai**."
       }
     ],
     "receipt": {
@@ -21104,7 +21114,11 @@
       },
       {
         "title": "Cocokkan cabang sebelum bekerja",
-        "text": "Periksa nama cabang yang aktif. Saat membuka laporan, periksa lagi **Filter cabang**, terutama jika laporan sebelumnya menampilkan **Semua cabang**. Jika cabang belum berhasil diganti, cabang lama tetap dipakai. Ketuk **Muat ulang** jika tersedia, lalu pilih kembali cabang tujuan."
+        "text": "Saat Beranda terbuka kembali, periksa nama cabang aktif sebelum mencatat transaksi. Buka laporan dan periksa **Filter cabang**. Anda bisa memilih cabang lain yang dapat diakses dari filter laporan.",
+        "optional": {
+          "title": "Jika Starter cabang belum siap",
+          "text": "Buka **Pengaturan → Paket** dan pilih cabang tujuan untuk melihat statusnya. Selama Starter belum siap, aplikasi tetap memakai cabang yang sedang aktif. Untuk melihat riwayat cabang lain, gunakan filter di laporan yang mendukung pilihan cabang."
+        }
       }
     ],
     "searchTerms": [
@@ -22883,7 +22897,7 @@
       },
       {
         "title": "Perbarui informasi status",
-        "text": "Tutup rincian, lalu gulir ke bawah. Dengan internet, ketuk **Periksa status paket** atau **Periksa bonus & status**, sesuai yang tampil.",
+        "text": "Saat tanpa internet, rincian masih bisa menampilkan status yang terakhir tersimpan. Setelah kembali online, buka ulang **Kelola Paket**. Jika tombol **Periksa status paket** atau **Periksa bonus & status** tersedia, ketuk untuk memperbarui informasi.",
         "hp": {
           "image": "paket-guide-ponsel-periksa-status",
           "alt": "Perbarui informasi status di ponsel"
@@ -23090,28 +23104,12 @@
         }
       },
       {
-        "title": "Ajukan aktivasi kupon",
-        "text": "Ketuk **Aktifkan kupon**. Periksa nama cabang pada dialog konfirmasi.",
-        "hp": {
-          "image": "paket-guide-ponsel-kupon-aktifkan",
-          "alt": "Ajukan aktivasi kupon di HP utama Pemilik"
-        },
-        "tablet": {
-          "image": "paket-guide-ponsel-kupon-aktifkan",
-          "alt": "Ajukan aktivasi kupon di HP utama Pemilik"
-        }
+        "title": "Tukar kupon",
+        "text": "Periksa kode dan cabang yang dipilih, lalu ketuk **Tukar kupon** sekali. Aplikasi akan menyiapkan Starter."
       },
       {
-        "title": "Konfirmasi Starter",
-        "text": "Ketuk **Aktifkan Starter**. Biarkan halaman terbuka sampai data siap.",
-        "hp": {
-          "image": "paket-guide-ponsel-kupon-konfirmasi",
-          "alt": "Konfirmasi Starter di HP utama Pemilik"
-        },
-        "tablet": {
-          "image": "paket-guide-ponsel-kupon-konfirmasi",
-          "alt": "Konfirmasi Starter di HP utama Pemilik"
-        }
+        "title": "Periksa hasil penyiapan",
+        "text": "Jika koneksi terputus setelah kupon diterima, buka NotaKita lagi ketika internet tersedia. Lihat status dan tanggal **Aktif sampai** di halaman **Paket**."
       }
     ],
     "searchTerms": [
@@ -23209,16 +23207,8 @@
         }
       },
       {
-        "title": "Konfirmasi aktivasi",
-        "text": "Ketuk **Aktifkan Starter** dan biarkan proses penyiapan data selesai dengan internet.",
-        "hp": {
-          "image": "paket-guide-ponsel-bonus-konfirmasi",
-          "alt": "Konfirmasi aktivasi di HP utama Pemilik"
-        },
-        "tablet": {
-          "image": "paket-guide-ponsel-bonus-konfirmasi",
-          "alt": "Konfirmasi aktivasi di HP utama Pemilik"
-        }
+        "title": "Tunggu penyiapan otomatis",
+        "text": "Setelah mengetuk **Gunakan bonus**, biarkan NotaKita menyiapkan Starter dengan internet. Jika sempat terhenti, buka aplikasi kembali saat internet tersedia."
       }
     ],
     "searchTerms": [
@@ -23251,50 +23241,33 @@
   },
   "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/": {
     "start": {
-      "hp": "Gunakan perangkat utama Pemilik dan sambungkan ke internet. Panduan ini berlaku saat aktivasi bonus atau kupon terhenti, atau saat Starter masih aktif dan cabang perlu menyiapkan sinkronisasi.",
-      "tablet": "Gunakan perangkat utama Pemilik dan sambungkan ke internet. Panduan ini berlaku saat aktivasi bonus atau kupon terhenti, atau saat Starter masih aktif dan cabang perlu menyiapkan sinkronisasi."
+      "hp": "Gunakan HP utama Pemilik dengan internet. Buka NotaKita setelah tagihan lunas, kupon diterima, atau jika Starter aktif dan data cabang masih perlu diselaraskan.",
+      "tablet": "Gunakan perangkat utama Pemilik dengan internet. Buka NotaKita setelah tagihan lunas, kupon diterima, atau jika Starter aktif dan data cabang masih perlu diselaraskan."
     },
     "steps": [
       {
-        "title": "Lanjutkan dari layar yang masih terbuka",
-        "text": "Jika muncul **Aktivasi belum selesai**, ketuk **Lanjutkan Aktivasi**. Aplikasi memakai penyiapan yang sudah tersimpan untuk cabang tersebut.",
-        "hp": {
-          "image": "paket-ponsel-lanjutkan-aktivasi-uat",
-          "alt": "Tombol Lanjutkan Aktivasi setelah penyiapan sempat berhenti"
-        },
-        "tablet": {
-          "image": "paket-tablet-lanjutkan-aktivasi-uat",
-          "alt": "Tombol Lanjutkan Aktivasi di panel penyiapan sinkronisasi tablet"
-        }
+        "title": "Buka NotaKita dengan internet",
+        "text": "NotaKita menyiapkan atau melanjutkan Starter otomatis. Jika sedang mencatat transaksi, selesaikan transaksi tersebut."
       },
       {
-        "title": "Buka kembali dari Kelola Paket",
-        "text": "Jika sudah keluar dari layar, buka **Pengaturan → Kelola Paket**. Di **Daftar Cabang**, pilih cabang yang sama. Ketuk **Lanjutkan aktivasi** atau **Siapkan sinkronisasi**, sesuai yang tampil. Periksa nama cabang sebelum mengonfirmasi.",
+        "title": "Lihat kemajuan di Paket",
+        "text": "Buka **Pengaturan → Kelola Paket**. Status penyiapan muncul saat aplikasi mengerjakan prosesnya. Jika internet terputus, buka kembali NotaKita setelah koneksi tersedia.",
         "hp": {
-          "image": "paket-ponsel-siapkan-sinkronisasi-uat",
-          "alt": "Rincian Cabang Utama dengan Starter aktif dan tombol Siapkan sinkronisasi"
+          "image": "cabang-paket-390-kelola",
+          "alt": "Kelola Paket pada Pengaturan di ponsel"
         },
         "tablet": {
-          "image": "paket-tablet-siapkan-sinkronisasi-uat",
-          "alt": "Rincian Cabang Utama di tablet dengan tombol Siapkan sinkronisasi",
-          "text": "Jika sudah keluar, buka **Pengaturan** dari sidebar, lalu pilih **Kelola Paket**. Di tabel **Daftar Cabang**, ketuk baris cabang yang sama. Pilih **Lanjutkan aktivasi** atau **Siapkan sinkronisasi**, sesuai yang tampil. Periksa nama cabang sebelum mengonfirmasi."
+          "image": "paket-guide-tablet-kelola",
+          "alt": "Kelola Paket pada Pengaturan di tablet"
         }
       },
       {
         "title": "Periksa hasil dan masa aktif",
-        "text": "Tunggu pesan **Starter sudah aktif** atau **Sinkronisasi sudah siap**, lalu ketuk **Selesai**. Cek tanggal **Aktif sampai** pada cabang. Masa bonus dimulai ketika aktivasi selesai. Jika hanya menyiapkan ulang sinkronisasi Starter yang masih aktif, tanggal berakhirnya tetap sama.",
-        "hp": {
-          "image": "paket-ponsel-sinkronisasi-siap-uat",
-          "alt": "Sinkronisasi sudah siap dan tanggal berakhir Starter tampil"
-        },
-        "tablet": {
-          "image": "paket-tablet-sinkronisasi-siap-uat",
-          "alt": "Panel tablet menampilkan Sinkronisasi sudah siap dan tanggal berakhir Starter"
-        }
+        "text": "Jika muncul **Starter siap digunakan**, data cabang sudah diselaraskan. Buka **Rincian paket** untuk melihat **Aktif sampai**. Saat NotaKita menyiapkan ulang sinkronisasi pada Starter yang masih aktif, tanggal berakhirnya tetap sama. Staf bisa kembali mencatat setelah penyiapan selesai."
       },
       {
         "title": "Laporkan jika proses tetap terhenti",
-        "text": "Dari **Pengaturan**, buka **Bantuan → Laporkan masalah**. Tulis nama cabang, tahap yang tampil, dan apakah sebelumnya memakai bonus, kupon, atau **Siapkan sinkronisasi**. Simpan nomor laporan jika tampil.",
+        "text": "Jika halaman Paket meminta **Masuk kembali** atau **Periksa data**, ikuti petunjuk itu. Jika muncul **Laporkan masalah** pada layar penyiapan, kamu bisa langsung menggunakannya. Bila layar sudah tertutup, buka **Pengaturan → Bantuan → Laporkan masalah**, lalu pilih **Data terkait** jika tersedia.",
         "links": [
           {
             "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
@@ -23395,7 +23368,7 @@
       },
       {
         "title": "Baca akses cabang tambahan",
-        "text": "Periksa keterangan paket. Histori tetap tersedia sesuai hak akses. Gunakan Starter aktif agar cabang tambahan dapat mencatat transaksi baru.",
+        "text": "Periksa keterangan paket. Histori tetap tersedia sesuai hak akses. Gunakan Starter aktif agar cabang tambahan dapat mencatat transaksi baru. Cabang lain yang masih punya Starter dapat tetap bekerja.",
         "hp": {
           "image": "paket-guide-ponsel-berakhir-lain",
           "alt": "Baca akses cabang tambahan di ponsel"
@@ -23404,6 +23377,10 @@
           "image": "paket-guide-tablet-berakhir-lain",
           "alt": "Baca akses cabang tambahan di tablet"
         }
+      },
+      {
+        "title": "Buka NotaKita setelah Starter diperpanjang",
+        "text": "Di HP utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
       }
     ],
     "searchTerms": [
@@ -23620,7 +23597,7 @@
       },
       {
         "title": "Pastikan tagihan Lunas",
-        "text": "Periksa label **Lunas** dan cabang yang tercantum. Di aplikasi, buka **Paket** untuk melihat masa aktif yang diperbarui.",
+        "text": "Periksa label **Lunas** dan cabang yang tercantum. Jika cabang menunggu penyiapan, buka NotaKita di HP utama dengan internet.",
         "hp": {
           "image": "starter-portal-ponsel-lunas",
           "alt": "Pastikan tagihan Lunas di Portal Pemilik di ponsel"
@@ -23633,76 +23610,12 @@
           "title": "Jika paket masih menunggu aktivasi di aplikasi",
           "steps": [
             {
-              "title": "Buka Pengaturan di HP utama Pemilik",
-              "text": "Masuk sebagai Pemilik. Ketuk **Pengaturan** di navigasi bawah.",
-              "hp": {
-                "image": "tim-ponsel-pengaturan",
-                "alt": "Pengaturan di navigasi HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "tim-ponsel-pengaturan",
-                "alt": "Pengaturan di navigasi HP utama Pemilik"
-              }
+              "title": "Buka NotaKita setelah Starter diperpanjang",
+              "text": "Di HP utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
             },
             {
-              "title": "Buka halaman Paket",
-              "text": "Pada kartu **Paket cabang**, ketuk **Kelola Paket**.",
-              "hp": {
-                "image": "cabang-paket-390-kelola",
-                "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "cabang-paket-390-kelola",
-                "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
-              }
-            },
-            {
-              "title": "Aktifkan pembelian pertama",
-              "text": "Untuk pembelian Starter pertama pada cabang terdaftar, cari cabangnya pada **Aktivasi Starter**. Ketuk **Aktifkan Starter** saat terlihat.",
-              "hp": {
-                "image": "paket-guide-ponsel-beli-pertama-aktifkan",
-                "alt": "Aktifkan pembelian pertama di HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "paket-guide-ponsel-beli-pertama-aktifkan",
-                "alt": "Aktifkan pembelian pertama di HP utama Pemilik"
-              }
-            },
-            {
-              "title": "Konfirmasi pembelian pertama",
-              "text": "Periksa cabang dan durasi pada konfirmasi. Ketuk **Aktifkan Starter** dan tunggu sampai data siap.",
-              "hp": {
-                "image": "paket-guide-ponsel-beli-pertama-konfirmasi",
-                "alt": "Konfirmasi pembelian pertama di HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "paket-guide-ponsel-beli-pertama-konfirmasi",
-                "alt": "Konfirmasi pembelian pertama di HP utama Pemilik"
-              }
-            },
-            {
-              "title": "Aktifkan kembali Starter",
-              "text": "Pada kartu **Aktivasi Starter** di HP utama Pemilik, cari cabang dengan status **Perlu aktivasi ulang**. Ketuk **Aktifkan kembali**.",
-              "hp": {
-                "image": "paket-guide-ponsel-ulang-buka",
-                "alt": "Aktifkan kembali Starter di HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "paket-guide-ponsel-ulang-buka",
-                "alt": "Aktifkan kembali Starter di HP utama Pemilik"
-              }
-            },
-            {
-              "title": "Konfirmasi dan tunggu penyiapan",
-              "text": "Cocokkan nama cabang dan durasi. Ketuk **Aktifkan kembali**, lalu tunggu **Starter sudah aktif**.",
-              "hp": {
-                "image": "paket-guide-ponsel-ulang-konfirmasi",
-                "alt": "Konfirmasi dan tunggu penyiapan di HP utama Pemilik"
-              },
-              "tablet": {
-                "image": "paket-guide-ponsel-ulang-konfirmasi",
-                "alt": "Konfirmasi dan tunggu penyiapan di HP utama Pemilik"
-              }
+              "title": "Periksa status cabang",
+              "text": "Buka **Pengaturan → Kelola Paket**. Setelah Starter dan sinkronisasi siap, rincian cabang menampilkan tanggal **Aktif sampai**."
             }
           ]
         }
@@ -23786,7 +23699,7 @@
       },
       {
         "title": "Baca hasil verifikasi",
-        "text": "Status **Lunas** berarti pembayaran sudah terverifikasi. Untuk cabang baru, lanjutkan **Aktifkan Starter** di HP utama Pemilik.",
+        "text": "Status **Lunas** berarti pembayaran sudah terverifikasi. Jika cabang menunggu penyiapan, buka NotaKita di HP utama dengan internet. Periksa kemajuannya di halaman Paket.",
         "hp": {
           "image": "starter-portal-ponsel-lunas",
           "alt": "Baca hasil verifikasi di Portal Pemilik di ponsel"
@@ -24583,7 +24496,7 @@
         },
         "optional": {
           "title": "Jika jumlah pengingat berubah",
-          "text": "Jika data cabang sudah tersimpan di perangkat, Anda tetap bisa melihat pengingat saat sedang offline. Daftar menggunakan data terakhir yang tersedia di perangkat. Tagihan dapat hilang dari daftar setelah lunas. Setelah ganti cabang atau akun, periksa kembali karena daftar mengikuti cabang aktif dan akses akun yang sedang dipakai.",
+          "text": "Jika data cabang sudah tersimpan di perangkat, Anda tetap bisa melihat pengingat saat offline. Setelah Starter berakhir, Pemilik tetap bisa melihat pengingat Cabang Utama di HP utama. Tagihan dapat hilang dari daftar setelah lunas. Setelah ganti cabang atau akun, periksa kembali daftar karena pengingat mengikuti cabang aktif dan akses akun.",
           "links": [
             {
               "path": "/tutorial/cabang-tim-perangkat/ganti-cabang/",
@@ -24688,6 +24601,20 @@
           "alt": "Periksa pengingat pesanan pada tablet"
         },
         "text": "Gunakan **Pengingat pesanan penjualan** untuk pengingat berdasarkan **Target Selesai**. Pengingat barang juga mencakup stok dan kedaluwarsa."
+      },
+      {
+        "title": "Jika Notifikasi belum dapat dimuat",
+        "text": "Periksa apakah usaha dan cabang yang sedang dibuka sudah benar. Jika masalah hanya terjadi di satu perangkat, minta Pemilik memeriksa status perangkat itu di **Pengaturan Umum → Pengguna & Akses → Perangkat**. Jika masih gagal, buka **Pengaturan → Bantuan → Laporkan masalah** dan sebutkan kategori pengingat yang sedang dibuka.",
+        "links": [
+          {
+            "path": "/tutorial/cabang-tim-perangkat/kelola-perangkat/",
+            "label": "Periksa perangkat yang terhubung"
+          },
+          {
+            "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+            "label": "Laporkan masalah"
+          }
+        ]
       }
     ],
     "searchTerms": [
@@ -24765,7 +24692,7 @@
           "image": "set-guide-tablet-hapus-kirim",
           "alt": "Kirim kode ke email akun pada tablet"
         },
-        "text": "Pada dialog verifikasi, ketuk **Kirim kode**. Buka pesan dari NotaKita."
+        "text": "Pada dialog verifikasi, ketuk **Kirim kode**. Buka pesan dari NotaKita. Jika pesan belum terlihat di Kotak Masuk, periksa folder **Spam**."
       },
       {
         "title": "Masukkan kode dari email",
@@ -24801,7 +24728,7 @@
           "image": "set-guide-tablet-hapus-centang",
           "alt": "Baca dampak sebelum melanjutkan pada tablet"
         },
-        "text": "Pemilik melihat cakupan akun dan usaha. Staf melihat cakupan akun dan akses pribadinya. Centang pernyataan hanya jika memahami dampaknya."
+        "text": "Untuk Pemilik, akun dan data usaha miliknya ikut dihapus. Untuk staf, profil dan akses pribadi dihapus. Riwayat usaha tetap tersedia. Centang pernyataan setelah membaca dampaknya."
       },
       {
         "title": "Buka konfirmasi akhir",
@@ -24826,6 +24753,14 @@
           "alt": "Tentukan apakah siap menghapus pada tablet"
         },
         "text": "Pada dialog terakhir, pilih **Batal** jika masih perlu waktu. Ketuk **Hapus akun** hanya jika siap memulai penghapusan."
+      },
+      {
+        "title": "Hapus akun lewat browser",
+        "text": "Jika tidak bisa membuka aplikasi, buka **Kebijakan Privasi NotaKita** di situs NotaKita. Pada bagian **Cara menghapus akun dan data**, buka formulir hapus akun. Isi email akun dan ketuk **Kirim kode verifikasi**. Jika email belum terlihat di Kotak Masuk, periksa folder **Spam**. Isi kode terbaru lalu ketuk **Konfirmasi kode**. Periksa data yang akan dihapus sebelum centang persetujuan. Pada dialog terakhir, pilih **Batal** atau **Ya, hapus akun**."
+      },
+      {
+        "title": "Periksa hasil jika koneksi terputus",
+        "text": "Jika koneksi terputus setelah konfirmasi, buka kembali halaman pada tab yang sama. Jika tampil **Periksa hasil penghapusan**, ketuk tombol itu untuk melihat hasil permintaan yang sama."
       }
     ],
     "searchTerms": [
@@ -25076,8 +25011,8 @@
   },
   "/tutorial/pengaturan-bantuan/reset-data-usaha/": {
     "start": {
-      "hp": "Gunakan akun Pemilik yang berwenang. Selesaikan pekerjaan yang terbuka, kirim data yang tertunda, dan simpan laporan atau cadangan yang masih dibutuhkan.",
-      "tablet": "Gunakan akun Pemilik yang berwenang. Selesaikan pekerjaan yang terbuka, kirim data yang tertunda, dan simpan laporan atau cadangan yang masih dibutuhkan."
+      "hp": "Masuk sebagai Pemilik di perangkat pribadi dengan internet. Sebelum reset, selesaikan pencatatan, kirim perubahan yang tertunda, dan simpan laporan yang masih kamu perlukan.",
+      "tablet": "Masuk sebagai Pemilik di perangkat pribadi dengan internet. Sebelum reset, selesaikan pencatatan, kirim perubahan yang tertunda, dan simpan laporan yang masih kamu perlukan."
     },
     "steps": [
       {
@@ -25127,7 +25062,7 @@
           "image": "set-guide-tablet-reset-pilihan",
           "alt": "Pilih cakupan reset pada tablet"
         },
-        "text": "**Jadikan stok sebagai saldo awal** mempertahankan jumlah dan nilai stok. **Nolkan semua stok** menjadikan keduanya nol. **Reset seluruh data** juga menghapus cabang tambahan serta mencabut akses staf dan perangkat lain. Contoh memilih opsi saldo awal."
+        "text": "Dua pilihan pertama menghapus riwayat transaksi serta saldo kas/bank, hutang, dan piutang di semua cabang. **Jadikan stok sebagai saldo awal** mempertahankan jumlah dan nilai stok. **Nolkan semua stok** mengosongkan keduanya. **Reset seluruh data** juga menghapus data barang, pelanggan, supplier, pengaturan, serta cabang tambahan, dan mencabut akses staf serta perangkat lain. Akun Pemilik, usaha, dan Cabang Utama tetap ada. Contoh memilih opsi saldo awal."
       },
       {
         "title": "Setujui setelah membaca dampak",
@@ -25163,7 +25098,7 @@
           "image": "set-guide-tablet-reset-perangkat",
           "alt": "Tunggu semua perangkat siap pada tablet"
         },
-        "text": "Buka NotaKita pada perangkat yang masih perlu disiapkan. Selesaikan transaksi dan kirim perubahan yang tertunda, lalu gunakan **Periksa lagi** bila diperlukan."
+        "text": "Buka NotaKita pada perangkat yang belum berstatus **Siap direset**. Selesaikan transaksi dan kirim perubahan yang tertunda. Jika perlu, ketuk **Periksa lagi**. Untuk menghentikan persiapan, ketuk **Batalkan reset**."
       },
       {
         "title": "Buka konfirmasi reset",
@@ -25188,6 +25123,10 @@
           "alt": "Baca dampak pada konfirmasi akhir pada tablet"
         },
         "text": "Periksa judul dan cakupan reset. Gunakan **Batal** bila masih ada data yang diperlukan. Konfirmasi hanya jika siap menghapus sesuai pilihan."
+      },
+      {
+        "title": "Siapkan kembali perangkat",
+        "text": "Setelah reset, ketuk **Siapkan data perangkat** jika tombol muncul. Untuk **Reset seluruh data**, pilih **Mulai kosong** atau **Pindah dari NOTAKU**, lalu ikuti penyiapan pada usaha yang sama."
       }
     ],
     "searchTerms": [
@@ -25465,7 +25404,7 @@
           "image": "set-guide-tablet-approval-pilih",
           "alt": "Pilih pengajuan pada tablet"
         },
-        "text": "Pilih pengajuan pada kelompok **Perlu diputuskan**. Cocokkan nomor nota terlebih dahulu."
+        "text": "Pengajuan muncul otomatis setelah tersinkron. Pilih pengajuan pada kelompok **Perlu diputuskan**. Jika pengajuan belum terlihat, tarik daftar ke bawah untuk memuat ulang. Untuk perubahan harga, cocokkan nama pengaju, cabang, dan keranjang **Data Tunda**. Untuk pembatalan transaksi, cocokkan nomor nota."
       },
       {
         "title": "Baca isi dan akibatnya",
@@ -25936,7 +25875,7 @@
           "image": "mulai-guide-tablet-pulih-masuk",
           "alt": "Masuk dengan akun Pemilik pada tablet"
         },
-        "text": "Pada contoh ini, isi **Email** dan **Password** akun Pemilik usaha, lalu ketuk **Masuk**. Jika biasanya memakai Google, ikuti panduan masuk dengan Google.",
+        "text": "Pada contoh ini, isi **Email** dan **Password** akun Pemilik usaha, lalu ketuk **Masuk**. Jika biasanya memakai Google, ikuti panduan masuk dengan Google. Jika NotaKita menyatakan perangkat terdaftar pada akun lain, periksa akun yang dipakai. Jika akun Pemilik sudah benar, hubungi Bantuan untuk memeriksa penautan perangkat pengganti.",
         "links": [
           {
             "path": "/tutorial/mulai-pakai/masuk-google/",
@@ -26007,7 +25946,7 @@
           "image": "mulai-guide-tablet-pulih-verifikasi",
           "alt": "Verifikasi sebagai Pemilik pada tablet"
         },
-        "text": "Isi **Password akun (opsional)** atau biarkan kosong untuk memakai email. Ketuk **Kirim kode pemulihan**. Jika muncul jendela **Verifikasi akun**, ketuk **Kirim kode**, isi kode dari email verifikasi, lalu ketuk **Verifikasi**. Setelah itu, NotaKita mengirim email berisi kode pemulihan."
+        "text": "Isi **Password akun (opsional)** atau biarkan kosong untuk memakai email. Ketuk **Kirim kode pemulihan**. Jika permintaan kode belum berhasil, buka Play Store untuk memeriksa pembaruan NotaKita. Jika muncul jendela **Verifikasi akun**, ketuk **Kirim kode**, isi kode dari email verifikasi, lalu ketuk **Verifikasi**. Setelah itu, NotaKita mengirim email berisi kode pemulihan."
       },
       {
         "title": "Masukkan kode pemulihan",
@@ -26019,7 +25958,7 @@
           "image": "mulai-guide-tablet-pulih-kode",
           "alt": "Masukkan kode pemulihan pada tablet"
         },
-        "text": "Buka email pemulihan perangkat dari NotaKita. Pada layar **Masukkan kode pemulihan**, isi enam digit dari email pemulihan. Jika tadi diminta memverifikasi akun, kode pemulihan ada di email yang dikirim sesudahnya. Cek folder **Spam** jika email belum terlihat di kotak masuk."
+        "text": "Buka email pemulihan terbaru dari NotaKita. Jika tadi ada langkah **Verifikasi akun**, lihat email yang masuk setelah langkah itu selesai. Masukkan enam digit dari email terbaru itu pada layar **Masukkan kode pemulihan**. Cek folder **Spam** jika email belum terlihat di kotak masuk."
       },
       {
         "title": "Hubungkan perangkat pengganti",
@@ -26031,7 +25970,7 @@
           "image": "mulai-guide-tablet-pulih-konfirmasi",
           "alt": "Hubungkan perangkat pengganti pada tablet"
         },
-        "text": "Ketuk **Pulihkan dan hubungkan perangkat**. Biarkan NotaKita menyiapkan data sambil tetap terhubung ke internet. Jika muncul **Perangkat utama siap**, ketuk **Buka Beranda**. Cocokkan nama usaha dan cabang, lalu cek transaksi terakhir yang sudah tersinkron. Jika ada catatan yang tertinggal, pertahankan data aplikasi di perangkat lama.",
+        "text": "Ketuk **Pulihkan dan hubungkan perangkat**. Biarkan NotaKita menyiapkan data sambil tetap terhubung ke internet. Jika penyiapan terhenti, buka kembali NotaKita dan pilih usaha yang sama. Jika perangkat sudah terhubung dan tombol **Siapkan data usaha** tersedia, ketuk tombol itu untuk melanjutkan. Saat muncul **Perangkat utama siap**, ketuk **Buka Beranda**. Jika NotaKita menyatakan pemulihan belum bisa dilanjutkan di perangkat ini, gunakan perangkat pengganti lain. Jika ada catatan yang belum terkirim, pertahankan data aplikasi di perangkat lama dan hubungi Bantuan.",
         "optional": {
           "title": "Jika Catatan Kas Manual tertinggal di perangkat lama",
           "steps": [
@@ -26053,6 +25992,24 @@
           {
             "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
             "label": "Cara melaporkan transaksi yang tertinggal"
+          }
+        ]
+      },
+      {
+        "title": "Cocokkan data pada perangkat pengganti",
+        "text": "Cocokkan nama usaha dan cabang, lalu buka transaksi terakhir yang sudah tersinkron. Jika usaha sebelumnya diimpor dari NotaKu dan sudah tersinkron saat Starter aktif, cari satu nomor nota lama. Cocokkan stok di **Kartu Stok**, saldo di **Laporan Kas**, dan sisa tagihan di **Piutang Pelanggan**. Data impor yang sudah tersinkron ikut dimuat saat pemulihan. Jika ada catatan yang tertinggal, pertahankan data aplikasi di perangkat lama dan laporkan dari perangkat aktif.",
+        "links": [
+          {
+            "path": "/tutorial/laporan/kartu-stok/",
+            "label": "Cocokkan riwayat stok"
+          },
+          {
+            "path": "/tutorial/laporan/laporan-kas/",
+            "label": "Cocokkan saldo kas"
+          },
+          {
+            "path": "/tutorial/laporan/piutang-pelanggan/",
+            "label": "Cocokkan sisa piutang"
           }
         ]
       }
@@ -26445,7 +26402,7 @@
       },
       {
         "title": "Buka PDF dan cocokkan ringkasannya",
-        "text": "Buka file **.pdf** dari lokasi yang dipilih. Cocokkan nama laporan, tanggal, cabang, dan total. Pada contoh **Laporan Penjualan**, halaman pertama memuat penjualan bersih **Rp 74.000** serta cakupan **Cabang Utama**. Lanjutkan ke halaman berikutnya untuk melihat rincian yang tersedia.",
+        "text": "Buka file **.pdf** dari lokasi yang dipilih. Cocokkan nama laporan, tanggal, cabang, dan total. Pada contoh **Laporan Penjualan**, halaman pertama memuat penjualan bersih **Rp 74.000** serta cakupan **Cabang Utama**. Pada tabel rincian, cocokkan nomor nota, nama pelanggan atau pemasok, dan nominal dengan data di NotaKita. Nomor di bagian bawah menunjukkan halaman yang sedang dibuka dan jumlah seluruh halaman.",
         "hp": {
           "image": "laporan-ekspor-pdf",
           "alt": "Halaman pertama PDF hasil ekspor NotaKita menampilkan ringkasan Laporan Penjualan dan cakupan filter",
@@ -26541,8 +26498,8 @@
   },
   "/tutorial/pengaturan-bantuan/laporkan-masalah/": {
     "start": {
-      "hp": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, atau pengajuan tertentu, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama.",
-      "tablet": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, atau pengajuan tertentu, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama."
+      "hp": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, pengajuan tertentu, atau penyiapan Starter, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama.",
+      "tablet": "Untuk kendala umum, ikuti langkah dari **Pengaturan**. Kalau yang bermasalah adalah nota, Data Tunda, pengajuan tertentu, atau penyiapan Starter, buka bagian **Jika kamu tahu catatan yang bermasalah** di langkah pertama."
     },
     "steps": [
       {
@@ -26590,6 +26547,10 @@
                   "label": "Lihat cara membuka dan membaca detail pengajuan"
                 }
               ]
+            },
+            {
+              "title": "Penyiapan Starter belum berhasil",
+              "text": "Di layar **Penyiapan Sinkronisasi**, ketuk **Laporkan masalah** jika tombolnya tersedia. Jika layar itu sudah tertutup, buka **Pengaturan → Bantuan → Laporkan masalah**. Pilih **Data terkait** jika tersedia. Bila ada catatan kegagalan terbaru untuk cabang dan perangkat ini, tahap terakhir ikut dikirim dalam lampiran."
             }
           ]
         }
@@ -26624,7 +26585,7 @@
       },
       {
         "title": "Pilih Laporkan masalah",
-        "text": "Pada menu **Bantuan**, ketuk **Laporkan masalah**. Formulir untuk laporan umum biasanya langsung menampilkan bagian **Keterangan (opsional)**.",
+        "text": "Pada menu **Bantuan**, ketuk **Laporkan masalah**. Jika tersedia, NotaKita menyertakan informasi teknis dari kejadian terakhir pada cabang dan perangkat ini.",
         "hp": {
           "image": "bantuan-ponsel-menu",
           "alt": "Pilihan Laporkan masalah di menu Bantuan pada ponsel",
@@ -26653,7 +26614,7 @@
       {
         "title": "Pilih data yang ikut dikirim",
         "id": "pilih-data-laporan",
-        "text": "Jika bagian **Data yang ikut dikirim** muncul, **Data terkait** sudah dipilih. Lampiran berisi data yang tersedia untuk catatan ini dan riwayat percobaan pengirimannya. Mulai dari pilihan ini. Kadang datanya belum cukup untuk menemukan penyebab. Jika pilihan lampiran tidak muncul, lanjutkan ke keterangan.",
+        "text": "Jika bagian **Data yang ikut dikirim** muncul, **Data terkait** sudah dipilih. Untuk laporan dari nota, lampiran menyertakan data nota itu dan riwayat pengirimannya jika tersedia. Untuk laporan dari Bantuan, lampiran bisa memuat riwayat kejadian terakhir di aplikasi. Mulai dari pilihan ini. Kadang datanya belum cukup untuk menemukan penyebab. Jika pilihan lampiran tidak muncul, lanjutkan ke keterangan.",
         "tablet": {
           "image": "laporan-tablet-pilihan-data-terkait",
           "alt": "Formulir laporan pada tablet dengan tanda centang di kartu Data terkait",
@@ -26808,7 +26769,7 @@
         },
         "optional": {
           "title": "Jika laporan masih tersimpan di perangkat",
-          "text": "Pesan **Laporan tersimpan di perangkat** berarti laporan masih menunggu diterima tim NotaKita. Buka kembali NotaKita saat perangkat terhubung. Aplikasi akan mencoba mengirim laporan yang sama. Jika kamu perlu menanyakan tindak lanjut, gunakan **Pengaturan → Bantuan → Hubungi via WhatsApp** jika tersedia. Nomor laporan terakhir yang sudah diterima dapat terisi otomatis.",
+          "text": "Pesan **Laporan tersimpan di perangkat** berarti laporan masih menunggu diterima tim NotaKita. Buka kembali NotaKita saat perangkat terhubung. Aplikasi mencoba mengirim laporan yang sama secara otomatis, jadi cukup kirim sekali. Jika kamu perlu menanyakan tindak lanjut, gunakan **Pengaturan → Bantuan → Hubungi via WhatsApp** jika tersedia. Nomor laporan terakhir yang sudah diterima dapat terisi otomatis.",
           "hp": {
             "image": "bantuan-ponsel-antre",
             "alt": "Pesan Menunggu dikirim dan nomor laporan contoh pada ponsel",
