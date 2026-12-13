@@ -16490,6 +16490,92 @@
       "cetak bukti bayar hutang piutang penerimaan pembayaran a4 pdf sisa tagihan"
     ]
   },
+  "/tutorial/kas-keuangan/lihat-nota-asal-piutang/": {
+    "start": {
+      "hp": "Buka **Menu → Piutang**, pilih pelanggan, lalu ketuk tagihan yang ingin diperiksa.",
+      "tablet": "Buka **Semua Fitur → Piutang**, lalu pilih pelanggan. Pilih tagihan dan ketuk **Buka Rincian & Cicilan**."
+    },
+    "steps": [
+      {
+        "title": "Buka nota penjualan dari tagihan",
+        "text": "Di **Detail Piutang**, cocokkan nomor nota dan ketuk **Lihat nota penjualan**. Tombol tersedia jika tagihan terhubung ke nota dan Anda punya akses untuk membukanya. Piutang yang dicatat manual biasanya tidak memiliki nota asal.",
+        "hp": {
+          "image": "detail-piutang-ponsel",
+          "alt": "Tombol Lihat nota penjualan di bawah nomor nota pada Detail Piutang di ponsel",
+          "marks": [[7.5, 20.8, 51, 6.2]]
+        },
+        "tablet": {
+          "image": "detail-piutang-tablet",
+          "alt": "Tombol Lihat nota penjualan di kartu pelanggan pada Detail Piutang di tablet",
+          "marks": [[71.6, 24.8, 15.8, 6.5]]
+        }
+      },
+      {
+        "title": "Periksa barang yang dibeli pelanggan",
+        "text": "Di **Detail Penjualan**, lihat **Barang dan jasa** untuk memeriksa nama barang, jumlah, dan harga. Ketuk **Lihat Tagihan** untuk kembali ke detail piutang.",
+        "hp": {
+          "image": "nota-penjualan-ponsel",
+          "alt": "Detail Penjualan di ponsel dengan nomor nota, nilai transaksi, dan daftar barang"
+        },
+        "tablet": {
+          "image": "nota-penjualan-tablet",
+          "alt": "Detail Penjualan di tablet dengan nomor nota, nilai transaksi, dan daftar barang"
+        }
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/lunasi-piutang-penjualan-tempo/",
+        "label": "Lunasi piutang dari penjualan tempo"
+      }
+    ],
+    "searchTerms": ["nota asal detail piutang barang pelanggan tagihan kasbon"]
+  },
+  "/tutorial/kas-keuangan/lihat-nota-asal-hutang/": {
+    "start": {
+      "hp": "Buka **Menu → Hutang**, pilih supplier, lalu ketuk tagihan yang ingin diperiksa.",
+      "tablet": "Buka **Semua Fitur → Hutang**, lalu pilih supplier. Pilih tagihan dan ketuk **Buka Rincian & Cicilan**."
+    },
+    "steps": [
+      {
+        "title": "Buka nota pembelian dari tagihan",
+        "text": "Di **Detail Hutang**, cocokkan nomor nota dan ketuk **Lihat nota pembelian**. Jika hutang berasal dari penjualan **Barang Titipan**, tombolnya bernama **Lihat nota penjualan**. Tombol tersedia jika tagihan terhubung ke nota dan Anda punya akses untuk membukanya.",
+        "hp": {
+          "image": "detail-hutang-ponsel",
+          "alt": "Tombol Lihat nota pembelian di bawah nomor nota pada Detail Hutang di ponsel",
+          "marks": [[7.5, 20.8, 52, 6.2]]
+        },
+        "tablet": {
+          "image": "detail-hutang-tablet",
+          "alt": "Tombol Lihat nota pembelian di kartu supplier pada Detail Hutang di tablet",
+          "marks": [[71.6, 24.8, 16.3, 6.5]]
+        }
+      },
+      {
+        "title": "Periksa barang dalam nota",
+        "text": "Lihat bagian **Barang dan jasa** untuk memeriksa nama barang, jumlah, dan harga. Gunakan panah kembali untuk kembali ke detail hutang.",
+        "hp": {
+          "image": "nota-pembelian-ponsel",
+          "alt": "Detail Pembelian di ponsel dengan nomor nota, nilai transaksi, dan daftar barang"
+        },
+        "tablet": {
+          "image": "nota-pembelian-tablet",
+          "alt": "Detail Pembelian di tablet dengan nomor nota, nilai transaksi, dan daftar barang"
+        }
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/bayar-hutang/",
+        "label": "Bayar hutang supplier"
+      },
+      {
+        "path": "/tutorial/barang-stok/bayar-penitip/",
+        "label": "Bayar bagian penitip dari barang yang terjual"
+      }
+    ],
+    "searchTerms": ["nota asal detail hutang barang supplier tagihan pembelian titipan"]
+  },
   "/tutorial/kas-keuangan/bayar-hutang/": {
     "start": {
       "hp": "Tagihan **Sembako Makmur** masih **Rp 90.000**. Contoh mencatat pembayaran sebagian sebesar **Rp 35.000**.",
@@ -16636,6 +16722,10 @@
       }
     },
     "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/lihat-nota-asal-hutang/",
+        "label": "Periksa nota asal sebelum membayar hutang"
+      },
       {
         "path": "/tutorial/kas-keuangan/histori-pembayaran/",
         "label": "Buka histori pembayaran"
@@ -18511,6 +18601,10 @@
       }
     },
     "endLinks": [
+      {
+        "path": "/tutorial/kas-keuangan/lihat-nota-asal-piutang/",
+        "label": "Periksa nota penjualan asal sebelum menerima pembayaran"
+      },
       {
         "path": "/tutorial/kas-keuangan/bayar-piutang/",
         "label": "Catat cicilan jika pelanggan membayar sebagian"
