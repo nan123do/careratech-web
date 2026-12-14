@@ -7266,6 +7266,10 @@
       {
         "path": "/tutorial/penjualan/potongan-penjualan/",
         "label": "Tambahkan potongan untuk seluruh transaksi"
+      },
+      {
+        "path": "/tutorial/penjualan/tambah-catatan-barang/",
+        "label": "Tambahkan Catatan Barang"
       }
     ],
     "searchTerms": [
@@ -7863,6 +7867,14 @@
       {
         "path": "/tutorial/penjualan/target-selesai/",
         "label": "Pantau target selesai pesanan"
+      },
+      {
+        "path": "/tutorial/penjualan/tambah-catatan-barang/",
+        "label": "Tambahkan Catatan Barang"
+      },
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
       }
     ],
     "searchTerms": [
@@ -10524,6 +10536,10 @@
       {
         "path": "/tutorial/pembelian/pembelian-tempo/",
         "label": "Lanjut bayar pembelian tempo"
+      },
+      {
+        "path": "/tutorial/penjualan/tambah-catatan-barang/",
+        "label": "Tambahkan Catatan Barang"
       }
     ],
     "searchTerms": [
@@ -11034,6 +11050,10 @@
       {
         "path": "/tutorial/pembelian/selesaikan-pesanan-pembelian/",
         "label": "Selesaikan saat barang diterima"
+      },
+      {
+        "path": "/tutorial/penjualan/tambah-catatan-barang/",
+        "label": "Tambahkan Catatan Barang"
       }
     ],
     "searchTerms": [
@@ -13288,6 +13308,10 @@
       {
         "path": "/tutorial/mode-kafe/pindahkan-pesanan/",
         "label": "Pindahkan pesanan ke meja lain"
+      },
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
       }
     ],
     "searchTerms": [
@@ -13465,6 +13489,10 @@
       {
         "path": "/tutorial/penjualan/selesaikan-pesanan/",
         "label": "Selesaikan pesanan"
+      },
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
       }
     ],
     "searchTerms": [
@@ -13698,6 +13726,10 @@
       {
         "path": "/tutorial/mode-kafe/status-pengiriman/",
         "label": "Tandai pesanan dikirim dan diterima"
+      },
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
       }
     ],
     "searchTerms": [
@@ -16502,12 +16534,26 @@
         "hp": {
           "image": "detail-piutang-ponsel",
           "alt": "Tombol Lihat nota penjualan di bawah nomor nota pada Detail Piutang di ponsel",
-          "marks": [[7.5, 20.8, 51, 6.2]]
+          "marks": [
+            [
+              7.5,
+              20.8,
+              51,
+              6.2
+            ]
+          ]
         },
         "tablet": {
           "image": "detail-piutang-tablet",
           "alt": "Tombol Lihat nota penjualan di kartu pelanggan pada Detail Piutang di tablet",
-          "marks": [[71.6, 24.8, 15.8, 6.5]]
+          "marks": [
+            [
+              71.6,
+              24.8,
+              15.8,
+              6.5
+            ]
+          ]
         }
       },
       {
@@ -16529,7 +16575,9 @@
         "label": "Lunasi piutang dari penjualan tempo"
       }
     ],
-    "searchTerms": ["nota asal detail piutang barang pelanggan tagihan kasbon"]
+    "searchTerms": [
+      "nota asal detail piutang barang pelanggan tagihan kasbon"
+    ]
   },
   "/tutorial/kas-keuangan/lihat-nota-asal-hutang/": {
     "start": {
@@ -16543,12 +16591,26 @@
         "hp": {
           "image": "detail-hutang-ponsel",
           "alt": "Tombol Lihat nota pembelian di bawah nomor nota pada Detail Hutang di ponsel",
-          "marks": [[7.5, 20.8, 52, 6.2]]
+          "marks": [
+            [
+              7.5,
+              20.8,
+              52,
+              6.2
+            ]
+          ]
         },
         "tablet": {
           "image": "detail-hutang-tablet",
           "alt": "Tombol Lihat nota pembelian di kartu supplier pada Detail Hutang di tablet",
-          "marks": [[71.6, 24.8, 16.3, 6.5]]
+          "marks": [
+            [
+              71.6,
+              24.8,
+              16.3,
+              6.5
+            ]
+          ]
         }
       },
       {
@@ -16574,7 +16636,9 @@
         "label": "Bayar bagian penitip dari barang yang terjual"
       }
     ],
-    "searchTerms": ["nota asal detail hutang barang supplier tagihan pembelian titipan"]
+    "searchTerms": [
+      "nota asal detail hutang barang supplier tagihan pembelian titipan"
+    ]
   },
   "/tutorial/kas-keuangan/bayar-hutang/": {
     "start": {
@@ -24025,6 +24089,10 @@
       {
         "path": "/tutorial/pengaturan-bantuan/uji-cetak/",
         "label": "Uji cetak dengan printer"
+      },
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
       }
     ]
   },
@@ -24267,6 +24335,10 @@
       {
         "path": "/tutorial/pengaturan-bantuan/uji-cetak/",
         "label": "Uji cetak printer yang sudah dipilih"
+      },
+      {
+        "path": "/tutorial/mode-kafe/sambungkan-printer-dapur/",
+        "label": "Sambungkan dan tes Printer Dapur"
       }
     ]
   },
@@ -24349,6 +24421,10 @@
       {
         "path": "/tutorial/pengaturan-bantuan/pratinjau-nota/",
         "label": "Lihat pratinjau nota"
+      },
+      {
+        "path": "/tutorial/mode-kafe/sambungkan-printer-dapur/",
+        "label": "Sambungkan dan tes Printer Dapur"
       }
     ]
   },
@@ -27413,6 +27489,223 @@
       {
         "path": "/tutorial/barang-stok/multi-satuan/",
         "label": "Cara mengubah satuan barang"
+      }
+    ]
+  },
+  "/tutorial/penjualan/tambah-catatan-barang/": {
+    "start": {
+      "hp": "Tambahkan barang ke transaksi terlebih dahulu. Catatan Barang bisa diisi di penjualan dan pembelian, baik dibayar langsung maupun disimpan sebagai pesanan.",
+      "tablet": "Tambahkan barang ke transaksi terlebih dahulu. Catatan Barang bisa diisi di penjualan dan pembelian, baik dibayar langsung maupun disimpan sebagai pesanan."
+    },
+    "steps": [
+      {
+        "title": "Buka Ubah Item",
+        "hp": {
+          "text": "Masuk ke **Checkout**. Cari barang yang ingin diberi catatan, lalu ketuk **Ubah**."
+        },
+        "tablet": {
+          "text": "Cari barang di keranjang, lalu ketuk ikon tiga titik pada baris barang."
+        }
+      },
+      {
+        "title": "Isi Catatan Barang",
+        "text": "Isi **Catatan Barang** di bawah satuan yang digunakan. Catatan ini berlaku untuk semua jumlah pada satuan itu. Contoh penjualan **Bungkus terpisah**.",
+        "hp": {
+          "image": "catatan-barang-penjualan-ponsel",
+          "alt": "Kolom Catatan Barang pada Ubah Item penjualan pada ponsel"
+        },
+        "tablet": {
+          "image": "catatan-barang-penjualan-tablet",
+          "alt": "Kolom Catatan Barang pada Ubah Item penjualan pada tablet"
+        },
+        "optional": {
+          "title": "Lihat contoh pembelian",
+          "text": "Gunakan kolom yang sama untuk mencatat keterangan saat pembelian, misalnya **Periksa kemasan**.",
+          "hp": {
+            "image": "catatan-barang-pembelian-ponsel",
+            "alt": "Kolom Catatan Barang pada Ubah Item pembelian pada ponsel"
+          },
+          "tablet": {
+            "image": "catatan-barang-pembelian-tablet",
+            "alt": "Kolom Catatan Barang pada Ubah Item pembelian pada tablet"
+          }
+        }
+      },
+      {
+        "title": "Atur catatan per porsi bila perlu",
+        "text": "Untuk pesanan di cabang dengan **Mode Kafe** aktif, **Ubah Item** menyediakan **Atur Catatan per Porsi** saat jumlahnya lebih dari satu. Contoh 2 gelas Es Teh dengan Catatan Barang **Tanpa gula**.",
+        "hp": {
+          "image": "ubah-item-kafe-ponsel",
+          "alt": "Tombol Atur Catatan per Porsi di bawah Catatan Barang pada ponsel"
+        },
+        "tablet": {
+          "image": "ubah-item-kafe-tablet",
+          "alt": "Tombol Atur Catatan per Porsi di bawah Catatan Barang pada tablet"
+        },
+        "optional": {
+          "title": "Contoh dua gelas dengan catatan berbeda",
+          "text": "Ketuk **Atur Catatan per Porsi**. Isi **Jumlah Gelas** dengan **1** dan **Catatan Porsi** dengan **Sedikit es**. Ketuk **Tambah Catatan Porsi** jika masih ada porsi lain dengan permintaan khusus, lalu ketuk **Simpan**. Gelas yang diatur menampilkan **Sedikit es** di tiket. Gelas lainnya mengikuti **Tanpa gula**. Kalau permintaannya berlaku bersamaan untuk gelas yang sama, isi **Tanpa gula, sedikit es** di Catatan Porsi.",
+          "hp": {
+            "image": "catatan-per-porsi-ponsel",
+            "alt": "Catatan porsi Sedikit es untuk satu dari dua gelas Es Teh pada ponsel"
+          },
+          "tablet": {
+            "image": "catatan-per-porsi-tablet",
+            "alt": "Catatan porsi Sedikit es untuk satu dari dua gelas Es Teh pada tablet"
+          }
+        }
+      },
+      {
+        "title": "Simpan item lalu lanjutkan transaksi",
+        "text": "Ketuk **Simpan** di **Ubah Item**. Lanjutkan pembayaran atau pilih **Simpan Pesanan**. Mengisi catatan tidak mengubah jumlah atau harga barang."
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
+      }
+    ]
+  },
+  "/tutorial/mode-kafe/sambungkan-printer-dapur/": {
+    "start": {
+      "hp": "Pastikan cabang yang sedang dipakai sudah mengaktifkan **Mode Kafe**. Siapkan printer thermal yang akan menerima tiket.",
+      "tablet": "Pastikan cabang yang sedang dipakai sudah mengaktifkan **Mode Kafe**. Siapkan printer thermal yang akan menerima tiket."
+    },
+    "steps": [
+      {
+        "title": "Buka Pengaturan Printer",
+        "hp": {
+          "text": "Buka **Pengaturan** dari navigasi bawah, lalu pilih **Pengaturan Printer**."
+        },
+        "tablet": {
+          "text": "Buka **Pengaturan** dari sidebar, lalu pilih **Pengaturan Printer**."
+        },
+        "links": [
+          {
+            "path": "/tutorial/mode-kafe/aktifkan-mode-kafe/",
+            "label": "Aktifkan Mode Kafe"
+          }
+        ]
+      },
+      {
+        "title": "Pilih tujuan cetak",
+        "text": "Di bagian **Printer Dapur**, ketuk **Pilih Printer Dapur**.",
+        "hp": {
+          "image": "pengaturan-printer-dapur-ponsel",
+          "alt": "Bagian Printer Dapur dengan tombol Pilih Printer Dapur dan Tes Cetak Dapur pada ponsel"
+        },
+        "tablet": {
+          "image": "pengaturan-printer-dapur-tablet",
+          "alt": "Bagian Printer Dapur dengan tombol Pilih Printer Dapur dan Tes Cetak Dapur pada tablet"
+        }
+      },
+      {
+        "title": "Pakai printer kasir atau printer lain",
+        "text": "Jika hanya ada satu printer, pilih **Gunakan printer kasir**. Tiket dapur memakai pengaturan kertas printer kasir. Bila belum ada printer kasir yang dipilih, atur printer thermal terlebih dahulu.",
+        "hp": {
+          "image": "pilih-printer-dapur-ponsel",
+          "alt": "Pilihan Gunakan printer kasir dan Pilih printer lain pada ponsel"
+        },
+        "tablet": {
+          "image": "pilih-printer-dapur-tablet",
+          "alt": "Pilihan Gunakan printer kasir dan Pilih printer lain pada tablet"
+        },
+        "links": [
+          {
+            "path": "/tutorial/pengaturan-bantuan/sambungkan-printer/",
+            "label": "Sambungkan printer kasir"
+          }
+        ],
+        "optional": {
+          "title": "Pakai printer khusus dapur",
+          "text": "Ketuk **Pilih printer lain**. Pilih **Bluetooth** atau **WiFi/IP** sesuai printer yang dipakai. Pilih perangkat, ketuk **Gunakan Printer Ini**, lalu pilih **58 mm** atau **80 mm** di **Lebar Kertas Dapur** sesuai gulungan printer."
+        }
+      },
+      {
+        "title": "Tes cetak",
+        "text": "Ketuk **Tes Cetak Dapur**. Pastikan tiket uji keluar dari printer yang dimaksud dan isinya terbaca. Ketuk **Bantuan** di bagian atas **Pengaturan Printer** untuk melihat petunjuk sambungan."
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/mode-kafe/cetak-tiket-dapur/",
+        "label": "Cetak Tiket Dapur"
+      }
+    ]
+  },
+  "/tutorial/mode-kafe/cetak-tiket-dapur/": {
+    "start": {
+      "hp": "Siapkan Printer Dapur terlebih dahulu. Satu printer bisa dipakai untuk nota kasir dan tiket dapur.",
+      "tablet": "Siapkan Printer Dapur terlebih dahulu. Satu printer bisa dipakai untuk nota kasir dan tiket dapur."
+    },
+    "steps": [
+      {
+        "title": "Simpan pesanan kafe",
+        "text": "Masukkan menu ke keranjang. Isi **Catatan Barang** di **Ubah Item** bila diperlukan, lalu pilih **Simpan Pesanan**. Untuk transaksi yang langsung diproses lewat **Bayar Penjualan**, tiket dapur tidak tercetak otomatis.",
+        "links": [
+          {
+            "path": "/tutorial/penjualan/tambah-catatan-barang/",
+            "label": "Tambahkan Catatan Barang"
+          },
+          {
+            "path": "/tutorial/mode-kafe/sambungkan-printer-dapur/",
+            "label": "Sambungkan dan tes Printer Dapur"
+          }
+        ]
+      },
+      {
+        "title": "Cetak dari detail pesanan",
+        "text": "Buka **Data Pesanan** penjualan, pilih pesanan, lalu ketuk **Cetak ke Dapur**. Tiket memuat nomor pesanan, jenis layanan, meja bila dipilih, dan daftar menu beserta jumlah dan catatan. Harga dan total ada pada nota kasir.",
+        "hp": {
+          "image": "tiket-dapur-58mm",
+          "alt": "Pratinjau tiket dapur thermal 58 mm dengan dua gelas Es Teh dan catatan berbeda"
+        },
+        "tablet": {
+          "image": "tiket-dapur-58mm",
+          "alt": "Pratinjau tiket dapur thermal 58 mm dengan dua gelas Es Teh dan catatan berbeda"
+        },
+        "optional": {
+          "title": "Lihat pratinjau tiket 80 mm",
+          "hp": {
+            "image": "tiket-dapur-80mm",
+            "alt": "Pratinjau tiket dapur thermal 80 mm untuk pesanan yang sama"
+          },
+          "tablet": {
+            "image": "tiket-dapur-80mm",
+            "alt": "Pratinjau tiket dapur thermal 80 mm untuk pesanan yang sama"
+          }
+        }
+      },
+      {
+        "title": "Cetak perubahan pesanan bila perlu",
+        "text": "Setelah perubahan disimpan, buka kembali detail pesanan. Ketuk **Cetak Perubahan ke Dapur**, lalu pilih perubahan yang ingin dicetak. Gunakan **Cetak ke Dapur** bila dapur perlu melihat isi pesanan terbaru secara lengkap."
+      },
+      {
+        "title": "Aktifkan cetak otomatis bila diperlukan",
+        "text": "Buka **Pengaturan** lalu **Pengaturan Nota**. Di bagian **Tiket Dapur**, nyalakan **Cetak otomatis saat Simpan Pesanan**, lalu ketuk **Simpan Pengaturan Nota**. Pilihan ini awalnya mati dan berlaku untuk cabang yang memakai Mode Kafe dalam usaha. Printer yang dipakai mengikuti pengaturan perangkat. Perubahan pesanan dicetak dari detail pesanan.",
+        "hp": {
+          "image": "pengaturan-cetak-otomatis-dapur-ponsel",
+          "alt": "Sakelar Cetak otomatis saat Simpan Pesanan di bagian Tiket Dapur pada ponsel"
+        },
+        "tablet": {
+          "image": "pengaturan-cetak-otomatis-dapur-tablet",
+          "alt": "Sakelar Cetak otomatis saat Simpan Pesanan di bagian Tiket Dapur pada tablet"
+        }
+      },
+      {
+        "title": "Coba lagi jika tiket belum keluar",
+        "text": "Pesanan tetap tersimpan jika printer gagal mencetak. Periksa kertas dan sambungan. Jika tiket belum keluar, buka detail pesanan dan ketuk **Cetak ke Dapur**."
+      }
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/mode-kafe/sambungkan-printer-dapur/",
+        "label": "Sambungkan dan tes Printer Dapur"
+      },
+      {
+        "path": "/tutorial/penjualan/tambah-catatan-barang/",
+        "label": "Tambahkan Catatan Barang"
       }
     ]
   }
