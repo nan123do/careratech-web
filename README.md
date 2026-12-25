@@ -55,7 +55,7 @@ Tutorial NotaKu tersedia di `/tutorial/`. Katalog artikelnya ada di `scripts/not
 
 `CARERATECH_URL`, `NOTAKU_URL`, dan `NOTAKITA_URL` tetap diperlukan saat build produksi. Tetapkan `SERVISKITA_URL` dan `RECEIPT_KEEPER_URL` sesuai situs yang hendak dibangun dan ditautkan dari katalog Carera Tech.
 
-Set `NOTAKITA_PORTAL_URL` di proyek NOTAKITA setelah portal produksi di DigitalOcean bisa diakses melalui HTTPS. Gunakan URL lengkap menuju `/langganan`. Variabel ini juga menampilkan tombol **Buka Portal Pemilik** di tutorial pembelian Starter dan menautkan penghapusan akun ke `/hapus-akun` pada origin server yang sama. Periksa alamat tersebut setelah deployment. Panduan aktivasi yang dibuka dari aplikasi Play tersedia di `/tutorial/paket-pembayaran/aktifkan-starter/` sebagai halaman bantuan tersendiri.
+Pada domain resmi `https://notakita.careratech.id`, tombol portal di tutorial memakai `https://api-notakita.careratech.id/langganan` secara default. Set `NOTAKITA_PORTAL_URL` di proyek NOTAKITA untuk mengatur alamat portal secara eksplisit. Gunakan URL lengkap menuju `/langganan`. Variabel ini juga menampilkan tombol **Buka Portal Pemilik** di tutorial pembelian Starter dan menautkan penghapusan akun ke `/hapus-akun` pada origin server yang sama. Periksa alamat tersebut setelah deployment. Panduan aktivasi yang dibuka dari aplikasi Play tersedia di `/tutorial/paket-pembayaran/aktifkan-starter/` sebagai halaman bantuan tersendiri.
 
 Tutorial `/tutorial/paket-pembayaran/uji-pembelian-starter/` pada build produksi
 website menautkan Portal Pemilik Sandbox di `https://api-beta.careratech.id/langganan`.

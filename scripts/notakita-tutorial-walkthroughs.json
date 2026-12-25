@@ -5544,7 +5544,7 @@
         },
         "optional": {
           "title": "Jika pemeriksaan kiriman belum selesai",
-          "text": "Di HP utama Pemilik, buka NotaKita dengan internet dan selesaikan transaksi yang sedang dicatat. Di **Pengaturan → Kelola Paket**, periksa status cabang asal dan tujuan. Setelah sinkronisasi siap, kembali ke draf yang sama, lalu ketuk **Lanjutkan pemeriksaan**.",
+          "text": "Di perangkat utama Pemilik, buka NotaKita dengan internet dan selesaikan transaksi yang sedang dicatat. Di **Pengaturan → Kelola Paket**, periksa status cabang asal dan tujuan. Setelah sinkronisasi siap, kembali ke draf yang sama, lalu ketuk **Lanjutkan pemeriksaan**.",
           "links": [
             {
               "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
@@ -21042,13 +21042,13 @@
   },
   "/tutorial/cabang-tim-perangkat/tambah-cabang/": {
     "start": {
-      "hp": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Gambar di bawah memakai data contoh. Cabang tambahan memakai Starter per cabang. Cabang Utama bisa tetap Gratis.",
-      "tablet": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Gambar di bawah memakai data contoh. Cabang tambahan memakai Starter per cabang. Cabang Utama bisa tetap Gratis."
+      "hp": "Bayar Starter lewat transfer bank di Portal Pemilik. Contoh ini memakai data simulasi. Setelah pembayaran lunas, buka NotaKita di perangkat utama Pemilik (ponsel atau tablet) bila cabang masih menunggu penyiapan.",
+      "tablet": "Bayar Starter lewat transfer bank di Portal Pemilik. Contoh ini memakai data simulasi. Setelah pembayaran lunas, buka NotaKita di perangkat utama Pemilik (ponsel atau tablet) bila cabang masih menunggu penyiapan."
     },
     "steps": [
       {
         "title": "Masuk ke Portal Pemilik",
-        "text": "Saat portal pembelian tersedia, buka lewat browser. Gunakan akun Pemilik yang terhubung ke usaha NotaKita. Pada contoh, isi **Email** dan **Kata sandi**, lalu ketuk **Masuk**.",
+        "text": "Buka Portal Pemilik di browser. Masuk dengan akun Pemilik usaha. Pilih **Lanjutkan dengan Google** jika akun sudah terhubung, atau isi email dan kata sandi NotaKita lalu ketuk **Masuk**.",
         "hp": {
           "image": "cabang-portal-ponsel-masuk",
           "alt": "Halaman masuk Portal Pemilik di browser ponsel"
@@ -21085,84 +21085,76 @@
         "title": "Pilih Tambah cabang",
         "text": "Di halaman **Langganan**, cari bagian **Cabang usaha**, lalu ketuk **Tambah cabang**.",
         "hp": {
-          "image": "cabang-portal-ponsel-tambah",
-          "alt": "Tombol Tambah cabang di Portal Pemilik di browser ponsel"
+          "image": "transfer-ponsel-langganan",
+          "alt": "Pilih Tambah cabang di ponsel"
         },
         "tablet": {
-          "image": "cabang-portal-tablet-tambah",
-          "alt": "Tombol Tambah cabang di Portal Pemilik di browser tablet"
+          "image": "transfer-tablet-langganan",
+          "alt": "Pilih Tambah cabang di tablet"
         }
       },
       {
         "title": "Isi data cabang dan pilih durasi",
         "text": "Isi **Nama cabang**. Tambahkan **Alamat cabang** bila diperlukan, lalu pilih **Durasi Starter**. Contoh ini menggunakan **Cabang Sudirman** dengan durasi **30 hari**.",
         "hp": {
-          "image": "cabang-portal-ponsel-isi",
-          "alt": "Nama, alamat, dan durasi Starter untuk Cabang Sudirman di browser ponsel"
+          "image": "transfer-ponsel-cabang-pilih",
+          "alt": "Isi data cabang dan pilih durasi di ponsel"
         },
         "tablet": {
-          "image": "cabang-portal-tablet-isi",
-          "alt": "Nama, alamat, dan durasi Starter untuk Cabang Sudirman di browser tablet"
+          "image": "transfer-tablet-cabang-pilih",
+          "alt": "Isi data cabang dan pilih durasi di tablet"
         }
       },
       {
         "title": "Tinjau tagihan",
-        "text": "Ketuk **Tinjau tagihan** untuk memeriksa cabang, durasi, dan total pembayaran.",
+        "text": "Ketuk **Tinjau tagihan**. Jika ada yang keliru, ketuk **Ubah pilihan** sebelum membuat tagihan.",
         "hp": {
-          "image": "cabang-portal-ponsel-tinjau",
-          "alt": "Tombol Tinjau tagihan di browser ponsel"
+          "image": "transfer-ponsel-cabang-tinjau",
+          "alt": "Tinjau tagihan di ponsel"
         },
         "tablet": {
-          "image": "cabang-portal-tablet-tinjau",
-          "alt": "Tombol Tinjau tagihan di browser tablet"
+          "image": "transfer-tablet-cabang-tinjau",
+          "alt": "Tinjau tagihan di tablet"
         }
       },
       {
-        "title": "Lanjutkan ke pembayaran QRIS",
-        "text": "Jika rincian sudah sesuai, ketuk **Lanjut bayar QRIS**. Bayar sesuai nominal di layar pembayaran.",
+        "title": "Transfer sesuai tagihan",
+        "text": "Di **Tinjau tagihan**, cocokkan cabang, durasi dan total. Ketuk **Transfer bank**. Gunakan rekening dan nominal yang tercantum pada tagihan Anda. Transfer sebelum **Batas transfer** dalam WIB. Gambar memakai rekening fiktif.",
         "hp": {
-          "image": "cabang-portal-ponsel-bayar",
-          "alt": "Tombol Lanjut bayar QRIS pada rincian tagihan di browser ponsel"
+          "image": "transfer-ponsel-cabang-transfer",
+          "alt": "Transfer sesuai tagihan di ponsel"
         },
         "tablet": {
-          "image": "cabang-portal-tablet-bayar",
-          "alt": "Tombol Lanjut bayar QRIS pada rincian tagihan di browser tablet"
+          "image": "transfer-tablet-cabang-transfer",
+          "alt": "Transfer sesuai tagihan di tablet"
         }
       },
       {
-        "title": "Periksa status pembayaran",
-        "text": "Kembali ke portal. Jika tagihan masih berstatus **Menunggu pembayaran**, ketuk **Cek status** pada tagihan itu.",
-        "hp": {
-          "image": "cabang-portal-ponsel-periksa",
-          "alt": "Tombol Cek status pada tagihan QRIS di browser ponsel"
-        },
-        "tablet": {
-          "image": "cabang-portal-tablet-periksa",
-          "alt": "Tombol Cek status pada tagihan QRIS di browser tablet"
-        }
+        "title": "Konfirmasi lewat WhatsApp dan periksa status",
+        "text": "Setelah transfer, ketuk **Hubungi via WhatsApp** dan kirim pesan berisi nomor tagihan yang sudah terisi. Kembali ke tagihan yang sama. Selama status **Menunggu konfirmasi**, ketuk **Cek status** untuk memeriksa hasilnya. Jika sudah transfer, jangan membayar lagi."
       },
       {
         "title": "Pastikan tagihan sudah lunas",
-        "text": "Setelah portal menampilkan **Lunas**, buka NotaKita di **HP utama Pemilik** dengan internet agar aplikasi menyiapkan cabang.",
+        "text": "Setelah status **Lunas**, buka NotaKita di perangkat utama Pemilik dengan internet. Aplikasi menyiapkan cabang baru secara otomatis.",
         "hp": {
-          "image": "cabang-portal-ponsel-lunas",
-          "alt": "Tagihan Lunas dan petunjuk aktivasi Cabang Sudirman di browser ponsel"
+          "image": "transfer-ponsel-cabang-lunas",
+          "alt": "Pastikan tagihan sudah lunas di ponsel"
         },
         "tablet": {
-          "image": "cabang-portal-tablet-lunas",
-          "alt": "Tagihan Lunas dan petunjuk aktivasi Cabang Sudirman di browser tablet"
+          "image": "transfer-tablet-cabang-lunas",
+          "alt": "Pastikan tagihan sudah lunas di tablet"
         }
       },
       {
-        "title": "Buka Paket di HP utama Pemilik",
-        "text": "Di **HP utama Pemilik**, buka **Pengaturan**, lalu ketuk **Kelola Paket** pada kartu **Paket cabang**.",
+        "title": "Buka Paket di perangkat utama Pemilik",
+        "text": "Buka **Pengaturan → Kelola Paket** di perangkat utama Pemilik.",
         "hp": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         },
         "id": "aktivasi-hp-utama"
       },
@@ -21174,14 +21166,18 @@
     "receipt": {
       "hp": {
         "image": "cabang-paket-390-hasil",
-        "alt": "Status Starter sudah aktif pada Cabang Sudirman di HP utama Pemilik"
+        "alt": "Status Starter sudah aktif pada Cabang Sudirman di perangkat utama Pemilik"
       },
       "tablet": {
         "image": "cabang-paket-390-hasil",
-        "alt": "Status Starter sudah aktif pada Cabang Sudirman di HP utama Pemilik"
+        "alt": "Status Starter sudah aktif pada Cabang Sudirman di perangkat utama Pemilik"
       }
     },
     "endLinks": [
+      {
+        "path": "/tutorial/paket-pembayaran/riwayat-tagihan/",
+        "label": "Periksa status tagihan"
+      },
       {
         "path": "/tutorial/paket-pembayaran/masa-aktif/",
         "label": "Periksa masa aktif Starter per cabang"
@@ -21196,7 +21192,7 @@
       }
     ],
     "searchTerms": [
-      "beli starter tambah cabang baru pakai portal pemilik web langganan cabang tambahan qris lunas aktivasi starter hp utama"
+      "starter transfer bank konfirmasi whatsapp nomor tagihan batas transfer lunas tambah cabang baru"
     ]
   },
   "/tutorial/cabang-tim-perangkat/ganti-cabang/": {
@@ -21379,6 +21375,18 @@
         "text": "Ubah isian yang diperlukan. Pada contoh, isi **Alamat Cabang** dengan **Jalan Kenanga No. 24**. Nama dan nomor telepon bisa diperbarui dari formulir yang sama."
       },
       {
+        "title": "Pilih logo pada nota cabang",
+        "text": "Di **Logo pada nota cabang**, aktifkan **Gunakan logo usaha** untuk memakai logo utama. Untuk gambar khusus cabang, matikan pilihan itu, ketuk **Pilih logo** lalu pilih dari galeri atau kamera. Contoh gambar menunjukkan pengaturan logo pada Cabang Utama. Terapkan pilihan yang sama pada cabang yang Anda edit.",
+        "hp": {
+          "image": "logo-cabang-ponsel",
+          "alt": "Pilihan Gunakan logo usaha pada Profil Cabang di ponsel"
+        },
+        "tablet": {
+          "image": "logo-cabang-tablet",
+          "alt": "Pilihan Gunakan logo usaha pada Profil Cabang di tablet"
+        }
+      },
+      {
         "title": "Simpan profil cabang",
         "hp": {
           "image": "tim-ponsel-profil-simpan",
@@ -21388,7 +21396,7 @@
           "image": "tim-tablet-profil-simpan",
           "alt": "Simpan profil cabang pada tablet"
         },
-        "text": "Ketuk **Simpan Profil Cabang** setelah selesai. Jika identitas pada nota berubah, cek pratinjau nota."
+        "text": "Ketuk **Simpan Profil Cabang**. Pilih cabang tersebut, lalu buka **Pengaturan → Pengaturan Nota**. Ketuk **Preview** pada Nota Thermal atau nota A4 untuk memastikan logo yang tampil sesuai."
       }
     ],
     "searchTerms": [
@@ -22960,7 +22968,7 @@
       },
       {
         "title": "Periksa cakupan Gratis",
-        "text": "Di kartu **Gratis**, cek cakupannya. Pemilik bisa mencatat di **Cabang Utama** dari HP utama, termasuk saat tanpa internet.",
+        "text": "Di kartu **Gratis**, cek cakupannya. Pemilik bisa mencatat di **Cabang Utama** dari perangkat utama, termasuk saat tanpa internet.",
         "hp": {
           "image": "paket-guide-ponsel-gratis",
           "alt": "Periksa cakupan Gratis di ponsel"
@@ -22972,7 +22980,7 @@
       },
       {
         "title": "Periksa cakupan Starter",
-        "text": "Di kartu **Starter**, cek kapasitas per cabang. Starter mendukung hingga 10 pengguna dan 10 perangkat aktif per cabang dengan sinkronisasi data.",
+        "text": "Di kartu **Starter**, cek kapasitas per cabang. Starter mendukung hingga 7 pengguna dan 7 perangkat aktif per cabang dengan sinkronisasi data.",
         "hp": {
           "image": "paket-guide-ponsel-starter",
           "alt": "Periksa cakupan Starter di ponsel"
@@ -23092,20 +23100,20 @@
   },
   "/tutorial/paket-pembayaran/riwayat-paket/": {
     "start": {
-      "hp": "Gunakan akun Pemilik di HP utama dan koneksi internet untuk membuka riwayat. Contoh riwayat memuat pembelian, kupon, dan bonus.",
-      "tablet": "Gunakan akun Pemilik di HP utama dan koneksi internet untuk membuka riwayat. Contoh riwayat memuat pembelian, kupon, dan bonus."
+      "hp": "Gunakan akun Pemilik di perangkat utama dan koneksi internet untuk membuka riwayat. Contoh riwayat memuat pembelian, kupon, dan bonus.",
+      "tablet": "Gunakan akun Pemilik di perangkat utama dan koneksi internet untuk membuka riwayat. Contoh riwayat memuat pembelian, kupon, dan bonus."
     },
     "steps": [
       {
-        "title": "Buka Pengaturan di HP utama Pemilik",
+        "title": "Buka Pengaturan di perangkat utama Pemilik",
         "text": "Masuk sebagai Pemilik. Ketuk **Pengaturan** di navigasi bawah.",
         "hp": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         },
         "tablet": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         }
       },
       {
@@ -23113,11 +23121,11 @@
         "text": "Pada kartu **Paket cabang**, ketuk **Kelola Paket**.",
         "hp": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         }
       },
       {
@@ -23125,11 +23133,11 @@
         "text": "Di kartu **Riwayat Paket**, ketuk **Lihat riwayat**.",
         "hp": {
           "image": "paket-guide-ponsel-lihat-riwayat",
-          "alt": "Buka Riwayat Paket di HP utama Pemilik"
+          "alt": "Buka Riwayat Paket di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-lihat-riwayat",
-          "alt": "Buka Riwayat Paket di HP utama Pemilik"
+          "alt": "Buka Riwayat Paket di perangkat utama Pemilik"
         }
       },
       {
@@ -23137,11 +23145,11 @@
         "text": "Pada kartu **Pembelian Starter**, lihat nama cabang, tanggal dibayar, dan rentang **Masa manfaat**. Pada contoh, pembelian memperpanjang **Cabang Selatan** 30 hari.",
         "hp": {
           "image": "paket-guide-ponsel-riwayat-beli",
-          "alt": "Periksa masa manfaat pembelian di HP utama Pemilik"
+          "alt": "Periksa masa manfaat pembelian di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-riwayat-beli",
-          "alt": "Periksa masa manfaat pembelian di HP utama Pemilik"
+          "alt": "Periksa masa manfaat pembelian di perangkat utama Pemilik"
         }
       },
       {
@@ -23149,11 +23157,11 @@
         "text": "Gulir ke kartu **Kupon Starter** untuk melihat durasi berlaku dan cabang yang menerima kupon.",
         "hp": {
           "image": "paket-guide-ponsel-riwayat-kupon",
-          "alt": "Periksa tambahan dari kupon di HP utama Pemilik"
+          "alt": "Periksa tambahan dari kupon di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-riwayat-kupon",
-          "alt": "Periksa tambahan dari kupon di HP utama Pemilik"
+          "alt": "Periksa tambahan dari kupon di perangkat utama Pemilik"
         }
       },
       {
@@ -23161,11 +23169,11 @@
         "text": "Pada kartu **Bonus NOTAKITA**, label **Menunggu aktivasi** berarti bonus belum mulai dihitung.",
         "hp": {
           "image": "paket-guide-ponsel-riwayat-bonus",
-          "alt": "Periksa bonus yang perlu diaktifkan di HP utama Pemilik"
+          "alt": "Periksa bonus yang perlu diaktifkan di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-riwayat-bonus",
-          "alt": "Periksa bonus yang perlu diaktifkan di HP utama Pemilik"
+          "alt": "Periksa bonus yang perlu diaktifkan di perangkat utama Pemilik"
         }
       }
     ],
@@ -23185,20 +23193,20 @@
   },
   "/tutorial/paket-pembayaran/gunakan-kupon/": {
     "start": {
-      "hp": "Gunakan HP utama Pemilik dengan internet. Siapkan kode yang masih berlaku. **CONTOH-KUPON** pada gambar hanya contoh.",
-      "tablet": "Gunakan HP utama Pemilik dengan internet. Siapkan kode yang masih berlaku. **CONTOH-KUPON** pada gambar hanya contoh."
+      "hp": "Kupon hanya bisa ditukar melalui **perangkat utama Pemilik**, baik ponsel maupun tablet, meskipun Pemilik memiliki beberapa perangkat. Sambungkan perangkat utama ke internet dan siapkan kode yang masih berlaku. **CONTOH-KUPON** pada gambar hanya contoh.",
+      "tablet": "Kupon hanya bisa ditukar melalui **perangkat utama Pemilik**, baik ponsel maupun tablet, meskipun Pemilik memiliki beberapa perangkat. Sambungkan perangkat utama ke internet dan siapkan kode yang masih berlaku. **CONTOH-KUPON** pada gambar hanya contoh."
     },
     "steps": [
       {
-        "title": "Buka Pengaturan di HP utama Pemilik",
+        "title": "Buka Pengaturan di perangkat utama Pemilik",
         "text": "Masuk sebagai Pemilik. Ketuk **Pengaturan** di navigasi bawah.",
         "hp": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         },
         "tablet": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         }
       },
       {
@@ -23206,11 +23214,11 @@
         "text": "Pada kartu **Paket cabang**, ketuk **Kelola Paket**.",
         "hp": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         }
       },
       {
@@ -23218,11 +23226,11 @@
         "text": "Ketuk **Gunakan Kupon** di bagian atas halaman Paket.",
         "hp": {
           "image": "paket-guide-ponsel-kupon-buka",
-          "alt": "Buka formulir kupon di HP utama Pemilik"
+          "alt": "Buka formulir kupon di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-kupon-buka",
-          "alt": "Buka formulir kupon di HP utama Pemilik"
+          "alt": "Buka formulir kupon di perangkat utama Pemilik"
         }
       },
       {
@@ -23230,11 +23238,11 @@
         "text": "Masukkan kode yang diterima pada kolom **Kode kupon**.",
         "hp": {
           "image": "paket-guide-ponsel-kupon-isi",
-          "alt": "Isi kode kupon di HP utama Pemilik"
+          "alt": "Isi kode kupon di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-kupon-isi",
-          "alt": "Isi kode kupon di HP utama Pemilik"
+          "alt": "Isi kode kupon di perangkat utama Pemilik"
         }
       },
       {
@@ -23242,11 +23250,11 @@
         "text": "Ketuk kolom **Terapkan untuk cabang**.",
         "hp": {
           "image": "paket-guide-ponsel-kupon-cabang",
-          "alt": "Buka pemilih cabang di HP utama Pemilik"
+          "alt": "Buka pemilih cabang di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-kupon-cabang",
-          "alt": "Buka pemilih cabang di HP utama Pemilik"
+          "alt": "Buka pemilih cabang di perangkat utama Pemilik"
         }
       },
       {
@@ -23254,11 +23262,11 @@
         "text": "Ketuk cabang yang akan menerima kupon. Contoh ini memilih **Cabang Utama**.",
         "hp": {
           "image": "paket-guide-ponsel-kupon-pilih",
-          "alt": "Pilih cabang penerima di HP utama Pemilik"
+          "alt": "Pilih cabang penerima di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-kupon-pilih",
-          "alt": "Pilih cabang penerima di HP utama Pemilik"
+          "alt": "Pilih cabang penerima di perangkat utama Pemilik"
         }
       },
       {
@@ -23271,16 +23279,17 @@
       }
     ],
     "searchTerms": [
-      "gunakan aktivasi kupon kode voucher redeem tambah masa starter kode kupon cabang tujuan"
+      "gunakan aktivasi kupon kode voucher redeem tambah masa starter kode kupon cabang tujuan",
+      "kupon tidak bisa digunakan hp kedua tablet perangkat utama pemilik aktivasi ulang"
     ],
     "receipt": {
       "hp": {
         "image": "paket-guide-ponsel-kupon-hasil",
-        "alt": "Hasil aktivasi kupon Starter di HP utama Pemilik"
+        "alt": "Hasil aktivasi kupon Starter di perangkat utama Pemilik"
       },
       "tablet": {
         "image": "paket-guide-ponsel-kupon-hasil",
-        "alt": "Hasil aktivasi kupon Starter di HP utama Pemilik"
+        "alt": "Hasil aktivasi kupon Starter di perangkat utama Pemilik"
       }
     },
     "endLinks": [
@@ -23300,20 +23309,20 @@
   },
   "/tutorial/paket-pembayaran/aktifkan-bonus/": {
     "start": {
-      "hp": "Gunakan HP utama Pemilik dan internet. NotaKita menampilkan bonus jika cabang menerima penawaran yang masih tersedia. Contoh menggunakan bonus 7 hari.",
-      "tablet": "Gunakan HP utama Pemilik dan internet. NotaKita menampilkan bonus jika cabang menerima penawaran yang masih tersedia. Contoh menggunakan bonus 7 hari."
+      "hp": "Bonus hanya bisa diaktifkan melalui **perangkat utama Pemilik**, baik ponsel maupun tablet, meskipun Pemilik memiliki beberapa perangkat. Sambungkan perangkat utama ke internet. NotaKita menampilkan bonus jika cabang menerima penawaran yang masih tersedia. Contoh menggunakan bonus 7 hari.",
+      "tablet": "Bonus hanya bisa diaktifkan melalui **perangkat utama Pemilik**, baik ponsel maupun tablet, meskipun Pemilik memiliki beberapa perangkat. Sambungkan perangkat utama ke internet. NotaKita menampilkan bonus jika cabang menerima penawaran yang masih tersedia. Contoh menggunakan bonus 7 hari."
     },
     "steps": [
       {
-        "title": "Buka Pengaturan di HP utama Pemilik",
+        "title": "Buka Pengaturan di perangkat utama Pemilik",
         "text": "Masuk sebagai Pemilik. Ketuk **Pengaturan** di navigasi bawah.",
         "hp": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         },
         "tablet": {
           "image": "tim-ponsel-pengaturan",
-          "alt": "Pengaturan di navigasi HP utama Pemilik"
+          "alt": "Pengaturan di navigasi perangkat utama Pemilik"
         }
       },
       {
@@ -23321,11 +23330,11 @@
         "text": "Pada kartu **Paket cabang**, ketuk **Kelola Paket**.",
         "hp": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "cabang-paket-390-kelola",
-          "alt": "Pintasan Kelola Paket pada Pengaturan di HP utama Pemilik"
+          "alt": "Pintasan Kelola Paket pada Pengaturan di perangkat utama Pemilik"
         }
       },
       {
@@ -23333,11 +23342,11 @@
         "text": "Gulir ke bawah dan ketuk **Periksa status paket** atau **Periksa bonus & status**.",
         "hp": {
           "image": "paket-guide-ponsel-bonus-periksa",
-          "alt": "Periksa apakah bonus tersedia di HP utama Pemilik"
+          "alt": "Periksa apakah bonus tersedia di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-bonus-periksa",
-          "alt": "Periksa apakah bonus tersedia di HP utama Pemilik"
+          "alt": "Periksa apakah bonus tersedia di perangkat utama Pemilik"
         }
       },
       {
@@ -23345,11 +23354,11 @@
         "text": "Pada **Daftar Cabang**, periksa label **Bonus Starter tersedia** lalu buka cabang tersebut. Contoh memilih **Cabang Utama**.",
         "hp": {
           "image": "paket-guide-ponsel-bonus-cabang",
-          "alt": "Buka cabang yang menerima bonus di HP utama Pemilik"
+          "alt": "Buka cabang yang menerima bonus di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-bonus-cabang",
-          "alt": "Buka cabang yang menerima bonus di HP utama Pemilik"
+          "alt": "Buka cabang yang menerima bonus di perangkat utama Pemilik"
         }
       },
       {
@@ -23357,11 +23366,11 @@
         "text": "Pada **Rincian paket**, ketuk tombol **Gunakan bonus** yang diikuti durasinya. Dalam contoh, tombolnya **Gunakan bonus 7 hari**.",
         "hp": {
           "image": "paket-guide-ponsel-bonus-pilih",
-          "alt": "Pilih bonus Starter di HP utama Pemilik"
+          "alt": "Pilih bonus Starter di perangkat utama Pemilik"
         },
         "tablet": {
           "image": "paket-guide-ponsel-bonus-pilih",
-          "alt": "Pilih bonus Starter di HP utama Pemilik"
+          "alt": "Pilih bonus Starter di perangkat utama Pemilik"
         }
       },
       {
@@ -23375,11 +23384,11 @@
     "receipt": {
       "hp": {
         "image": "paket-guide-ponsel-bonus-hasil",
-        "alt": "Hasil aktivasi bonus Starter di HP utama Pemilik"
+        "alt": "Hasil aktivasi bonus Starter di perangkat utama Pemilik"
       },
       "tablet": {
         "image": "paket-guide-ponsel-bonus-hasil",
-        "alt": "Hasil aktivasi bonus Starter di HP utama Pemilik"
+        "alt": "Hasil aktivasi bonus Starter di perangkat utama Pemilik"
       }
     },
     "endLinks": [
@@ -23399,8 +23408,8 @@
   },
   "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/": {
     "start": {
-      "hp": "Gunakan HP utama Pemilik dengan internet. Buka NotaKita setelah tagihan lunas, kupon diterima, atau jika Starter aktif dan data cabang masih perlu diselaraskan.",
-      "tablet": "Gunakan perangkat utama Pemilik dengan internet. Buka NotaKita setelah tagihan lunas, kupon diterima, atau jika Starter aktif dan data cabang masih perlu diselaraskan."
+      "hp": "**Aktivasi Starter dilakukan melalui perangkat utama Pemilik**, termasuk saat mengaktifkan kembali paket setelah berakhir. Perangkat utama dapat berupa ponsel atau tablet. Buka NotaKita di perangkat utama dengan internet setelah tagihan lunas, kupon diterima, atau ketika Starter aktif dan sinkronisasi masih perlu disiapkan.",
+      "tablet": "**Aktivasi Starter dilakukan melalui perangkat utama Pemilik**, termasuk saat mengaktifkan kembali paket setelah berakhir. Perangkat utama dapat berupa ponsel atau tablet. Buka NotaKita di perangkat utama dengan internet setelah tagihan lunas, kupon diterima, atau ketika Starter aktif dan sinkronisasi masih perlu disiapkan."
     },
     "steps": [
       {
@@ -23421,7 +23430,17 @@
       },
       {
         "title": "Periksa hasil dan masa aktif",
-        "text": "Jika muncul **Starter siap digunakan**, data cabang sudah diselaraskan. Buka **Rincian paket** untuk melihat **Aktif sampai**. Saat NotaKita menyiapkan ulang sinkronisasi pada Starter yang masih aktif, tanggal berakhirnya tetap sama. Staf bisa kembali mencatat setelah penyiapan selesai."
+        "text": "Jika muncul **Starter siap digunakan**, data cabang sudah diselaraskan. Buka **Rincian paket** untuk melihat **Aktif sampai**. Saat NotaKita menyiapkan ulang sinkronisasi pada Starter yang masih aktif, tanggal berakhirnya tetap sama."
+      },
+      {
+        "title": "Gunakan kembali perangkat lain milik Pemilik atau staf",
+        "text": "Setelah Starter aktif dan sinkronisasi di perangkat utama selesai, sambungkan perangkat lain yang masih terdaftar ke internet, buka kembali NotaKita dan tunggu status paket diperbarui. Kupon cukup digunakan sekali untuk cabang penerima. Jika perangkat lain masih terkunci, laporkan masalah dari perangkat tersebut.",
+        "links": [
+          {
+            "path": "/tutorial/pengaturan-bantuan/laporkan-masalah/",
+            "label": "Ikuti langkah Laporkan masalah"
+          }
+        ]
       },
       {
         "title": "Laporkan jika proses tetap terhenti",
@@ -23435,7 +23454,8 @@
       }
     ],
     "searchTerms": [
-      "aktivasi belum selesai gagal lanjutkan aktivasi siapkan sinkronisasi paket cabang starter bonus kupon"
+      "aktivasi belum selesai gagal lanjutkan aktivasi siapkan sinkronisasi paket cabang starter bonus kupon",
+      "starter aktif hp kedua tidak bisa aktivasi pemilik perangkat lain tablet tidak dapat mencatat setelah perpanjang"
     ],
     "endLinks": [
       {
@@ -23446,10 +23466,24 @@
   },
   "/tutorial/paket-pembayaran/starter-berakhir/": {
     "start": {
-      "hp": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** pada HP utama dengan paket **Gratis**. Pencatatan baru di Perangkat Bersama dijeda sampai Starter cabangnya aktif lagi.",
-      "tablet": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** pada perangkat utama dengan paket **Gratis**. Pencatatan baru di Perangkat Bersama dijeda sampai Starter cabangnya aktif lagi."
+      "hp": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** menggunakan paket **Gratis** pada perangkat utama (ponsel atau tablet). Pada cabang yang Starter-nya berakhir, pencatatan baru di perangkat lain dijeda, termasuk perangkat pribadi lain milik Pemilik, sampai Starter aktif kembali dan data cabang siap.",
+      "tablet": "Saat Starter berakhir, Pemilik tetap bisa mencatat transaksi di **Cabang Utama** menggunakan paket **Gratis** pada perangkat utama (ponsel atau tablet). Pada cabang yang Starter-nya berakhir, pencatatan baru di perangkat lain dijeda, termasuk perangkat pribadi lain milik Pemilik, sampai Starter aktif kembali dan data cabang siap."
     },
     "steps": [
+      {
+        "title": "Jika Akses Cabang muncul sebelum Beranda",
+        "text": "Pada perangkat pribadi lain milik Pemilik, layar **Akses Cabang** bisa muncul ketika Starter berakhir. Ketuk **Buka** diikuti nama cabang yang masih aktif untuk bekerja di sana. Untuk melihat transaksi lama sesuai izin, pilih **Lihat riwayat**. Jika paket sudah diperpanjang, sambungkan internet lalu ketuk **Periksa status paket**. Untuk mencatat dengan Gratis, gunakan perangkat utama Pemilik di Cabang Utama.",
+        "links": [
+          {
+            "path": "/tutorial/mulai-pakai/pulihkan-akses-pemilik/",
+            "label": "Pulihkan akses jika perangkat utama hilang"
+          },
+          {
+            "path": "/tutorial/pengaturan-bantuan/status-sinkronisasi/",
+            "label": "Periksa data yang belum terkirim"
+          }
+        ]
+      },
       {
         "title": "Buka Pengaturan",
         "hp": {
@@ -23462,7 +23496,7 @@
           "alt": "Pengaturan di sidebar aplikasi pada tablet",
           "text": "Ketuk **Pengaturan** di sidebar."
         },
-        "text": "Masuk sebagai Pemilik."
+        "text": "Jika perangkat utama masih bisa digunakan, buka **Status Sinkronisasi** saat online untuk memeriksa catatan yang belum terkirim. Pertahankan data aplikasi sampai catatan selesai dikirim atau diperiksa."
       },
       {
         "title": "Buka halaman Paket",
@@ -23490,7 +23524,7 @@
       },
       {
         "title": "Periksa yang masih bisa dilakukan di Cabang Utama",
-        "text": "Status kembali ke **Gratis**. Pemilik bisa mencatat di HP utama. Tutup **Rincian paket** setelah membaca **Masa Starter terakhir sampai**.",
+        "text": "Status kembali ke **Gratis**. Pemilik bisa mencatat di perangkat utama. Tutup **Rincian paket** setelah membaca **Masa Starter terakhir sampai**.",
         "optional": {
           "title": "Jika Kasir melihat kartu Starter berakhir",
           "text": "Cocokkan nama cabang yang dilaporkan Kasir di **Daftar Cabang**. Setelah Starter cabang itu aktif lagi, minta Kasir menyambungkan perangkat ke internet dan mencoba masuk dengan PIN yang sama.",
@@ -23538,11 +23572,13 @@
       },
       {
         "title": "Buka NotaKita setelah Starter diperpanjang",
-        "text": "Di HP utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
+        "text": "Aktifkan kembali Starter melalui perangkat utama Pemilik dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**. Setelah Starter siap, buka kembali NotaKita dengan internet di perangkat lain yang masih terdaftar dan tunggu status paket diperbarui."
       }
     ],
     "searchTerms": [
-      "starter habis expired masa berakhir kembali gratis pencatatan lokal cabang tambahan read only histori pin kasir perangkat bersama"
+      "starter habis expired masa berakhir kembali gratis pencatatan lokal cabang tambahan read only histori pin kasir perangkat bersama",
+      "starter habis hp kedua pemilik tidak bisa aktivasi gratis perangkat pribadi tablet",
+      "akses cabang dibatasi sebelum beranda lihat riwayat periksa status paket"
     ],
     "endLinks": [
       {
@@ -23556,13 +23592,17 @@
       {
         "path": "/tutorial/paket-pembayaran/perpanjang-starter/",
         "label": "Beli atau perpanjang Starter di Portal Pemilik"
+      },
+      {
+        "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
+        "label": "Periksa penyiapan Starter dan akses perangkat lain"
       }
     ]
   },
   "/tutorial/paket-pembayaran/ketersediaan-pembayaran/": {
     "start": {
-      "hp": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Layar portal memakai tagihan contoh dari simulasi.",
-      "tablet": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Layar portal memakai tagihan contoh dari simulasi."
+      "hp": "Pemilik dapat membeli atau memperpanjang Starter di Portal Pemilik lewat transfer bank. Periksa dulu cabang dan masa aktifnya di aplikasi.",
+      "tablet": "Pemilik dapat membeli atau memperpanjang Starter di Portal Pemilik lewat transfer bank. Periksa dulu cabang dan masa aktifnya di aplikasi."
     },
     "steps": [
       {
@@ -23616,20 +23656,20 @@
         }
       },
       {
-        "title": "Kenali pilihan saat portal tersedia",
-        "text": "Di halaman **Langganan**, **Pilih Starter** digunakan untuk cabang yang tersedia. Gunakan **Perpanjang** untuk menambah masa aktif cabang yang sudah pernah memakai Starter.",
+        "title": "Pilih cabang di Portal Pemilik",
+        "text": "Di **Langganan**, gunakan **Pilih Starter** untuk pembelian pertama atau **Perpanjang** untuk cabang yang pernah memakai Starter. Jika ada tagihan terbuka, ketuk **Buka tagihan** untuk memeriksa statusnya.",
         "hp": {
-          "image": "starter-portal-ponsel-perpanjang",
-          "alt": "Kenali pilihan saat portal tersedia di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-langganan",
+          "alt": "Pilih cabang di Portal Pemilik di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-perpanjang",
-          "alt": "Kenali pilihan saat portal tersedia di Portal Pemilik di tablet"
+          "image": "transfer-tablet-langganan",
+          "alt": "Pilih cabang di Portal Pemilik di tablet"
         }
       }
     ],
     "searchTerms": [
-      "ketersediaan belum tersedia midtrans production status review qris portal pembelian perpanjangan bayar langganan"
+      "beli perpanjang starter transfer bank portal pemilik tagihan terbuka"
     ],
     "endLinks": [
       {
@@ -23648,13 +23688,13 @@
   },
   "/tutorial/paket-pembayaran/perpanjang-starter/": {
     "start": {
-      "hp": "Gunakan akun Pemilik yang sudah terhubung ke usaha di NotaKita. Tangkapan layar memakai data contoh.",
-      "tablet": "Gunakan akun Pemilik yang sudah terhubung ke usaha di NotaKita. Tangkapan layar memakai data contoh."
+      "hp": "Bayar Starter lewat transfer bank di Portal Pemilik. Contoh ini memakai data simulasi. Setelah pembayaran lunas, buka NotaKita di perangkat utama Pemilik (ponsel atau tablet) bila cabang masih menunggu penyiapan.",
+      "tablet": "Bayar Starter lewat transfer bank di Portal Pemilik. Contoh ini memakai data simulasi. Setelah pembayaran lunas, buka NotaKita di perangkat utama Pemilik (ponsel atau tablet) bila cabang masih menunggu penyiapan."
     },
     "steps": [
       {
         "title": "Masuk ke Portal Pemilik",
-        "text": "Ketuk **Buka Portal Pemilik** saat tombolnya tersedia. Pilih **Lanjutkan dengan Google** jika akun Google sudah terhubung. Kamu juga bisa mengisi email dan kata sandi NotaKita, lalu ketuk **Masuk**.",
+        "text": "Buka Portal Pemilik di browser. Masuk dengan akun Pemilik usaha. Pilih **Lanjutkan dengan Google** jika akun sudah terhubung, atau isi email dan kata sandi NotaKita lalu ketuk **Masuk**.",
         "hp": {
           "image": "starter-portal-ponsel-login-google",
           "alt": "Pilihan masuk dengan Google atau email pada Portal Pemilik di ponsel"
@@ -23666,96 +23706,59 @@
       },
       {
         "title": "Pilih Perpanjang pada cabang",
-        "text": "Di **Cabang usaha**, cari cabang tujuan. Contoh memilih **Perpanjang** pada **Cabang Selatan**.",
+        "text": "Di **Cabang usaha**, ketuk **Perpanjang** pada **Cabang Selatan**. Jika cabang masih Gratis dan belum pernah memakai Starter, ketuk **Pilih Starter**.",
         "hp": {
-          "image": "starter-portal-ponsel-perpanjang",
-          "alt": "Pilih Perpanjang pada cabang di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-langganan",
+          "alt": "Pilih Perpanjang pada cabang di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-perpanjang",
-          "alt": "Pilih Perpanjang pada cabang di Portal Pemilik di tablet"
-        },
-        "optional": {
-          "title": "Jika membeli Starter untuk pertama kali",
-          "steps": [
-            {
-              "title": "Pilih Starter pada cabang terdaftar",
-              "text": "Di **Cabang usaha**, ketuk **Pilih Starter**. Contoh memilih **Cabang Utama** yang masih Gratis.",
-              "hp": {
-                "image": "starter-portal-ponsel-pilih-starter",
-                "alt": "Pilih Starter pada cabang terdaftar di Portal Pemilik di ponsel"
-              },
-              "tablet": {
-                "image": "starter-portal-tablet-pilih-starter",
-                "alt": "Pilih Starter pada cabang terdaftar di Portal Pemilik di tablet"
-              }
-            },
-            {
-              "title": "Pilih durasi untuk cabang itu",
-              "text": "Periksa centang pada **Cabang Utama** dan pilih **Durasi Starter**. Lanjutkan dari langkah **Periksa ringkasan**.",
-              "hp": {
-                "image": "starter-portal-ponsel-durasi-pertama",
-                "alt": "Pilih durasi untuk cabang itu di Portal Pemilik di ponsel"
-              },
-              "tablet": {
-                "image": "starter-portal-tablet-durasi-pertama",
-                "alt": "Pilih durasi untuk cabang itu di Portal Pemilik di tablet"
-              }
-            }
-          ]
+          "image": "transfer-tablet-langganan",
+          "alt": "Pilih Perpanjang pada cabang di tablet"
         }
       },
       {
         "title": "Pilih Durasi Starter",
-        "text": "Pastikan cabang yang dipilih benar, lalu pilih durasi. Contoh menggunakan **30 hari**.",
+        "text": "Centang cabang yang ingin dibayar. Pilih **Durasi Starter** untuk setiap cabang. Contoh ini memakai **30 hari** untuk Cabang Selatan.",
         "hp": {
-          "image": "starter-portal-ponsel-durasi",
-          "alt": "Pilih Durasi Starter di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-starter-pilih",
+          "alt": "Pilih Durasi Starter di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-durasi",
-          "alt": "Pilih Durasi Starter di Portal Pemilik di tablet"
+          "image": "transfer-tablet-starter-pilih",
+          "alt": "Pilih Durasi Starter di tablet"
         }
       },
       {
-        "title": "Periksa ringkasan",
-        "text": "Ketuk **Tinjau tagihan** setelah durasi dan total sesuai.",
+        "title": "Transfer sesuai tagihan",
+        "text": "Di **Tinjau tagihan**, cocokkan cabang, durasi dan total. Ketuk **Transfer bank**. Gunakan rekening dan nominal yang tercantum pada tagihan Anda. Transfer sebelum **Batas transfer** dalam WIB. Gambar memakai rekening fiktif.",
         "hp": {
-          "image": "starter-portal-ponsel-tinjau",
-          "alt": "Periksa ringkasan di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-starter-transfer",
+          "alt": "Transfer sesuai tagihan di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-tinjau",
-          "alt": "Periksa ringkasan di Portal Pemilik di tablet"
+          "image": "transfer-tablet-starter-transfer",
+          "alt": "Transfer sesuai tagihan di tablet"
         }
       },
       {
-        "title": "Lanjutkan pembayaran QRIS",
-        "text": "Pada **Tinjau tagihan**, periksa rincian, lalu ketuk **Lanjut bayar QRIS**. Bayar nominal sesuai tagihan.",
-        "hp": {
-          "image": "starter-portal-ponsel-bayar",
-          "alt": "Lanjutkan pembayaran QRIS di Portal Pemilik di ponsel"
-        },
-        "tablet": {
-          "image": "starter-portal-tablet-bayar",
-          "alt": "Lanjutkan pembayaran QRIS di Portal Pemilik di tablet"
-        }
+        "title": "Konfirmasi lewat WhatsApp dan periksa status",
+        "text": "Setelah transfer, ketuk **Hubungi via WhatsApp** dan kirim pesan berisi nomor tagihan yang sudah terisi. Kembali ke tagihan yang sama. Selama status **Menunggu konfirmasi**, ketuk **Cek status** untuk memeriksa hasilnya. Jika sudah transfer, jangan membayar lagi."
       },
       {
         "title": "Periksa tagihan",
         "text": "Kembali ke portal. Jika status masih **Menunggu pembayaran**, buka tagihan yang sama dan ketuk **Cek status**.",
         "hp": {
-          "image": "starter-portal-ponsel-periksa",
-          "alt": "Periksa tagihan di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-starter-lunas",
+          "alt": "Periksa tagihan di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-periksa",
-          "alt": "Periksa tagihan di Portal Pemilik di tablet"
+          "image": "transfer-tablet-starter-lunas",
+          "alt": "Periksa tagihan di tablet"
         }
       },
       {
         "title": "Pastikan tagihan Lunas",
-        "text": "Periksa label **Lunas** dan cabang yang tercantum. Jika cabang menunggu penyiapan, buka NotaKita di HP utama dengan internet.",
+        "text": "Status **Lunas** berarti pembayaran sudah terverifikasi. Untuk cabang aktif yang sudah tersinkron, masa aktif bertambah dari akhir periode sebelumnya. Jika penyiapan masih diperlukan, buka NotaKita di perangkat utama dengan internet.",
         "hp": {
           "image": "starter-portal-ponsel-lunas",
           "alt": "Pastikan tagihan Lunas di Portal Pemilik di ponsel"
@@ -23769,7 +23772,7 @@
           "steps": [
             {
               "title": "Buka NotaKita setelah Starter diperpanjang",
-              "text": "Di HP utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
+              "text": "Di perangkat utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
             },
             {
               "title": "Periksa status cabang",
@@ -23780,7 +23783,7 @@
       }
     ],
     "searchTerms": [
-      "perpanjang extend beli starter cabang lama qris midtrans portal langganan tambah 30 365 hari pembayaran manual"
+      "starter transfer bank konfirmasi whatsapp nomor tagihan batas transfer lunas beli perpanjang cabang durasi 30 365 hari"
     ],
     "endLinks": [
       {
@@ -23798,18 +23801,22 @@
       {
         "path": "/tutorial/cabang-tim-perangkat/tambah-cabang/",
         "label": "Beli Starter dan aktifkan cabang tambahan"
+      },
+      {
+        "path": "/tutorial/paket-pembayaran/lanjutkan-aktivasi-starter/",
+        "label": "Periksa penyiapan Starter dan akses perangkat lain"
       }
     ]
   },
   "/tutorial/paket-pembayaran/riwayat-tagihan/": {
     "start": {
-      "hp": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Layar portal memakai tagihan contoh dari simulasi.",
-      "tablet": "Pembayaran Starter untuk umum belum tersedia karena Midtrans Production masih dalam peninjauan. Layar portal memakai tagihan contoh dari simulasi."
+      "hp": "Gunakan akun Pemilik untuk memeriksa tagihan transfer bank. Siapkan nomor tagihan agar mudah mencocokkan pembayaran.",
+      "tablet": "Gunakan akun Pemilik untuk memeriksa tagihan transfer bank. Siapkan nomor tagihan agar mudah mencocokkan pembayaran."
     },
     "steps": [
       {
         "title": "Masuk ke Portal Pemilik",
-        "text": "Buka Portal Pemilik di browser saat layanan tersedia. Masuk dengan akun Pemilik yang terhubung ke usaha.",
+        "text": "Buka Portal Pemilik di browser. Masuk dengan akun Pemilik usaha. Pilih **Lanjutkan dengan Google** jika akun sudah terhubung, atau isi email dan kata sandi NotaKita lalu ketuk **Masuk**.",
         "hp": {
           "image": "starter-portal-ponsel-login-google",
           "alt": "Pilihan masuk dengan Google atau email pada Portal Pemilik di ponsel"
@@ -23823,48 +23830,48 @@
         "title": "Buka riwayat tagihan",
         "text": "Pada halaman **Langganan**, ketuk **Buka riwayat** di kartu **Riwayat tagihan**.",
         "hp": {
-          "image": "starter-portal-ponsel-riwayat",
-          "alt": "Buka riwayat tagihan di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-langganan",
+          "alt": "Buka riwayat tagihan di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-riwayat",
-          "alt": "Buka riwayat tagihan di Portal Pemilik di tablet"
+          "image": "transfer-tablet-langganan",
+          "alt": "Buka riwayat tagihan di tablet"
         }
       },
       {
         "title": "Pilih tagihan yang ingin diperiksa",
-        "text": "Cocokkan cabang, tanggal, dan total. Ketuk **Buka tagihan** pada kartu yang sesuai.",
+        "text": "Cocokkan tanggal, cabang dan total. Ketuk **Buka tagihan** lalu periksa nomor tagihan.",
         "hp": {
-          "image": "starter-portal-ponsel-riwayat-buka",
-          "alt": "Pilih tagihan yang ingin diperiksa di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-riwayat",
+          "alt": "Pilih tagihan yang ingin diperiksa di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-riwayat-buka",
-          "alt": "Pilih tagihan yang ingin diperiksa di Portal Pemilik di tablet"
+          "image": "transfer-tablet-riwayat",
+          "alt": "Pilih tagihan yang ingin diperiksa di tablet"
         }
       },
       {
-        "title": "Periksa pembayaran yang masih menunggu",
-        "text": "Jika tertulis **Menunggu pembayaran** setelah membayar, ketuk **Cek status** pada tagihan itu. Jika tertulis **Menunggu verifikasi NOTAKITA**, periksa lagi setelah status diperbarui.",
+        "title": "Periksa konfirmasi transfer",
+        "text": "Status **Menunggu konfirmasi** tampil sejak tagihan dibuat. Jika belum membayar, cek rekening, total dan batas transfer. Jika sudah transfer, kirim pesan lewat **Hubungi via WhatsApp**, lalu ketuk **Cek status**. Gunakan tagihan yang sama.",
         "hp": {
-          "image": "starter-portal-ponsel-periksa",
-          "alt": "Periksa pembayaran yang masih menunggu di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-starter-transfer",
+          "alt": "Periksa konfirmasi transfer di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-periksa",
-          "alt": "Periksa pembayaran yang masih menunggu di Portal Pemilik di tablet"
+          "image": "transfer-tablet-starter-transfer",
+          "alt": "Periksa konfirmasi transfer di tablet"
         }
       },
       {
         "title": "Baca hasil verifikasi",
-        "text": "Status **Lunas** berarti pembayaran sudah terverifikasi. Jika cabang menunggu penyiapan, buka NotaKita di HP utama dengan internet. Periksa kemajuannya di halaman Paket.",
+        "text": "Status **Lunas** berarti pembayaran terverifikasi. Jika cabang menunggu penyiapan, buka NotaKita di perangkat utama Pemilik dengan internet dan periksa **Pengaturan → Kelola Paket**.",
         "hp": {
-          "image": "starter-portal-ponsel-lunas",
-          "alt": "Baca hasil verifikasi di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-starter-lunas",
+          "alt": "Baca hasil verifikasi di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-lunas",
-          "alt": "Baca hasil verifikasi di Portal Pemilik di tablet"
+          "image": "transfer-tablet-starter-lunas",
+          "alt": "Baca hasil verifikasi di tablet"
         },
         "links": [
           {
@@ -23875,19 +23882,19 @@
       },
       {
         "title": "Kenali tagihan kedaluwarsa",
-        "text": "Label **Kedaluwarsa** berarti masa berlaku tagihan sudah habis. Periksa status sebelum membuat tagihan baru.",
+        "text": "Jika tagihan **Kedaluwarsa** dan Anda sudah transfer, hubungi Bantuan dengan nomor tagihan sebelum membayar lagi. Jika belum transfer, buat tagihan baru dari **Langganan**.",
         "hp": {
-          "image": "starter-portal-ponsel-riwayat-kedaluwarsa",
-          "alt": "Kenali tagihan kedaluwarsa di Portal Pemilik di ponsel"
+          "image": "transfer-ponsel-kedaluwarsa",
+          "alt": "Kenali tagihan kedaluwarsa di ponsel"
         },
         "tablet": {
-          "image": "starter-portal-tablet-riwayat-kedaluwarsa",
-          "alt": "Kenali tagihan kedaluwarsa di Portal Pemilik di tablet"
+          "image": "transfer-tablet-kedaluwarsa",
+          "alt": "Kenali tagihan kedaluwarsa di tablet"
         }
       }
     ],
     "searchTerms": [
-      "riwayat tagihan pembayaran qris cek status lunas menunggu verifikasi kedaluwarsa invoice transaksi billing"
+      "transfer bank cek pembayaran whatsapp menunggu konfirmasi lunas kedaluwarsa"
     ],
     "endLinks": [
       {
@@ -23960,6 +23967,18 @@
         "text": "Isi **Nama Usaha**. Di formulir yang sama, periksa zona waktu atau ubah logo jika diperlukan."
       },
       {
+        "title": "Pilih logo usaha",
+        "text": "Ketuk **Pilih logo**, lalu **Pilih dari galeri** atau **Ambil dari kamera**. Periksa gambar di formulir sebelum menyimpan. Logo usaha dapat dipakai oleh semua cabang yang mengaktifkan **Gunakan logo usaha**.",
+        "hp": {
+          "image": "logo-business-ponsel",
+          "alt": "Pilihan galeri dan kamera pada Profil Usaha di ponsel"
+        },
+        "tablet": {
+          "image": "logo-business-tablet",
+          "alt": "Pilihan galeri dan kamera pada Profil Usaha di tablet"
+        }
+      },
+      {
         "title": "Simpan profil",
         "hp": {
           "image": "set-guide-ponsel-profil-simpan",
@@ -23969,7 +23988,7 @@
           "image": "set-guide-tablet-profil-simpan",
           "alt": "Simpan profil pada tablet"
         },
-        "text": "Ketuk **Simpan Profil Usaha**."
+        "text": "Ketuk **Simpan Profil Usaha**. Buka **Pengaturan → Pengaturan Nota** dan ketuk **Preview** pada Nota Thermal atau nota A4 untuk memeriksa logo."
       }
     ],
     "searchTerms": [
@@ -24666,7 +24685,7 @@
         },
         "optional": {
           "title": "Jika jumlah pengingat berubah",
-          "text": "Jika data cabang sudah tersimpan di perangkat, Anda tetap bisa melihat pengingat saat offline. Setelah Starter berakhir, Pemilik tetap bisa melihat pengingat Cabang Utama di HP utama. Tagihan dapat hilang dari daftar setelah lunas. Setelah ganti cabang atau akun, periksa kembali daftar karena pengingat mengikuti cabang aktif dan akses akun.",
+          "text": "Jika data cabang sudah tersimpan di perangkat, Anda tetap bisa melihat pengingat saat offline. Setelah Starter berakhir, Pemilik tetap bisa melihat pengingat Cabang Utama di perangkat utama. Tagihan dapat hilang dari daftar setelah lunas. Setelah ganti cabang atau akun, periksa kembali daftar karena pengingat mengikuti cabang aktif dan akses akun.",
           "links": [
             {
               "path": "/tutorial/cabang-tim-perangkat/ganti-cabang/",
@@ -27655,8 +27674,20 @@
         ]
       },
       {
-        "title": "Cetak dari detail pesanan",
-        "text": "Buka **Data Pesanan** penjualan, pilih pesanan, lalu ketuk **Cetak ke Dapur**. Tiket memuat nomor pesanan, jenis layanan, meja bila dipilih, dan daftar menu beserta jumlah dan catatan. Harga dan total ada pada nota kasir.",
+        "title": "Pilih yang ingin dicetak",
+        "text": "Buka **Data Pesanan** penjualan, pilih pesanan Mode Kafe, lalu ketuk **Cetak Pesanan**. Pada pratinjau, ketuk **Cetak**. Pilih **Nota pesanan saja** untuk pelanggan, **Tiket dapur saja** untuk dapur, atau **Nota pesanan + tiket dapur** untuk keduanya. Atur printer thermal untuk nota dan Printer Dapur untuk tiket. Keduanya bisa memakai printer yang sama.",
+        "hp": {
+          "image": "pilihan-cetak-pesanan-ponsel",
+          "alt": "Pilihan cetak nota pesanan dan tiket dapur di ponsel"
+        },
+        "tablet": {
+          "image": "pilihan-cetak-pesanan-tablet",
+          "alt": "Pilihan cetak nota pesanan dan tiket dapur di tablet"
+        }
+      },
+      {
+        "title": "Cetak langsung dari detail pesanan",
+        "text": "Untuk mengirim tiket saja dari detail pesanan, ketuk **Cetak ke Dapur**. Tiket memuat nomor pesanan, jenis layanan, meja bila dipilih, jumlah dan catatan tiap menu. Harga dan total tampil pada nota pesanan.",
         "hp": {
           "image": "tiket-dapur-58mm",
           "alt": "Pratinjau tiket dapur thermal 58 mm dengan dua gelas Es Teh dan catatan berbeda"
@@ -27707,6 +27738,9 @@
         "path": "/tutorial/penjualan/tambah-catatan-barang/",
         "label": "Tambahkan Catatan Barang"
       }
+    ],
+    "searchTerms": [
+      "cetak pesanan nota pesanan saja tiket dapur saja nota pesanan dan tiket dapur"
     ]
   }
 }

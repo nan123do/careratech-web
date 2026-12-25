@@ -65,9 +65,11 @@ if (new Set(Object.values(origins)).size !== Object.keys(sites).length) {
   throw new Error('Setiap situs membutuhkan origin yang berbeda.');
 }
 const portal = portalUrl('NOTAKITA_PORTAL_URL');
+const tutorialPortal = portal ?? (origins.notakita === 'https://notakita.careratech.id'
+  ? new URL('https://api-notakita.careratech.id/langganan') : null);
 const stagingPortal = portalUrl('NOTAKITA_STAGING_PORTAL_URL') ??
   (production ? new URL('https://api-beta.careratech.id/langganan') : null);
-if (portal && stagingPortal && portal.origin === stagingPortal.origin) {
+if (tutorialPortal && stagingPortal && tutorialPortal.origin === stagingPortal.origin) {
   throw new Error('Portal NotaKita Production dan Staging memerlukan origin terpisah.');
 }
 const linkToPortal = portal
@@ -163,7 +165,7 @@ for (const site of Object.keys(sites)) {
   if (site === 'receipt_keeper') await buildReceiptKeeperTutorial(output);
   if (site === 'notaku') await buildNotakuTutorial(output);
   if (site === 'notakita') {
-    await buildNotakitaTutorial(output, { portal, stagingPortal });
+    await buildNotakitaTutorial(output, { portal: tutorialPortal, stagingPortal });
     await cp(resolve(root, 'careratech/assets/notakita-full.webp'), resolve(output, 'assets/app-icon.webp'));
     await cp(resolve(root, 'careratech/assets/notakita-kelola-cabang.webp'), resolve(output, 'assets/maskot-cabang.webp'));
     await cp(resolve(root, 'notaku/assets/fitur-icons.webp'), resolve(output, 'assets/fitur-icons.webp'));

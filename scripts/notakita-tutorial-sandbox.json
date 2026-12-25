@@ -1,0 +1,135 @@
+{
+  "start": {
+    "hp": "Gunakan akun Pemilik yang sudah terhubung ke usaha di NotaKita. Pembelian atau perpanjangan dapat dilakukan melalui Portal Pemilik. Setelah pembayaran lunas, penyiapan Starter dilakukan di perangkat utama Pemilik (ponsel atau tablet). Tangkapan layar memakai data contoh.",
+    "tablet": "Gunakan akun Pemilik yang sudah terhubung ke usaha di NotaKita. Pembelian atau perpanjangan dapat dilakukan melalui Portal Pemilik. Setelah pembayaran lunas, penyiapan Starter dilakukan di perangkat utama Pemilik (ponsel atau tablet). Tangkapan layar memakai data contoh."
+  },
+  "steps": [
+    {
+      "title": "Masuk ke Portal Pemilik",
+      "text": "Ketuk **Buka Portal Pemilik** saat tombolnya tersedia. Pilih **Lanjutkan dengan Google** jika akun Google sudah terhubung. Kamu juga bisa mengisi email dan kata sandi NotaKita, lalu ketuk **Masuk**.",
+      "hp": {
+        "image": "starter-portal-ponsel-login-google",
+        "alt": "Pilihan masuk dengan Google atau email pada Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-login-google",
+        "alt": "Pilihan masuk dengan Google atau email pada Portal Pemilik di tablet"
+      }
+    },
+    {
+      "title": "Pilih Perpanjang pada cabang",
+      "text": "Di **Cabang usaha**, cari cabang tujuan. Contoh memilih **Perpanjang** pada **Cabang Selatan**.",
+      "hp": {
+        "image": "starter-portal-ponsel-perpanjang",
+        "alt": "Pilih Perpanjang pada cabang di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-perpanjang",
+        "alt": "Pilih Perpanjang pada cabang di Portal Pemilik di tablet"
+      },
+      "optional": {
+        "title": "Jika membeli Starter untuk pertama kali",
+        "steps": [
+          {
+            "title": "Pilih Starter pada cabang terdaftar",
+            "text": "Di **Cabang usaha**, ketuk **Pilih Starter**. Contoh memilih **Cabang Utama** yang masih Gratis.",
+            "hp": {
+              "image": "starter-portal-ponsel-pilih-starter",
+              "alt": "Pilih Starter pada cabang terdaftar di Portal Pemilik di ponsel"
+            },
+            "tablet": {
+              "image": "starter-portal-tablet-pilih-starter",
+              "alt": "Pilih Starter pada cabang terdaftar di Portal Pemilik di tablet"
+            }
+          },
+          {
+            "title": "Pilih durasi untuk cabang itu",
+            "text": "Periksa centang pada **Cabang Utama** dan pilih **Durasi Starter**. Lanjutkan dari langkah **Periksa ringkasan**.",
+            "hp": {
+              "image": "starter-portal-ponsel-durasi-pertama",
+              "alt": "Pilih durasi untuk cabang itu di Portal Pemilik di ponsel"
+            },
+            "tablet": {
+              "image": "starter-portal-tablet-durasi-pertama",
+              "alt": "Pilih durasi untuk cabang itu di Portal Pemilik di tablet"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "title": "Pilih Durasi Starter",
+      "text": "Pastikan cabang yang dipilih benar, lalu pilih durasi. Contoh menggunakan **30 hari**.",
+      "hp": {
+        "image": "starter-portal-ponsel-durasi",
+        "alt": "Pilih Durasi Starter di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-durasi",
+        "alt": "Pilih Durasi Starter di Portal Pemilik di tablet"
+      }
+    },
+    {
+      "title": "Periksa ringkasan",
+      "text": "Ketuk **Tinjau tagihan** setelah durasi dan total sesuai.",
+      "hp": {
+        "image": "starter-portal-ponsel-tinjau",
+        "alt": "Periksa ringkasan di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-tinjau",
+        "alt": "Periksa ringkasan di Portal Pemilik di tablet"
+      }
+    },
+    {
+      "title": "Lanjutkan pembayaran QRIS",
+      "text": "Pada **Tinjau tagihan**, periksa rincian, lalu ketuk **Lanjut bayar QRIS**. Bayar nominal sesuai tagihan.",
+      "hp": {
+        "image": "starter-portal-ponsel-bayar",
+        "alt": "Lanjutkan pembayaran QRIS di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-bayar",
+        "alt": "Lanjutkan pembayaran QRIS di Portal Pemilik di tablet"
+      }
+    },
+    {
+      "title": "Periksa tagihan",
+      "text": "Kembali ke portal. Jika status masih **Menunggu pembayaran**, buka tagihan yang sama dan ketuk **Cek status**.",
+      "hp": {
+        "image": "starter-portal-ponsel-periksa",
+        "alt": "Periksa tagihan di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-periksa",
+        "alt": "Periksa tagihan di Portal Pemilik di tablet"
+      }
+    },
+    {
+      "title": "Pastikan tagihan Lunas",
+      "text": "Periksa label **Lunas** dan cabang yang tercantum. Jika cabang menunggu penyiapan, buka NotaKita di HP utama dengan internet.",
+      "hp": {
+        "image": "starter-portal-ponsel-lunas",
+        "alt": "Pastikan tagihan Lunas di Portal Pemilik di ponsel"
+      },
+      "tablet": {
+        "image": "starter-portal-tablet-lunas",
+        "alt": "Pastikan tagihan Lunas di Portal Pemilik di tablet"
+      },
+      "optional": {
+        "title": "Jika paket masih menunggu aktivasi di aplikasi",
+        "steps": [
+          {
+            "title": "Buka NotaKita setelah Starter diperpanjang",
+            "text": "Di HP utama Pemilik, buka NotaKita dengan internet. Aplikasi akan menyelaraskan data cabang, termasuk transaksi yang tercatat selama Gratis. Periksa kemajuannya di **Pengaturan → Kelola Paket**."
+          },
+          {
+            "title": "Periksa status cabang",
+            "text": "Buka **Pengaturan → Kelola Paket**. Setelah Starter dan sinkronisasi siap, rincian cabang menampilkan tanggal **Aktif sampai**."
+          }
+        ]
+      }
+    }
+  ],
+  "endLinks": []
+}

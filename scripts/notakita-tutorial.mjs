@@ -10,6 +10,13 @@ const source = new URL('./notakita-tutorial.txt', import.meta.url);
 const walkthroughSource = new URL('./notakita-tutorial-walkthroughs.json', import.meta.url);
 const starterComparisonPath = '/tutorial/paket-pembayaran/pilih-paket/';
 const starterPurchasePath = '/tutorial/paket-pembayaran/perpanjang-starter/';
+const sandboxSource = new URL('./notakita-tutorial-sandbox.json', import.meta.url);
+const portalGuides = new Set([
+  starterPurchasePath,
+  '/tutorial/cabang-tim-perangkat/tambah-cabang/',
+  '/tutorial/paket-pembayaran/ketersediaan-pembayaran/',
+  '/tutorial/paket-pembayaran/riwayat-tagihan/',
+]);
 const starterSandboxPath = '/tutorial/paket-pembayaran/uji-pembelian-starter/';
 const support = 'https://wa.me/6285179936532?text=Halo%20Carera%20Tech%2C%20saya%20ingin%20bertanya%20tentang%20NotaKita.';
 const site = {
@@ -97,7 +104,7 @@ function renderWalkthrough(article, guide, { portal, sandbox = false }) {
           ${step.workbook ? `<p><a class="tutorial-download" href="/assets/tutorial/${step.workbook}" download>Unduh contoh Excel (.xlsx)</a></p>` : ''}
           ${image(step[key])}
           ${links(step.links, key)}`;
-  const portalAction = article.path !== starterPurchasePath ? '' : portal
+  const portalAction = !portalGuides.has(article.path) ? '' : portal
     ? `<p class="tutorial-related"><a class="button" href="${escape(portal.href)}">Buka Portal Pemilik</a></p>`
     : sandbox
       ? '<p class="tutorial-start">Portal Sandbox belum tersedia.</p>'
@@ -215,6 +222,7 @@ export async function buildNotakitaTutorial(output, { portal, stagingPortal } = 
   const { categories, articles, screenshots } = readCatalog(await readFile(source, 'utf8'));
   const { sections, articleNavigation } = tutorialSections(categories);
   const walkthroughs = JSON.parse(await readFile(walkthroughSource, 'utf8'));
+  const sandboxGuide = JSON.parse(await readFile(sandboxSource, 'utf8'));
   const articlePaths = new Set(articles.map((article) => article.path));
   for (const article of articles) {
     if (!articleNavigation.has(article.path)) throw new Error(`Artikel belum masuk daftar: ${article.path}`);
@@ -224,8 +232,8 @@ export async function buildNotakitaTutorial(output, { portal, stagingPortal } = 
   }
   const assetNames = new Set([...screenshots.values()].flatMap((shots) =>
     Object.values(shots).filter(Boolean).map(({ name }) => name)));
-  for (const [path, guide] of Object.entries(walkthroughs)) {
-    if (!articlePaths.has(path)) {
+  for (const [path, guide] of [...Object.entries(walkthroughs), [starterSandboxPath, sandboxGuide]]) {
+    if (path !== starterSandboxPath && !articlePaths.has(path)) {
       throw new Error(`Artikel tutorial tidak dikenal: ${path}`);
     }
     const ids = guide.steps.flatMap((step) => step.id ? [step.id] : []);
@@ -321,13 +329,14 @@ export async function buildNotakitaTutorial(output, { portal, stagingPortal } = 
         ...article,
         title: 'Uji pembelian Starter',
         summary: 'Gunakan akun Pemilik Staging. Pembayaran uji memakai Midtrans Sandbox.',
+        result: 'Setelah tagihan Lunas di Sandbox, periksa masa aktif di aplikasi Staging pada perangkat utama Pemilik.',
       };
       pages.push({
         currentPath: starterSandboxPath,
         title: `${sandboxArticle.title} · Tutorial NotaKita`,
         description: sandboxArticle.summary,
         sandbox: true,
-        content: renderWalkthrough(sandboxArticle, walkthroughs[article.path], {
+        content: renderWalkthrough(sandboxArticle, sandboxGuide, {
           portal: stagingPortal,
           sandbox: true,
         }),
