@@ -11,6 +11,9 @@
 .opening em { color: var(--accent); font: italic .99em Georgia, serif; }
 .opening .lead { max-width: 44ch; }
 
+.store-badge { display: inline-block; border-radius: .45rem; }
+.store-badge img { width: 10rem; }
+
 .shop-window {
   position: relative;
   isolation: isolate;

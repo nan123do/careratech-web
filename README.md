@@ -78,14 +78,14 @@ Referensi penerbitan
 
 ## Sumber katalog Android
 
-Beranda memperkenalkan tiga aplikasi yang tercantum pada [profil Carera Tech di Google Play](https://play.google.com/store/apps/developer?id=Carera%20Tech&hl=id&gl=ID). Deskripsi dan gambar promosi dicocokkan dengan listing berbahasa Indonesia pada 19 November 2026.
+Beranda memperkenalkan NotaKu, NotaKita, ServisKita, dan Receipt Keeper dari [profil Carera Tech di Google Play](https://play.google.com/store/apps/developer?id=Carera%20Tech&hl=id&gl=ID).
 
 - [NotaKu](https://play.google.com/store/apps/details?id=com.careratech.notaku&hl=id) untuk transaksi dan persediaan toko.
 - [ServisKita](https://play.google.com/store/apps/details?id=com.careratech.serviskita&hl=id) untuk riwayat servis serta pengingat berdasarkan tanggal atau odometer.
 - [Receipt Keeper](https://play.google.com/store/apps/details?id=com.careratech.receipt_keeper&hl=id) untuk arsip struk dan garansi barang.
 
-Gambar promosi resmi disajikan dari aset lokal agar halaman tidak bergantung pada server gambar Google Play. Bagian NOTAKITA mengarah ke situs produk yang sedang dikembangkan.
+Gambar promosi dan badge Google Play disajikan dari aset lokal.
 
 ### Menambah aplikasi ke sorotan beranda
 
-Gunakan entri katalog NotaKu sebagai contoh. Isi nama, kategori, judul, ringkasan, dan tautan utama pada entri baru. Simpan gambar di `careratech/assets/`, lalu isi `data-cover` dan `data-alt` pada entri tersebut. Setelah build, slide dan jumlah aplikasi mengikuti urutan entri. Untuk merilis NOTAKITA, pindahkan informasinya dari bagian pengembangan ke katalog dan isi tautan Google Play resmi.
+Gunakan entri katalog NotaKu sebagai contoh. Isi nama, kategori, judul, ringkasan, tautan Google Play, dan tautan situs produk pada entri baru. Simpan gambar di `careratech/assets/`, lalu isi `data-cover` dan `data-alt` pada entri tersebut. Setelah build, slide dan jumlah aplikasi mengikuti urutan entri.
