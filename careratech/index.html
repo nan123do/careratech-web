@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1516">
-  <meta name="description" content="Jelajahi aplikasi Carera Tech untuk toko, kendaraan, dan catatan sehari-hari.">
-  <title>Carera Tech — Aplikasi Android</title>
+  <meta name="description" content="Kenali empat aplikasi Android Carera Tech. Gunakan NotaKu untuk kasir offline, NotaKita untuk tim dan cabang, ServisKita untuk pengingat servis, dan Receipt Keeper untuk struk dan garansi.">
+  <title>Carera Tech — Aplikasi kasir, servis kendaraan dan struk belanja</title>
   <link rel="icon" href="assets/careratech-mark.webp">
   <!-- canonical -->
   <link rel="stylesheet" href="assets/site.css">
@@ -25,14 +25,21 @@
   <main id="utama" tabindex="-1">
     <section class="hero" id="showcase" aria-label="Sorotan aplikasi">
       <div class="container showcase-switcher">
-        <div class="selector" role="group" aria-label="Pilih aplikasi untuk ditampilkan" hidden></div>
+        <h1>Pilih aplikasi yang kamu butuhkan</h1>
+        <div class="selector" role="group" aria-label="Pilih aplikasi">
+          <a href="#notaku"><img src="assets/notaku-brand.webp" alt="" width="36" height="36"><span>NotaKu<small>Kasir gratis offline</small></span></a>
+          <a href="#notakita"><img src="assets/notakita-full.webp" alt="" width="36" height="36"><span>NotaKita<small>Kasir untuk tim dan cabang</small></span></a>
+          <a href="#serviskita"><img src="assets/serviskita-icon.webp" alt="" width="36" height="36"><span>ServisKita<small>Pengingat servis</small></span></a>
+          <a href="#receipt-keeper"><img src="assets/receipt_keeper-icon.webp" alt="" width="36" height="36"><span>Receipt Keeper<small>Struk dan garansi</small></span></a>
+        </div>
       </div>
       <div class="container hero-content" id="sorotan-aplikasi">
         <div class="slide-copy">
           <p class="slide-label"><img src="assets/notaku-brand.webp" width="38" height="38" alt=""><span>NotaKu</span><small>Kasir gratis · Offline</small></p>
-          <h1>Kasir offline untuk tokomu.</h1>
+          <h2>Kasir offline untuk tokomu.</h2>
           <p class="lead">Kasir gratis untuk mencatat penjualan, mengecek omzet, dan mencetak nota dari ponsel.</p>
           <div class="actions">
+            <a class="button start-guide" href="{{notaku}}tutorial/penjualan/penjualan-tunai/" aria-label="Mulai pakai NotaKu">Mulai pakai</a>
             <a class="button play-badge" href="https://play.google.com/store/apps/details?id=com.careratech.notaku&amp;hl=id" aria-label="Buka NotaKu di Google Play"><img src="assets/google-play-id.webp" alt="" width="646" height="250"></a>
             <a class="utility-link all-products" href="#produk">Semua aplikasi</a>
           </div>
@@ -48,12 +55,11 @@
       <header class="catalog-heading">
         <div>
           <h2 id="judul-produk">Aplikasi kami</h2>
-          <p>Carera Tech mengembangkan aplikasi Android untuk mencatat jualan, merawat kendaraan, dan menyimpan bukti belanja.</p>
         </div>
         <a class="utility-link" href="https://play.google.com/store/apps/developer?id=Carera%20Tech&amp;hl=id&amp;gl=ID">Profil di Google Play</a>
       </header>
 
-      <article class="entry" id="notaku" data-showcase-order="1" data-title="Kasir offline untuk tokomu." data-summary="Kasir gratis untuk mencatat penjualan, mengecek omzet, dan mencetak nota dari ponsel." data-cover="assets/notaku-kasir-kedai.webp" data-alt="Maskot Carera Tech mencatat pesanan kopi dan roti di ponsel kasir.">
+      <article class="entry" id="notaku" data-title="Kasir offline untuk tokomu." data-summary="Kasir gratis untuk mencatat penjualan, mengecek omzet, dan mencetak nota dari ponsel." data-cover="assets/notaku-kasir-kedai.webp" data-alt="Maskot Carera Tech mencatat pesanan kopi dan roti di ponsel kasir.">
         <div class="identity">
           <img src="assets/notaku-brand.webp" width="54" height="54" alt="">
           <div><h3>NotaKu</h3><p>Kasir gratis · Offline</p></div>
@@ -68,6 +74,7 @@
           </ul>
         </div>
         <div class="entry-links">
+          <a class="button start-guide" href="{{notaku}}tutorial/penjualan/penjualan-tunai/" aria-label="Mulai pakai NotaKu">Mulai pakai</a>
           <a class="button play-badge" href="https://play.google.com/store/apps/details?id=com.careratech.notaku&amp;hl=id" aria-label="Buka NotaKu di Google Play"><img src="assets/google-play-id.webp" alt="" width="646" height="250"></a>
           <a class="utility-link" href="{{notaku}}">Website NotaKu</a>
         </div>
@@ -91,10 +98,11 @@
               <li>Cadangkan dan pulihkan data dari penyimpanan perangkat atau Google Drive. Internet hanya diperlukan untuk fitur cadangan Google Drive.</li>
             </ul></section>
           </div>
+          <a class="utility-link" href="{{notaku}}tutorial/">Semua tutorial NotaKu</a>
         </details>
       </article>
 
-      <article class="entry" id="notakita" data-showcase-order="2" data-icon="assets/notakita-full.webp" data-title="Kelola tim dan cabang." data-summary="Kasir untuk beberapa pengguna dan cabang, dengan mode tablet dan paket Starter per cabang." data-cover="assets/notakita-kelola-cabang.webp" data-alt="Maskot Carera Tech memegang tablet dan menunjuk dua cabang toko dengan kanopi yang sama.">
+      <article class="entry" id="notakita" data-title="Kelola tim dan cabang." data-summary="Kasir untuk beberapa pengguna dan cabang, dengan mode tablet dan paket Starter per cabang." data-cover="assets/notakita-kelola-cabang.webp" data-alt="Maskot Carera Tech memegang tablet dan menunjuk dua cabang toko dengan kanopi yang sama.">
         <div class="identity">
           <img src="assets/notakita-full.webp" width="54" height="54" alt="">
           <div><h3>NotaKita</h3><p>Kasir untuk tim dan cabang</p></div>
@@ -109,6 +117,7 @@
           </ul>
         </div>
         <div class="entry-links">
+          <a class="button start-guide" href="{{notakita}}tutorial/penjualan/penjualan-tunai/" aria-label="Mulai pakai NotaKita">Mulai pakai</a>
           <a class="button play-badge" href="https://play.google.com/store/apps/details?id=com.careratech.notakita&amp;hl=id" aria-label="Buka NotaKita di Google Play"><img src="assets/google-play-id.webp" alt="" width="646" height="250"></a>
           <a class="utility-link" href="{{notakita}}">Website NotaKita</a>
         </div>
@@ -140,7 +149,7 @@
               <li>Gunakan NotaKita di ponsel atau tablet dan sinkronkan data antarperangkat pada cabang Starter.</li>
             </ul></section>
           </div>
-          <a class="utility-link" href="{{notakita}}tutorial/">Buka Tutorial NotaKita</a>
+          <a class="utility-link" href="{{notakita}}tutorial/">Semua tutorial NotaKita</a>
         </details>
       </article>
 
@@ -182,6 +191,7 @@
               <li>Simpan berkas cadangan dan pulihkan data saat ganti HP.</li>
             </ul></section>
           </div>
+          <!-- product-tutorial-link: serviskita -->
         </details>
       </article>
 
@@ -223,6 +233,7 @@
               <li>Cadangkan arsip ke folder pilihan dan pulihkan data saat ganti HP.</li>
             </ul></section>
           </div>
+          <!-- product-tutorial-link: receipt_keeper -->
         </details>
       </article>
     </section>

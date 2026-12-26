@@ -1327,6 +1327,16 @@
     ],
     "searchTerms": [
       "kasir penjualan tunai bayar lunas uang diterima uang kembalian transaksi cash"
+    ],
+    "endLinks": [
+      {
+        "path": "/tutorial/barang-stok/tambah-barang/",
+        "label": "Belum ada barang? Tambahkan barang yang akan dijual"
+      },
+      {
+        "path": "/tutorial/mulai-pakai/buat-usaha/",
+        "label": "Siapkan usaha dan cabang pertama"
+      }
     ]
   },
   "/tutorial/barang-stok/kategori-satuan/": {

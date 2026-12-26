@@ -14,8 +14,8 @@ const mode = process.argv[2];
 const production = mode === '--production';
 
 const optionalProductSites = [
-  { id: 'serviskita', port: 4176, title: 'ServisKita', icon: 'serviskita-icon.webp', mascot: 'serviskita-cek-kilometer.webp', hero: 'maskot-kilometer.webp' },
-  { id: 'receipt_keeper', port: 4177, title: 'Receipt Keeper', icon: 'receipt_keeper-icon.webp', mascot: 'receipt-keeper-foto-struk.webp', hero: 'maskot-struk.webp' },
+  { id: 'serviskita', port: 4176, title: 'ServisKita', guide: 'catatan-jenis-servis/catat-servis', icon: 'serviskita-icon.webp', mascot: 'serviskita-cek-kilometer.webp', hero: 'maskot-kilometer.webp' },
+  { id: 'receipt_keeper', port: 4177, title: 'Receipt Keeper', guide: 'simpan-struk/scan-struk', icon: 'receipt_keeper-icon.webp', mascot: 'receipt-keeper-foto-struk.webp', hero: 'maskot-struk.webp' },
 ];
 
 for (const { id, port } of optionalProductSites) {
@@ -107,10 +107,15 @@ async function preparePages(site, output) {
       .replace('<!-- showcase-script -->', () => '<script>' + showcaseScript + '</script>')
       .replace('<!-- portal-link -->', linkToPortal)
       .replace('<!-- account-deletion-link -->', linkToAccountDeletion)
-      .replace(/<!-- product-site-link: (serviskita|receipt_keeper) -->/g, (_, id) => {
+      .replace(/<!-- product-(site|tutorial)-link: (serviskita|receipt_keeper) -->/g, (_, kind, id) => {
         const origin = origins[id];
         const product = optionalProductSites.find(entry => entry.id === id);
-        return origin ? `<a class="utility-link" href="${origin}/">Website ${product.title}</a>` : '';
+        if (!origin) return '';
+        if (kind === 'tutorial') {
+          return `<a class="utility-link" href="${origin}/tutorial/">Semua tutorial ${product.title}</a>`;
+        }
+        return `<a class="button start-guide" href="${origin}/tutorial/${product.guide}/" aria-label="Mulai pakai ${product.title}">Mulai pakai</a>
+          <a class="utility-link" href="${origin}/">Website ${product.title}</a>`;
       })
       .replaceAll(/\{\{(careratech|notaku|notakita)\}\}/g, (_, target) => `${origins[target]}/`);
     await writeFile(path, rendered);
