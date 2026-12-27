@@ -335,6 +335,13 @@
 .product-article .document li + li { margin-top: .65rem; }
 .product-article .document :is(ol, ul) { padding-inline-start: 1.4rem; }
 .product-article .document a { text-decoration-thickness: 1px; }
+.article-video {
+  display: block;
+  width: min(100%, 22rem);
+  height: auto;
+  border-radius: .65rem;
+  background: var(--surface);
+}
 
 .guide-layout {
   display: grid;
