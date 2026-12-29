@@ -32,7 +32,7 @@ bisa diputar dari artikel. Distribusi melalui akun media sosial ditunda.
 | 4 | Balasan cepat dan bantuan sesuai topik | Direncanakan | Periksa pintasan yang sudah ada. Pilih pertanyaan berulang dari setiap aplikasi dan tambahkan tautan ke panduan yang tepat. Gunakan nama aplikasi di setiap balasan yang spesifik. |
 | 5 | Tautan bantuan di setiap aplikasi | Direncanakan | Audit pintasan bantuan yang sudah ada. Pilih topik dengan pertanyaan terbanyak untuk masing-masing produk dan usulkan tautan yang relevan. Perubahan aplikasi mengikuti backlog pemilik produk. |
 | 6 | Audit panduan yang akan dipromosikan | Direncanakan | Periksa langkah, tangkapan layar, dan tautan terhadap aplikasi yang tersedia untuk pengguna. Untuk Starter, pembayaran, dan cabang, rujuk pekerjaan **Tutorial NotaKita Production — 25 Desember 2026** di `notakita/docs/BACKLOG.md`. |
-| 7 | Kalender artikel dan video | Direncanakan | Siapkan dua artikel web dan minimal satu video pendek per produk dalam 30 hari. Rotasi contoh, potongan demo, dan jawaban singkat semua produk untuk distribusi harian. Catat judul, aplikasi, kanal, tautan, dan status. |
+| 7 | Kalender artikel dan video | Berjalan | Kerjakan satu topik per produk pada setiap sesi checklist harian. Catat artikel website, sampul, video, kesiapan terbit, dan status indeks masing-masing. |
 | 8 | Audit pencarian web dan AI | Berjalan | Pemeriksaan halaman publik, Search Console, dan sampel pencarian web awal selesai. Uji jawaban langsung di ChatGPT Search, Gemini, dan Meta AI masih terbuka. [Catatan 26 Desember 2026](promosi/audit-pencarian-2026-12-26.md) |
 | 9 | Halaman Google Play empat aplikasi | Berjalan | Tinjau deskripsi, tangkapan layar, dan tautan dari halaman resmi tiap produk. Cocokkan materi dengan fitur yang tersedia pada versi publik dan periksa apakah nama produk serta penerbitnya konsisten. |
 | 10 | Demo, komunitas, dan ulasan produk | Direncanakan | Siapkan satu demo dan satu panduan yang mudah dibagikan per produk. Susun calon mitra, komunitas, atau kreator yang relevan. Siapkan bahan agar mereka bisa menjajal produk dan menulis ulasan berdasarkan pengalaman sendiri. Tentukan mitra dan materi sebelum menghubungi mereka. |
@@ -40,11 +40,10 @@ bisa diputar dari artikel. Distribusi melalui akun media sosial ditunda.
 
 ## Kalender bulan pertama
 
-Ritme awal dua artikel web per minggu menghasilkan dua artikel per aplikasi.
-Sejak minggu pertama, distribusi harian merotasi keempat aplikasi menggunakan
-tutorial yang sudah ada, meski artikel baru masing-masing terbit di hari yang
-berbeda. Topik bisa ditukar sesuai pertanyaan nyata dari pengguna dan isi
-materi divalidasi terhadap versi aplikasi yang tersedia.
+Kalender di bawah mencatat jadwal awal dan artikel yang sudah terbit. Mulai
+29 Desember 2026, checklist harian mencakup satu topik untuk masing-masing
+NotaKu, NotaKita, ServisKita, dan Receipt Keeper. Sesuaikan topik dengan
+pertanyaan pengguna dan cocokkan langkahnya dengan aplikasi atau tutorial resmi.
 
 | Minggu | Artikel website | Distribusi dan pekerjaan pendamping |
 | --- | --- | --- |
@@ -69,6 +68,10 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 3 | NotaKu | [Cara backup dan pindahkan data NotaKu sebelum ganti HP](https://notaku.careratech.id/artikel/backup-sebelum-ganti-hp/) | Terbit, video dan sitemap terverifikasi |
 | 4 | ServisKita | [Cara melihat riwayat dan biaya servis](https://serviskita.careratech.id/artikel/lihat-riwayat-biaya-servis/) | Terbit, video dan sitemap terverifikasi |
 | 4 | Receipt Keeper | [Cara membagikan bukti pembelian sebagai PDF](https://receiptkeeper.careratech.id/artikel/bagikan-bukti-pembelian-pdf/) | Terbit, video dan sitemap terverifikasi |
+| 29 Des | NotaKu | [Cara mencetak struk pertama lewat printer Bluetooth](https://notaku.careratech.id/artikel/cetak-struk-bluetooth-notaku/) | Rilis 29 Des, status indeks perlu dicek |
+| 29 Des | NotaKita | [Cara membuat usaha dan mencatat penjualan pertama](https://notakita.careratech.id/artikel/buat-usaha-dan-penjualan-pertama/) | Rilis 29 Des, status indeks perlu dicek |
+| 29 Des | ServisKita | [Cara memperbarui kilometer dan cek pengingat servis](https://serviskita.careratech.id/artikel/perbarui-kilometer-dan-cek-pengingat/) | Rilis 29 Des, status indeks perlu dicek |
+| 29 Des | Receipt Keeper | [Cara mencari struk lama dengan cepat](https://receiptkeeper.careratech.id/artikel/cari-struk-lama/) | Rilis 29 Des, status indeks perlu dicek |
 
 Kedua artikel minggu ketiga terbit melalui commit `094878f`. Halaman inspeksi
 untuk [NotaKita](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=AcKsmfPO5vcg93Z9WYBbWQ)

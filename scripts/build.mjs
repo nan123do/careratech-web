@@ -2,6 +2,7 @@ import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { basename, extname, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { addArticleNavigation, buildArticles } from './articles.mjs';
 import { buildNotakitaTutorial } from './notakita-tutorial.mjs';
 import { buildNotakuTutorial } from './notaku-tutorial.mjs';
 import { buildServiskitaTutorial } from './serviskita-tutorial.mjs';
@@ -100,7 +101,7 @@ async function preparePages(site, output) {
       pageUrls.push(canonicalUrl.href);
     }
     const canonical = production ? `<link rel="canonical" href="${canonicalUrl.href}">` : '';
-    const rendered = html
+    const rendered = addArticleNavigation(html, page === 'artikel')
       .replace('<!-- canonical -->', canonical)
       .replace('<!-- catalog-nav -->', catalogLink)
       .replace('</body>', '<script src="/assets/site-nav.js" defer></script>\n</body>')
@@ -145,6 +146,10 @@ for (const site of Object.keys(sites)) {
   await mkdir(resolve(output, 'assets'), { recursive: true });
   await cp(resolve(root, 'shared/site.css'), resolve(output, 'assets/site.css'));
   await cp(resolve(root, 'shared/site-nav.js'), resolve(output, 'assets/site-nav.js'));
+  await cp(resolve(root, 'shared/articles.css'), resolve(output, 'assets/articles.css'));
+  if (site === 'careratech') {
+    await cp(resolve(root, 'shared/articles.js'), resolve(output, 'assets/articles.js'));
+  }
   if (site !== 'careratech') {
     await cp(resolve(root, 'shared/product-site.css'), resolve(output, 'assets/product-site.css'));
     await cp(resolve(root, 'careratech/assets/careratech-mark.webp'), resolve(output, 'assets/careratech-mark.webp'));
@@ -184,6 +189,7 @@ for (const site of Object.keys(sites)) {
     await cp(resolve(root, 'notakita/assets/beranda-tablet.webp'), resolve(output, 'assets/notakita-tablet.webp'));
   }
   await cp(resolve(root, 'shared/404.html'), resolve(output, '404.html'));
+  await buildArticles(site, output, root, origins);
   await preparePages(site, output);
   console.log(`dist/${site}`);
 }
@@ -195,6 +201,7 @@ const contentTypes = {
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.webp': 'image/webp',
+  '.mp4': 'video/mp4',
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 };
 
