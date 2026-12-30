@@ -12,6 +12,38 @@ const products = {
 const articles = [
   {
     product: 'notaku',
+    slug: 'atur-notifikasi-stok-menipis',
+    title: 'Atur notifikasi stok menipis',
+    summary: 'Tetapkan stok minimal per barang dan aktifkan pengingat persediaan.',
+    thumbnail: 'artikel-atur-notifikasi-stok-menipis.webp',
+    video: true,
+  },
+  {
+    product: 'notakita',
+    slug: 'tambah-kasir-dan-atur-akses-cabang',
+    title: 'Tambah kasir dan atur akses cabang',
+    summary: 'Pilih peran dan cabang kerja, lalu siapkan kasir untuk masuk pertama kali.',
+    thumbnail: 'artikel-tambah-kasir-dan-atur-akses-cabang.webp',
+    video: true,
+  },
+  {
+    product: 'serviskita',
+    slug: 'arsipkan-dan-pulihkan-kendaraan',
+    title: 'Arsipkan dan pulihkan kendaraan',
+    summary: 'Kelola kendaraan aktif sambil menyimpan riwayat servis dan pengingatnya.',
+    thumbnail: 'artikel-arsipkan-dan-pulihkan-kendaraan.webp',
+    video: true,
+  },
+  {
+    product: 'receipt_keeper',
+    slug: 'catat-struk-belanja-manual',
+    title: 'Catat struk belanja secara manual',
+    summary: 'Isi tanggal, toko, dan item belanja lalu cek total sebelum menyimpan.',
+    thumbnail: 'artikel-catat-struk-belanja-manual.webp',
+    video: true,
+  },
+  {
+    product: 'notaku',
     slug: 'cetak-struk-bluetooth-notaku',
     title: 'Cetak struk pertama lewat Bluetooth',
     summary: 'Sambungkan printer thermal, uji cetak, lalu cetak nota penjualan dari HP.',

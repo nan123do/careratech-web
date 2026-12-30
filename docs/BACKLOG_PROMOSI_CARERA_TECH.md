@@ -72,6 +72,10 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 29 Des | NotaKita | [Cara membuat usaha dan mencatat penjualan pertama](https://notakita.careratech.id/artikel/buat-usaha-dan-penjualan-pertama/) | Rilis 29 Des, status indeks perlu dicek |
 | 29 Des | ServisKita | [Cara memperbarui kilometer dan cek pengingat servis](https://serviskita.careratech.id/artikel/perbarui-kilometer-dan-cek-pengingat/) | Rilis 29 Des, status indeks perlu dicek |
 | 29 Des | Receipt Keeper | [Cara mencari struk lama dengan cepat](https://receiptkeeper.careratech.id/artikel/cari-struk-lama/) | Rilis 29 Des, status indeks perlu dicek |
+| 30 Des | NotaKu | [Cara mengatur notifikasi stok menipis](https://notaku.careratech.id/artikel/atur-notifikasi-stok-menipis/) | Rilis 30 Des, status indeks perlu dicek |
+| 30 Des | NotaKita | [Cara menambah kasir dan mengatur akses cabang](https://notakita.careratech.id/artikel/tambah-kasir-dan-atur-akses-cabang/) | Rilis 30 Des, status indeks perlu dicek |
+| 30 Des | ServisKita | [Cara mengarsipkan dan memulihkan kendaraan](https://serviskita.careratech.id/artikel/arsipkan-dan-pulihkan-kendaraan/) | Rilis 30 Des, status indeks perlu dicek |
+| 30 Des | Receipt Keeper | [Cara mencatat struk belanja secara manual](https://receiptkeeper.careratech.id/artikel/catat-struk-belanja-manual/) | Rilis 30 Des, status indeks perlu dicek |
 
 Kedua artikel minggu ketiga terbit melalui commit `094878f`. Halaman inspeksi
 untuk [NotaKita](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=AcKsmfPO5vcg93Z9WYBbWQ)
