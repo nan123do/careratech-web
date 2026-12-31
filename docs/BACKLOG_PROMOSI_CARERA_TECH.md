@@ -76,14 +76,14 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 30 Des | NotaKita | [Cara menambah kasir dan mengatur akses cabang](https://notakita.careratech.id/artikel/tambah-kasir-dan-atur-akses-cabang/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
 | 30 Des | ServisKita | [Cara mengarsipkan dan memulihkan kendaraan](https://serviskita.careratech.id/artikel/arsipkan-dan-pulihkan-kendaraan/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
 | 30 Des | Receipt Keeper | [Cara mencatat struk belanja secara manual](https://receiptkeeper.careratech.id/artikel/catat-struk-belanja-manual/) | Rilis 30 Des. Ditemukan, belum terindeks per 31 Des. Cek ulang 2 Jan 2027 |
-| 31 Des | NotaKu | [Cek stok fisik dan tinjau selisih](../notaku/artikel/cek-stok-fisik/index.html) | Siap terbit |
-| 31 Des | NotaKita | [Lihat pratinjau nota A4 sebelum mencetak](../notakita/artikel/pratinjau-nota-a4/index.html) | Siap terbit |
-| 31 Des | ServisKita | [Bagikan satu catatan servis sebagai PDF](../serviskita/artikel/ekspor-satu-catatan-servis/index.html) | Siap terbit |
-| 31 Des | Receipt Keeper | [Aktifkan pengingat garansi per produk](../receipt_keeper/artikel/aktifkan-pengingat-garansi/index.html) | Siap terbit |
+| 31 Des | NotaKu | [Cek stok fisik dan tinjau selisih](https://notaku.careratech.id/artikel/cek-stok-fisik/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
+| 31 Des | NotaKita | [Lihat pratinjau nota A4 sebelum mencetak](https://notakita.careratech.id/artikel/pratinjau-nota-a4/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
+| 31 Des | ServisKita | [Bagikan satu catatan servis sebagai PDF](https://serviskita.careratech.id/artikel/ekspor-satu-catatan-servis/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
+| 31 Des | Receipt Keeper | [Aktifkan pengingat garansi per produk](https://receiptkeeper.careratech.id/artikel/aktifkan-pengingat-garansi/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
 
 Pada 31 Desember 2026, empat artikel baru sudah dilengkapi thumbnail dan
-video layar penuh 45 detik. Build produksi lokal memuat keempat artikel
-di katalog dan sitemap. Setelah terbit, periksa URL publik dan indeks Google.
+video layar penuh 45 detik. Commit `55a216d` terbit di lima situs. Halaman publik, tautan
+katalog, sitemap, thumbnail, poster, dan video sudah diverifikasi.
 
 [Tracker artikel dan indeks](https://docs.google.com/spreadsheets/d/1sY2meevqz8zozLLcNxV7RI3Lox-c27W1fEsF8O0uzic/edit?gid=497633906#gid=497633906)
 mencatat hasil pemeriksaan 29 Desember untuk artikel minggu ketiga dan
