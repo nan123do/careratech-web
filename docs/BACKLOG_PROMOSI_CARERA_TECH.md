@@ -64,29 +64,34 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 1 | NotaKita | [Persiapan sebelum pindah dari NotaKu ke NotaKita](https://notakita.careratech.id/artikel/pindah-notaku-ke-notakita/) | Terbit |
 | 2 | ServisKita | [Cara mencatat servis motor dan mengatur pengingat ganti oli](https://serviskita.careratech.id/artikel/catat-servis-dan-pengingat-ganti-oli/) | Terbit |
 | 2 | Receipt Keeper | [Cara menyimpan struk belanja dan mengecek masa garansi](https://receiptkeeper.careratech.id/artikel/simpan-struk-dan-cek-garansi/) | Terbit |
-| 3 | NotaKita | [Cara jual barang per dus dan satuan](https://notakita.careratech.id/artikel/jual-per-dus-dan-satuan/) | Terbit, video dan sitemap terverifikasi |
-| 3 | NotaKu | [Cara backup dan pindahkan data NotaKu sebelum ganti HP](https://notaku.careratech.id/artikel/backup-sebelum-ganti-hp/) | Terbit, video dan sitemap terverifikasi |
-| 4 | ServisKita | [Cara melihat riwayat dan biaya servis](https://serviskita.careratech.id/artikel/lihat-riwayat-biaya-servis/) | Terbit, video dan sitemap terverifikasi |
+| 3 | NotaKita | [Cara jual barang per dus dan satuan](https://notakita.careratech.id/artikel/jual-per-dus-dan-satuan/) | Terbit, terindeks 29 Des |
+| 3 | NotaKu | [Cara backup dan pindahkan data NotaKu sebelum ganti HP](https://notaku.careratech.id/artikel/backup-sebelum-ganti-hp/) | Terbit, terindeks 29 Des |
+| 4 | ServisKita | [Cara melihat riwayat dan biaya servis](https://serviskita.careratech.id/artikel/lihat-riwayat-biaya-servis/) | Terbit, terindeks 29 Des |
 | 4 | Receipt Keeper | [Cara membagikan bukti pembelian sebagai PDF](https://receiptkeeper.careratech.id/artikel/bagikan-bukti-pembelian-pdf/) | Terbit, video dan sitemap terverifikasi |
 | 29 Des | NotaKu | [Cara mencetak struk pertama lewat printer Bluetooth](https://notaku.careratech.id/artikel/cetak-struk-bluetooth-notaku/) | Rilis 29 Des, status indeks perlu dicek |
 | 29 Des | NotaKita | [Cara membuat usaha dan mencatat penjualan pertama](https://notakita.careratech.id/artikel/buat-usaha-dan-penjualan-pertama/) | Rilis 29 Des, status indeks perlu dicek |
 | 29 Des | ServisKita | [Cara memperbarui kilometer dan cek pengingat servis](https://serviskita.careratech.id/artikel/perbarui-kilometer-dan-cek-pengingat/) | Rilis 29 Des, status indeks perlu dicek |
 | 29 Des | Receipt Keeper | [Cara mencari struk lama dengan cepat](https://receiptkeeper.careratech.id/artikel/cari-struk-lama/) | Rilis 29 Des, status indeks perlu dicek |
-| 30 Des | NotaKu | [Cara mengatur notifikasi stok menipis](https://notaku.careratech.id/artikel/atur-notifikasi-stok-menipis/) | Rilis 30 Des, status indeks perlu dicek |
-| 30 Des | NotaKita | [Cara menambah kasir dan mengatur akses cabang](https://notakita.careratech.id/artikel/tambah-kasir-dan-atur-akses-cabang/) | Rilis 30 Des, status indeks perlu dicek |
-| 30 Des | ServisKita | [Cara mengarsipkan dan memulihkan kendaraan](https://serviskita.careratech.id/artikel/arsipkan-dan-pulihkan-kendaraan/) | Rilis 30 Des, status indeks perlu dicek |
-| 30 Des | Receipt Keeper | [Cara mencatat struk belanja secara manual](https://receiptkeeper.careratech.id/artikel/catat-struk-belanja-manual/) | Rilis 30 Des, status indeks perlu dicek |
+| 30 Des | NotaKu | [Cara mengatur notifikasi stok menipis](https://notaku.careratech.id/artikel/atur-notifikasi-stok-menipis/) | Rilis 30 Des. Ditemukan, belum terindeks per 31 Des. Cek ulang 2 Jan 2027 |
+| 30 Des | NotaKita | [Cara menambah kasir dan mengatur akses cabang](https://notakita.careratech.id/artikel/tambah-kasir-dan-atur-akses-cabang/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
+| 30 Des | ServisKita | [Cara mengarsipkan dan memulihkan kendaraan](https://serviskita.careratech.id/artikel/arsipkan-dan-pulihkan-kendaraan/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
+| 30 Des | Receipt Keeper | [Cara mencatat struk belanja secara manual](https://receiptkeeper.careratech.id/artikel/catat-struk-belanja-manual/) | Rilis 30 Des. Ditemukan, belum terindeks per 31 Des. Cek ulang 2 Jan 2027 |
+| 31 Des | NotaKu | [Cek stok fisik dan tinjau selisih](../notaku/artikel/cek-stok-fisik/index.html) | Siap terbit |
+| 31 Des | NotaKita | [Lihat pratinjau nota A4 sebelum mencetak](../notakita/artikel/pratinjau-nota-a4/index.html) | Siap terbit |
+| 31 Des | ServisKita | [Bagikan satu catatan servis sebagai PDF](../serviskita/artikel/ekspor-satu-catatan-servis/index.html) | Siap terbit |
+| 31 Des | Receipt Keeper | [Aktifkan pengingat garansi per produk](../receipt_keeper/artikel/aktifkan-pengingat-garansi/index.html) | Siap terbit |
 
-Kedua artikel minggu ketiga terbit melalui commit `094878f`. Halaman inspeksi
-untuk [NotaKita](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=AcKsmfPO5vcg93Z9WYBbWQ)
-dan [NotaKu](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=xVfQD6In0F7rdCVGgXVhdg)
-sudah dibuka. Sesi Chrome tidak menampilkan panel hasil, sehingga pengajuan
-pengindeksan dan status indeks kedua URL masih perlu dikonfirmasi.
+Pada 31 Desember 2026, empat artikel baru sudah dilengkapi thumbnail dan
+video layar penuh 45 detik. Build produksi lokal memuat keempat artikel
+di katalog dan sitemap. Setelah terbit, periksa URL publik dan indeks Google.
 
-Kedua artikel minggu keempat terbit melalui commit `93b7101`. Halaman, tautan
-dari beranda, video, dan sitemap diperiksa di domain resmi. Panel Search
-Console belum bisa diakses dari sesi Chrome, sehingga pengindeksan artikel
-minggu ketiga dan keempat masih perlu diperiksa.
+[Tracker artikel dan indeks](https://docs.google.com/spreadsheets/d/1sY2meevqz8zozLLcNxV7RI3Lox-c27W1fEsF8O0uzic/edit?gid=497633906#gid=497633906)
+mencatat hasil pemeriksaan 29 Desember untuk artikel minggu ketiga dan
+riwayat biaya servis. Hasil inspeksi 31 Desember untuk artikel 30 Desember
+tersedia di Search Console untuk [NotaKu](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=0s_DwUf8OBF2rk-7D9qeuQ),
+[NotaKita](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=AqFSZwRVc-jwF_meoOIXmg),
+[ServisKita](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=OVim9ENSLOa3qUJ_gHpKbg)
+dan [Receipt Keeper](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Acareratech.id&id=uVTtoZ7VusZerwLnHLpo-Q).
 
 ## Cara menyiapkan dan membagikan satu topik
 

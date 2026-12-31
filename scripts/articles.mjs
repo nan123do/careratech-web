@@ -12,6 +12,38 @@ const products = {
 const articles = [
   {
     product: 'notaku',
+    slug: 'cek-stok-fisik',
+    title: 'Cek stok fisik dan tinjau selisih',
+    summary: 'Cocokkan hasil hitung di toko dengan persediaan yang tercatat di aplikasi.',
+    thumbnail: 'artikel-cek-stok-fisik.webp',
+    video: true,
+  },
+  {
+    product: 'notakita',
+    slug: 'pratinjau-nota-a4',
+    title: 'Lihat pratinjau nota A4 sebelum mencetak',
+    summary: 'Periksa nama usaha, tabel barang, dan total pada contoh nota A4.',
+    thumbnail: 'artikel-pratinjau-nota-a4.webp',
+    video: true,
+  },
+  {
+    product: 'serviskita',
+    slug: 'ekspor-satu-catatan-servis',
+    title: 'Bagikan satu catatan servis sebagai PDF',
+    summary: 'Pilih satu pekerjaan bengkel berdasarkan tanggal, kilometer, dan biaya.',
+    thumbnail: 'artikel-ekspor-satu-catatan-servis.webp',
+    video: true,
+  },
+  {
+    product: 'receipt_keeper',
+    slug: 'aktifkan-pengingat-garansi',
+    title: 'Aktifkan pengingat garansi per produk',
+    summary: 'Nyalakan notifikasi garansi di Premium dan pilih produk yang ingin dipantau.',
+    thumbnail: 'artikel-aktifkan-pengingat-garansi.webp',
+    video: true,
+  },
+  {
+    product: 'notaku',
     slug: 'atur-notifikasi-stok-menipis',
     title: 'Atur notifikasi stok menipis',
     summary: 'Tetapkan stok minimal per barang dan aktifkan pengingat persediaan.',
