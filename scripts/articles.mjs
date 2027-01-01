@@ -12,6 +12,38 @@ const products = {
 const articles = [
   {
     product: 'notaku',
+    slug: 'retur-penjualan',
+    title: 'Catat retur penjualan dari nota asal',
+    summary: 'Pilih nota, isi jumlah barang yang kembali, lalu periksa nilai retur.',
+    thumbnail: 'artikel-retur-penjualan.webp',
+    video: true,
+  },
+  {
+    product: 'notakita',
+    slug: 'atur-ukuran-teks',
+    title: 'Perbesar teks aplikasi di ponsel',
+    summary: 'Atur ukuran huruf di NotaKita dan cek keterbacaan angka sebelum menyimpan.',
+    thumbnail: 'artikel-atur-ukuran-teks.webp',
+    video: true,
+  },
+  {
+    product: 'serviskita',
+    slug: 'lampirkan-foto-nota-bengkel',
+    title: 'Lampirkan foto nota bengkel',
+    summary: 'Simpan foto nota bersama catatan servis agar mudah ditemukan di Riwayat.',
+    thumbnail: 'artikel-lampirkan-foto-nota-bengkel.webp',
+    video: true,
+  },
+  {
+    product: 'receipt_keeper',
+    slug: 'tandai-struk-favorit',
+    title: 'Tandai struk favorit agar mudah ditemukan',
+    summary: 'Gunakan bintang dan filter Favorit saja untuk membuka kembali struk penting.',
+    thumbnail: 'artikel-tandai-struk-favorit.webp',
+    video: true,
+  },
+  {
+    product: 'notaku',
     slug: 'cek-stok-fisik',
     title: 'Cek stok fisik dan tinjau selisih',
     summary: 'Cocokkan hasil hitung di toko dengan persediaan yang tercatat di aplikasi.',

@@ -76,10 +76,14 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 30 Des | NotaKita | [Cara menambah kasir dan mengatur akses cabang](https://notakita.careratech.id/artikel/tambah-kasir-dan-atur-akses-cabang/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
 | 30 Des | ServisKita | [Cara mengarsipkan dan memulihkan kendaraan](https://serviskita.careratech.id/artikel/arsipkan-dan-pulihkan-kendaraan/) | Rilis 30 Des. URL belum dikenali Google per 31 Des. Cek ulang 2 Jan 2027 |
 | 30 Des | Receipt Keeper | [Cara mencatat struk belanja secara manual](https://receiptkeeper.careratech.id/artikel/catat-struk-belanja-manual/) | Rilis 30 Des. Ditemukan, belum terindeks per 31 Des. Cek ulang 2 Jan 2027 |
-| 31 Des | NotaKu | [Cek stok fisik dan tinjau selisih](https://notaku.careratech.id/artikel/cek-stok-fisik/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
-| 31 Des | NotaKita | [Lihat pratinjau nota A4 sebelum mencetak](https://notakita.careratech.id/artikel/pratinjau-nota-a4/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
-| 31 Des | ServisKita | [Bagikan satu catatan servis sebagai PDF](https://serviskita.careratech.id/artikel/ekspor-satu-catatan-servis/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
-| 31 Des | Receipt Keeper | [Aktifkan pengingat garansi per produk](https://receiptkeeper.careratech.id/artikel/aktifkan-pengingat-garansi/) | Terbit 31 Des. Cek indeks 1 Jan 2027 |
+| 31 Des | NotaKu | [Cek stok fisik dan tinjau selisih](https://notaku.careratech.id/artikel/cek-stok-fisik/) | Terbit 31 Des. Ditemukan, belum terindeks per 1 Jan. Cek ulang 4 Jan 2027 |
+| 31 Des | NotaKita | [Lihat pratinjau nota A4 sebelum mencetak](https://notakita.careratech.id/artikel/pratinjau-nota-a4/) | Terbit 31 Des. Ditemukan, belum terindeks per 1 Jan. Cek ulang 4 Jan 2027 |
+| 31 Des | ServisKita | [Bagikan satu catatan servis sebagai PDF](https://serviskita.careratech.id/artikel/ekspor-satu-catatan-servis/) | Terbit 31 Des. URL belum dikenali Google per 1 Jan. Cek ulang 4 Jan 2027 |
+| 31 Des | Receipt Keeper | [Aktifkan pengingat garansi per produk](https://receiptkeeper.careratech.id/artikel/aktifkan-pengingat-garansi/) | Terbit 31 Des. Ditemukan, belum terindeks per 1 Jan. Cek ulang 4 Jan 2027 |
+| 1 Jan 2027 | NotaKu | [Catat retur penjualan dari nota asal](https://notaku.careratech.id/artikel/retur-penjualan/) | Cek indeks 2 Jan 2027 |
+| 1 Jan 2027 | NotaKita | [Perbesar teks aplikasi di ponsel](https://notakita.careratech.id/artikel/atur-ukuran-teks/) | Cek indeks 2 Jan 2027 |
+| 1 Jan 2027 | ServisKita | [Lampirkan foto nota bengkel](https://serviskita.careratech.id/artikel/lampirkan-foto-nota-bengkel/) | Cek indeks 2 Jan 2027 |
+| 1 Jan 2027 | Receipt Keeper | [Tandai struk favorit agar mudah ditemukan](https://receiptkeeper.careratech.id/artikel/tandai-struk-favorit/) | Cek indeks 2 Jan 2027 |
 
 Pada 31 Desember 2026, empat artikel baru sudah dilengkapi thumbnail dan
 video layar penuh 45 detik. Commit `55a216d` terbit di lima situs. Halaman publik, tautan
