@@ -12,6 +12,38 @@ const products = {
 const articles = [
   {
     product: 'notaku',
+    slug: 'tunda-penjualan',
+    title: 'Tunda dan lanjutkan penjualan',
+    summary: 'Simpan keranjang saat pelanggan belum siap membayar, lalu buka kembali dari Data Tunda.',
+    thumbnail: 'artikel-tunda-penjualan.webp',
+    video: true,
+  },
+  {
+    product: 'notakita',
+    slug: 'baca-kartu-stok',
+    title: 'Telusuri perubahan stok satu barang',
+    summary: 'Cocokkan stok awal, barang masuk dan keluar, serta saldo akhir di Kartu Stok.',
+    thumbnail: 'artikel-baca-kartu-stok.webp',
+    video: true,
+  },
+  {
+    product: 'serviskita',
+    slug: 'catat-biaya-ganti-oli',
+    title: 'Catat biaya ganti oli dan jasa bengkel',
+    summary: 'Masukkan harga oli dan jasa sebagai dua item agar total biaya servis dihitung otomatis.',
+    thumbnail: 'artikel-catat-biaya-ganti-oli.webp',
+    video: true,
+  },
+  {
+    product: 'receipt_keeper',
+    slug: 'filter-tanggal-struk',
+    title: 'Filter struk berdasarkan tanggal belanja',
+    summary: 'Pilih periode belanja dan urutkan struk dari tanggal terbaru atau terlama.',
+    thumbnail: 'artikel-filter-tanggal-struk.webp',
+    video: true,
+  },
+  {
+    product: 'notaku',
     slug: 'retur-penjualan',
     title: 'Catat retur penjualan dari nota asal',
     summary: 'Pilih nota, isi jumlah barang yang kembali, lalu periksa nilai retur.',

@@ -84,6 +84,10 @@ NotaKita jika lebih mendesak atau masuk kalender berikutnya.
 | 1 Jan 2027 | NotaKita | [Perbesar teks aplikasi di ponsel](https://notakita.careratech.id/artikel/atur-ukuran-teks/) | Cek indeks 2 Jan 2027 |
 | 1 Jan 2027 | ServisKita | [Lampirkan foto nota bengkel](https://serviskita.careratech.id/artikel/lampirkan-foto-nota-bengkel/) | Cek indeks 2 Jan 2027 |
 | 1 Jan 2027 | Receipt Keeper | [Tandai struk favorit agar mudah ditemukan](https://receiptkeeper.careratech.id/artikel/tandai-struk-favorit/) | Cek indeks 2 Jan 2027 |
+| 2 Jan 2027 | NotaKu | [Tunda dan lanjutkan penjualan](https://notaku.careratech.id/artikel/tunda-penjualan/) | Cek indeks 3 Jan 2027 |
+| 2 Jan 2027 | NotaKita | [Telusuri perubahan stok satu barang](https://notakita.careratech.id/artikel/baca-kartu-stok/) | Cek indeks 3 Jan 2027 |
+| 2 Jan 2027 | ServisKita | [Catat biaya ganti oli dan jasa bengkel](https://serviskita.careratech.id/artikel/catat-biaya-ganti-oli/) | Cek indeks 3 Jan 2027 |
+| 2 Jan 2027 | Receipt Keeper | [Filter struk berdasarkan tanggal belanja](https://receiptkeeper.careratech.id/artikel/filter-tanggal-struk/) | Cek indeks 3 Jan 2027 |
 
 Pada 31 Desember 2026, empat artikel baru sudah dilengkapi thumbnail dan
 video layar penuh 45 detik. Commit `55a216d` terbit di lima situs. Halaman publik, tautan
